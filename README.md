@@ -9,6 +9,8 @@
   <a href="https://x.com/aangparker"><img src="assets/connect-x.svg" height="52" alt="x"/></a>
   <a href="https://huggingface.co/elsayedelmandoh"><img src="assets/connect-huggingface.svg" height="52" alt="hugging face"/></a>
   <a href="https://www.kaggle.com/elsayedelmandoh"><img src="assets/connect-kaggle.svg" height="52" alt="kaggle"/></a>
+  <a href="https://www.hackerrank.com/profile/elsayedelmandoh7"><img src="assets/connect-hackerrank.svg" height="52" alt="hackerrank"/></a>
+  <a href="https://leetcode.com/u/elsayedelmandoh7/"><img src="assets/connect-leetcode.svg" height="52" alt="leetcode"/></a>
   <a href="https://open.spotify.com/user/t8vsvtmgjc583xv7d6dyxh2rb"><img src="assets/connect-spotify.svg" height="52" alt="spotify"/></a>
 </p>
 
@@ -83,6 +85,8 @@ repos: [Arabic_Abstractive_Summarization](https://github.com/elsayedelmandoh/Ara
   <a href="https://x.com/aangparker"><img src="assets/connect-x.svg" height="52" alt="x"/></a>
   <a href="https://huggingface.co/elsayedelmandoh"><img src="assets/connect-huggingface.svg" height="52" alt="hugging face"/></a>
   <a href="https://www.kaggle.com/elsayedelmandoh"><img src="assets/connect-kaggle.svg" height="52" alt="kaggle"/></a>
+  <a href="https://www.hackerrank.com/profile/elsayedelmandoh7"><img src="assets/connect-hackerrank.svg" height="52" alt="hackerrank"/></a>
+  <a href="https://leetcode.com/u/elsayedelmandoh7/"><img src="assets/connect-leetcode.svg" height="52" alt="leetcode"/></a>
   <a href="https://open.spotify.com/user/t8vsvtmgjc583xv7d6dyxh2rb"><img src="assets/connect-spotify.svg" height="52" alt="spotify"/></a>
 </p>
 
