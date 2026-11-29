@@ -74,7 +74,7 @@ demo: [sentiment-sleuth on hugging face spaces](https://huggingface.co/spaces/el
 <img src="assets/h-competitions.svg" width="100%" alt="competitions"/>
 <img src="assets/competitions.svg" width="100%" alt="competitions: arabic abstractive summarization at icmtc-23 (fine-tuned mt5); terrorist detection at itc-23 (yolov8x, 0.738 map50). also medgenius - 16th ugrf, su real life competition, itc-egypt adc, aic, egyptian startup olympics."/>
 
-repos: [Arabic_Abstractive_Summarization](https://github.com/elsayedelmandoh/Arabic_Abstractive_Summarization) · [detect-terrorists](https://github.com/elsayedelmandoh/detect-terrorists)
+repos: [Arabic_Abstractive_Summarization](https://github.com/elsayedelmandoh/Arabic_Abstractive_Summarization) · [detect-terrorists](https://github.com/elsayedelmandoh/detect-terrorists) · [problem-solving-python](https://github.com/elsayedelmandoh/problem-solving-python)
 
 <img src="assets/h-connect.svg" width="100%" alt="connect"/>
 
