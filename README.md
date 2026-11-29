@@ -32,10 +32,12 @@ off-keyboard: chess, gym, 5gw/6gw warfare."/>
 <a href="https://github.com/elsayedelmandoh/atari-rl-benchmarking"><img src="assets/card-atari.svg" width="32%" alt="atari-rl-benchmarking: dqn, ppo and a custom discretesac on pong, breakout, space invaders. pytorch, gymnasium, sb3."/></a>
 <br/>
 <a href="https://github.com/elsayedelmandoh/cisc886-cloud-based-conversational-chatbot"><img src="assets/card-cloud-chatbot.svg" width="32%" alt="cloud chatbot: tinyllama 1.1b fine-tuned with qlora on aws, served with ollama on ec2. aws, qlora, spark, ollama."/></a>
-<a href="https://github.com/elsayedelmandoh/lightweight-speech-emotion-recognition-on-open-datasets"><img src="assets/card-speech.svg" width="32%" alt="speech emotion: 6-class ser on ravdess with a 1d cnn on log-mel vs mfcc+svm. pytorch, librosa, scikit-learn."/></a>
+<a href="https://github.com/elsayedelmandoh/instructor-for-agentic-ai"><img src="assets/card-instructor.svg" width="32%" alt="instructor-for-agentic-ai: ai-powered instructor for agentic ai. groq api backend, gradio interface, live on hugging face spaces. groq, gradio, hf spaces."/></a>
 <a href="https://github.com/elsayedelmandoh/sentiment-sleuth"><img src="assets/card-sentiment.svg" width="32%" alt="sentiment-sleuth: traditional ml sentiment pipeline, sgd champion acc 0.8903 / f1 0.8902. sgd, tf-idf, nltk."/></a>
 
 demo: [sentiment-sleuth on hugging face spaces](https://huggingface.co/spaces/elsayedelmandoh/sentiment-sleuth)
+
+practice: [problem-solving-python](https://github.com/elsayedelmandoh/problem-solving-python) (leetcode solutions)
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
@@ -74,7 +76,7 @@ demo: [sentiment-sleuth on hugging face spaces](https://huggingface.co/spaces/el
 <img src="assets/h-competitions.svg" width="100%" alt="competitions"/>
 <img src="assets/competitions.svg" width="100%" alt="competitions: arabic abstractive summarization at icmtc-23 (fine-tuned mt5); terrorist detection at itc-23 (yolov8x, 0.738 map50). also medgenius - 16th ugrf, su real life competition, itc-egypt adc, aic, egyptian startup olympics."/>
 
-repos: [Arabic_Abstractive_Summarization](https://github.com/elsayedelmandoh/Arabic_Abstractive_Summarization) · [detect-terrorists](https://github.com/elsayedelmandoh/detect-terrorists) · [problem-solving-python](https://github.com/elsayedelmandoh/problem-solving-python)
+repos: [Arabic_Abstractive_Summarization](https://github.com/elsayedelmandoh/Arabic_Abstractive_Summarization) · [detect-terrorists](https://github.com/elsayedelmandoh/detect-terrorists)
 
 <img src="assets/h-connect.svg" width="100%" alt="connect"/>
 
