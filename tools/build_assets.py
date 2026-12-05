@@ -321,7 +321,7 @@ EXPERIENCE = [
         ],
     ),
     (
-        "sep 2025 - present",
+        "sep 2025 - dec 2026",
         "digilians program",
         "egyptian military academy / mcit · new capital, egypt",
         [
@@ -371,7 +371,7 @@ EXPERIENCE = [
 ]
 EDUCATION = [
     (
-        "jan - nov 2026",
+        "jan - dec 2026",
         "m.sc. artificial intelligence & data science (a+)",
         "queen's university · kingston, canada",
         [
