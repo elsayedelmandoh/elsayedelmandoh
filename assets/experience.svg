@@ -24,7 +24,7 @@ text{font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif}
 <text x="54" y="162.9" font-size="14" class="tx">built the ai component of spaceeye-geoai: inspection-file agent with verification log, complaints classifier, dashboard search/filters/map click, chatbot</text>
 <text x="54" y="182.9" font-size="14" class="tx">integration (python, streamlit, fastapi, duckdb, chromadb, gemini, scikit-learn, google earth engine data).</text>
 <circle cx="28" cy="222" r="6" style="fill:var(--bg);stroke:var(--ac)" stroke-width="2"/>
-<text x="54" y="228.55" font-size="13" class="ac m">sep 2025 - nov 2026</text>
+<text x="54" y="228.55" font-size="13" class="ac m">sep 2025 - dec 2026</text>
 <text x="54" y="256.3" font-size="18" class="tx b">digilians program</text>
 <text x="54" y="274.55" font-size="13" class="mu">egyptian military academy / mcit · new capital, egypt</text>
 <text x="54" y="302.9" font-size="14" class="tx">selected from 40k+ applicants for the m.sc. at queen&#x27;s university.</text>
