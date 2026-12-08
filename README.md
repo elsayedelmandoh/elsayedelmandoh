@@ -14,7 +14,7 @@
   <a href="https://open.spotify.com/user/t8vsvtmgjc583xv7d6dyxh2rb"><img src="assets/connect-spotify.svg" height="52" alt="Spotify"/></a>
 </p>
 <p>
-  <a href="https://elsayedelmandoh.github.io/">elsayedelmandoh.github.io</a>
+    Portfolio: https://elsayedelmandoh.github.io/
 </p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
