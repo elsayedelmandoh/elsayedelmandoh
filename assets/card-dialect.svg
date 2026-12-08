@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="200" viewBox="0 0 380 200" role="img" aria-label="egyptian-dialect-agent: fully local Egyptian Arabic voice agent. faster-whisper hears the question, a Jais-3-7B agent loop with calculator, clock and place lookup answers, tiny-voca speaks it back, no API key and no network at inference time. 59.2% on 20 Egyptian cases on 2 CPU cores (Karnak-6B 81.2% on a T4), 9 of 12 tool checks, about 134 s for one spoken turn. (faster-whisper, Jais-3-7B, tiny-voca)">
+<title>egyptian-dialect-agent: fully local Egyptian Arabic voice agent. faster-whisper hears the question, a Jais-3-7B agent loop with calculator, clock and place lookup answers, tiny-voca speaks it back, no API key and no network at inference time. 59.2% on 20 Egyptian cases on 2 CPU cores (Karnak-6B 81.2% on a T4), 9 of 12 tool checks, about 134 s for one spoken turn. (faster-whisper, Jais-3-7B, tiny-voca)</title>
+<style>
+svg{--bg:#f6f8fa;--bd:#d0d7de;--tx:#1f2328;--mu:#656d76;--ac:#0969da;--ac2:#0891b2;--ok:#1a7f37;--bad:#cf222e;--g1:#ffffff;--g2:#dbeafe}
+@media (prefers-color-scheme: dark){svg{--bg:#161b22;--bd:#30363d;--tx:#e6edf3;--mu:#8b949e;--ac:#38bdf8;--ac2:#22d3ee;--ok:#3fb950;--bad:#f85149;--g1:#0d1117;--g2:#0c2a43}}
+text{font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif}
+.m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+.b{font-weight:700}
+.tx{fill:var(--tx)}.mu{fill:var(--mu)}.ac{fill:var(--ac)}.ok{fill:var(--ok)}.bad{fill:var(--bad)}
+.card{fill:var(--bg);stroke:var(--bd)}
+.chip{fill:none;stroke:var(--ac)}
+.bar{fill:var(--ac)}
+.ln{stroke:var(--bd);fill:none}
+</style>
+<rect x=".5" y=".5" width="379" height="199" rx="12" class="card"/>
+<rect x="0" y="16" width="4" height="26" rx="2" class="bar"/>
+<text x="20" y="36" font-size="19" class="ac m b">egyptian-dialect-agent</text>
+<text x="20" y="66" font-size="12" class="tx">Egyptian Arabic voice agent, fully local:</text>
+<text x="20" y="84" font-size="12" class="tx">faster-whisper hears, a Jais-3-7B agent</text>
+<text x="20" y="102" font-size="12" class="tx">loop with three tools answers, tiny-voca</text>
+<text x="20" y="120" font-size="12" class="tx">speaks. 59.2% on 20 cases, 134 s a turn.</text>
+<rect x="20.0" y="140" width="108.4" height="22" rx="11" class="chip"/>
+<text x="74.2" y="154.85" font-size="11" class="tx m" text-anchor="middle">faster-whisper</text>
+<rect x="134.4" y="140" width="75.4" height="22" rx="11" class="chip"/>
+<text x="172.1" y="154.85" font-size="11" class="tx m" text-anchor="middle">Jais-3-7B</text>
+<rect x="215.8" y="140" width="75.4" height="22" rx="11" class="chip"/>
+<text x="253.5" y="154.85" font-size="11" class="tx m" text-anchor="middle">tiny-voca</text>
+<text x="360" y="184" font-size="12" class="ac m" text-anchor="end">GitHub -&gt;</text>
+</svg>

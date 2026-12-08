@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="442" viewBox="0 0 1200 442" role="img" aria-label="Certifications: AWS Certified Cloud Practitioner (AWS); AWS Academy Graduate: Machine Learning for Natural Language Processing (AWS Academy); AWS Machine Learning Foundations (AWS); AWS Academy Cloud Foundations (AWS Academy); Machine Learning Specialization (Stanford / DeepLearning.AI); Tools of the Trade: Linux and SQL (Google); Introduction to Data Engineering (IBM); Python for Data Science, AI &amp; Development (IBM); LangChain (Electro Pi); Natural Language Processing (Electro Pi); Computer Vision (Electro Pi &amp; Kaggle)">
+<title>Certifications: AWS Certified Cloud Practitioner (AWS); AWS Academy Graduate: Machine Learning for Natural Language Processing (AWS Academy); AWS Machine Learning Foundations (AWS); AWS Academy Cloud Foundations (AWS Academy); Machine Learning Specialization (Stanford / DeepLearning.AI); Tools of the Trade: Linux and SQL (Google); Introduction to Data Engineering (IBM); Python for Data Science, AI &amp; Development (IBM); LangChain (Electro Pi); Natural Language Processing (Electro Pi); Computer Vision (Electro Pi &amp; Kaggle)</title>
+<style>
+svg{--bg:#f6f8fa;--bd:#d0d7de;--tx:#1f2328;--mu:#656d76;--ac:#0969da;--ac2:#0891b2;--ok:#1a7f37;--bad:#cf222e;--g1:#ffffff;--g2:#dbeafe}
+@media (prefers-color-scheme: dark){svg{--bg:#161b22;--bd:#30363d;--tx:#e6edf3;--mu:#8b949e;--ac:#38bdf8;--ac2:#22d3ee;--ok:#3fb950;--bad:#f85149;--g1:#0d1117;--g2:#0c2a43}}
+text{font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif}
+.m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+.b{font-weight:700}
+.tx{fill:var(--tx)}.mu{fill:var(--mu)}.ac{fill:var(--ac)}.ok{fill:var(--ok)}.bad{fill:var(--bad)}
+.card{fill:var(--bg);stroke:var(--bd)}
+.chip{fill:none;stroke:var(--ac)}
+.bar{fill:var(--ac)}
+.ln{stroke:var(--bd);fill:none}
+</style>
+<rect x=".5" y=".5" width="1199" height="441" rx="12" class="card"/>
+<text x="48" y="50" font-size="14" class="tx b">AWS Certified Cloud Practitioner</text>
+<text x="48" y="68" font-size="12" class="mu">AWS</text>
+<rect x="30" y="34" width="4" height="34" rx="2" class="bar"/>
+<text x="648" y="50" font-size="14" class="tx b">AWS Academy Graduate: Machine Learning for Natural</text>
+<text x="648" y="72" font-size="14" class="tx b">Language Processing</text>
+<text x="648" y="90" font-size="12" class="mu">AWS Academy</text>
+<rect x="630" y="34" width="4" height="56" rx="2" class="bar"/>
+<text x="48" y="114" font-size="14" class="tx b">AWS Machine Learning Foundations</text>
+<text x="48" y="132" font-size="12" class="mu">AWS</text>
+<rect x="30" y="98" width="4" height="34" rx="2" class="bar"/>
+<text x="648" y="136" font-size="14" class="tx b">AWS Academy Cloud Foundations</text>
+<text x="648" y="154" font-size="12" class="mu">AWS Academy</text>
+<rect x="630" y="120" width="4" height="34" rx="2" class="bar"/>
+<text x="48" y="178" font-size="14" class="tx b">Machine Learning Specialization</text>
+<text x="48" y="196" font-size="12" class="mu">Stanford / DeepLearning.AI</text>
+<text x="64" y="216" font-size="12" class="tx">- Supervised machine learning: regression and classification</text>
+<text x="64" y="236" font-size="12" class="tx">- Advanced learning algorithms</text>
+<text x="64" y="256" font-size="12" class="tx">- Unsupervised learning, recommenders, reinforcement learning</text>
+<rect x="30" y="162" width="4" height="94" rx="2" class="bar"/>
+<text x="648" y="200" font-size="14" class="tx b">Tools of the Trade: Linux and SQL</text>
+<text x="648" y="218" font-size="12" class="mu">Google</text>
+<rect x="630" y="184" width="4" height="34" rx="2" class="bar"/>
+<text x="648" y="264" font-size="14" class="tx b">Introduction to Data Engineering</text>
+<text x="648" y="282" font-size="12" class="mu">IBM</text>
+<rect x="630" y="248" width="4" height="34" rx="2" class="bar"/>
+<text x="48" y="302" font-size="14" class="tx b">Python for Data Science, AI &amp; Development</text>
+<text x="48" y="320" font-size="12" class="mu">IBM</text>
+<rect x="30" y="286" width="4" height="34" rx="2" class="bar"/>
+<text x="648" y="328" font-size="14" class="tx b">LangChain</text>
+<text x="648" y="346" font-size="12" class="mu">Electro Pi</text>
+<rect x="630" y="312" width="4" height="34" rx="2" class="bar"/>
+<text x="48" y="366" font-size="14" class="tx b">Natural Language Processing</text>
+<text x="48" y="384" font-size="12" class="mu">Electro Pi</text>
+<rect x="30" y="350" width="4" height="34" rx="2" class="bar"/>
+<text x="648" y="392" font-size="14" class="tx b">Computer Vision</text>
+<text x="648" y="410" font-size="12" class="mu">Electro Pi &amp; Kaggle</text>
+<rect x="630" y="376" width="4" height="34" rx="2" class="bar"/>
+</svg>

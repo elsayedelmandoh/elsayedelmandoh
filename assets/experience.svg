@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="966" viewBox="0 0 1200 966" role="img" aria-label="Experience: Data Science Training (Administrative Capital for Urban Development · New Capital, Egypt); DigiLians Program (Egyptian Military Academy / MCIT · New Capital, Egypt); Head of Artificial Intelligence (International Modern School Sayed Galal · Cairo, Egypt); Machine Learning Engineer (Electro Pi · New Cairo, Egypt · Part-time, Hybrid); AI Instructor (Huawei ICT Academy · Egypt · Part-time, Remote)">
+<title>Experience: Data Science Training (Administrative Capital for Urban Development · New Capital, Egypt); DigiLians Program (Egyptian Military Academy / MCIT · New Capital, Egypt); Head of Artificial Intelligence (International Modern School Sayed Galal · Cairo, Egypt); Machine Learning Engineer (Electro Pi · New Cairo, Egypt · Part-time, Hybrid); AI Instructor (Huawei ICT Academy · Egypt · Part-time, Remote)</title>
+<style>
+svg{--bg:#f6f8fa;--bd:#d0d7de;--tx:#1f2328;--mu:#656d76;--ac:#0969da;--ac2:#0891b2;--ok:#1a7f37;--bad:#cf222e;--g1:#ffffff;--g2:#dbeafe}
+@media (prefers-color-scheme: dark){svg{--bg:#161b22;--bd:#30363d;--tx:#e6edf3;--mu:#8b949e;--ac:#38bdf8;--ac2:#22d3ee;--ok:#3fb950;--bad:#f85149;--g1:#0d1117;--g2:#0c2a43}}
+text{font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif}
+.m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+.b{font-weight:700}
+.tx{fill:var(--tx)}.mu{fill:var(--mu)}.ac{fill:var(--ac)}.ok{fill:var(--ok)}.bad{fill:var(--bad)}
+.card{fill:var(--bg);stroke:var(--bd)}
+.chip{fill:none;stroke:var(--ac)}
+.bar{fill:var(--ac)}
+.ln{stroke:var(--bd);fill:none}
+</style>
+<rect x=".5" y=".5" width="1199" height="965" rx="12" class="card"/>
+<line x1="28" y1="36" x2="28" y2="942" style="stroke:var(--ac)" stroke-opacity=".5" stroke-width="2"/>
+<circle cx="28" cy="36" r="6" style="fill:var(--bg);stroke:var(--ac)" stroke-width="2"/>
+<text x="54" y="42.55" font-size="13" class="ac m">Oct - Nov 2026</text>
+<text x="54" y="70.3" font-size="18" class="tx b">Data Science Training (Internship)</text>
+<text x="54" y="88.55" font-size="13" class="mu">Administrative Capital for Urban Development · New Capital, Egypt</text>
+<text x="54" y="116.9" font-size="14" class="tx">Smart-city IoT/GIS data cleaning and integration (Python, SQL/DuckDB), documented quality checks with PII masking (Law 151/2020), KPI pipeline with variance</text>
+<text x="54" y="136.9" font-size="14" class="tx">and root-cause analysis.</text>
+<text x="54" y="162.9" font-size="14" class="tx">Built the AI component of SpaceEye-GeoAI: inspection-file agent with verification log, complaints classifier, dashboard search/filters/map click, chatbot</text>
+<text x="54" y="182.9" font-size="14" class="tx">integration (Python, Streamlit, FastAPI, DuckDB, ChromaDB, Gemini, scikit-learn, Google Earth Engine data).</text>
+<circle cx="28" cy="222" r="6" style="fill:var(--bg);stroke:var(--ac)" stroke-width="2"/>
+<text x="54" y="228.55" font-size="13" class="ac m">Sep 2025 - Dec 2026</text>
+<text x="54" y="256.3" font-size="18" class="tx b">DigiLians Program</text>
+<text x="54" y="274.55" font-size="13" class="mu">Egyptian Military Academy / MCIT · New Capital, Egypt</text>
+<text x="54" y="302.9" font-size="14" class="tx">Selected from 40K+ applicants for the M.Sc. at Queen&#x27;s University.</text>
+<text x="54" y="328.9" font-size="14" class="tx">Workshops with Deloitte (pre-training vs fine-tuning, RAG architectures, passive chatbots to active AI agents, ETL/ELT for GenAI, MLOps lifecycle), IBM</text>
+<text x="54" y="348.9" font-size="14" class="tx">(resume building, networking, STAR interviews) and DotPy (startup fundamentals, freelancing); sessions at Cairo ICT (Cyshield) on AI agents and at EDEX on AI</text>
+<text x="54" y="368.9" font-size="14" class="tx">in drones, air defense and defense systems.</text>
+<circle cx="28" cy="408" r="6" style="fill:var(--bg);stroke:var(--ac)" stroke-width="2"/>
+<text x="54" y="414.55" font-size="13" class="ac m">Oct 2024 - Jun 2025</text>
+<text x="54" y="442.3" font-size="18" class="tx b">Head of Artificial Intelligence</text>
+<text x="54" y="460.55" font-size="13" class="mu">International Modern School Sayed Galal · Cairo, Egypt</text>
+<text x="54" y="488.9" font-size="14" class="tx">Joined as AI teacher (Oct - Nov 2024); promoted to Head of AI (Dec 2024 - Jun 2025), leading AI curriculum development and integration for the school&#x27;s</text>
+<text x="54" y="508.9" font-size="14" class="tx">technology program and the AI teaching team.</text>
+<text x="54" y="534.9" font-size="14" class="tx">Taught Python and AI to Years 5-8 and Grades 7-10 across American and British curricula; trained 25 students in 5 teams for the British Council Code Club</text>
+<text x="54" y="554.9" font-size="14" class="tx">competition; ran internal competitions to prepare students for the Code Challenge Championship (Scratch, Python, AI).</text>
+<circle cx="28" cy="594" r="6" style="fill:var(--bg);stroke:var(--ac)" stroke-width="2"/>
+<text x="54" y="600.55" font-size="13" class="ac m">Aug 2023 - Aug 2025</text>
+<text x="54" y="628.3" font-size="18" class="tx b">Machine Learning Engineer</text>
+<text x="54" y="646.55" font-size="13" class="mu">Electro Pi · New Cairo, Egypt · Part-time, Hybrid</text>
+<text x="54" y="674.9" font-size="14" class="tx">Designed and shipped 15+ production ML systems (harmful-prompt detector for LLMs, customer-service chatbot, code-quality evaluator, medical image analysis,</text>
+<text x="54" y="694.9" font-size="14" class="tx">automated EDA, automated ML).</text>
+<text x="54" y="720.9" font-size="14" class="tx">Semantic search engine (TF-IDF, LSI, LaBSE) at 87% mAP; sentiment pipeline (Naive Bayes + LSTM, NLTK) at 93% test accuracy; zero-code AutoML and AutoEDA</text>
+<text x="54" y="740.9" font-size="14" class="tx">platforms.</text>
+<text x="54" y="766.9" font-size="14" class="tx">Completed 11 specialization tracks (Python, EDA, ML, DL, CV, NLP, LLMs, RAG, Prompt Engineering, LangChain).</text>
+<circle cx="28" cy="806" r="6" style="fill:var(--bg);stroke:var(--ac)" stroke-width="2"/>
+<text x="54" y="812.55" font-size="13" class="ac m">Oct 2022 - Feb 2023</text>
+<text x="54" y="840.3" font-size="18" class="tx b">AI Instructor</text>
+<text x="54" y="858.55" font-size="13" class="mu">Huawei ICT Academy · Egypt · Part-time, Remote</text>
+<text x="54" y="886.9" font-size="14" class="tx">AI Instructor (Dec 2022 - Feb 2023): trained 30+ university students from engineering and AI faculties in Python and machine learning (HCIA syllabus);</text>
+<text x="54" y="906.9" font-size="14" class="tx">wrote session plans, assignments and hands-on labs.</text>
+<text x="54" y="926.9" font-size="14" class="tx">AI Intern (Oct - Nov 2022): completed Huawei&#x27;s HCIA course (AI, machine learning, deep learning) and explored Huawei&#x27;s AI services and tools.</text>
+</svg>
