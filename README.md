@@ -77,7 +77,7 @@ Practice: [problem-solving-python](https://github.com/elsayedelmandoh/problem-so
 <img src="assets/experience.svg" width="100%" alt="Experience: data science training at Administrative Capital for Urban Development (Oct - Nov 2026); DigiLians Program (Sep 2025 - Dec 2026); Head of Artificial Intelligence at International Modern School Sayed Galal (Oct 2024 - Jun 2025); Machine Learning Engineer at Electro Pi (Aug 2023 - Aug 2025, part-time); AI intern then AI instructor at Huawei ICT Academy (Oct 2022 - Feb 2023, part-time)."/>
 
 <img src="assets/h-education.svg" width="100%" alt="Education"/>
-<img src="assets/education.svg" width="100%" alt="Education: M.Sc. Artificial Intelligence & Data Science (Excellent with Honors, CGPA 4.03 / 4.30) at Queen's University, Dec 2026; Aspire Leaders Program at Harvard University, 2024; B.Sc. Artificial Intelligence (Very Good with Honors, CGPA 3.14 / 4.00) at Egyptian Russian University, 2020-2024."/>
+<img src="assets/education.svg" width="100%" alt="Education: M.Sc. Artificial Intelligence & Data Science (Excellent with Honors, CGPA 4.03 / 4.30) at Queen's University, Dec 2026; Aspire Leaders Program at Harvard University, 2024; B.Sc. Artificial Intelligence (Very Good with Honors, CGPA 3.17 / 4.00) at Egyptian Russian University, 2020-2024."/>
 
 <img src="assets/h-certs.svg" width="100%" alt="Certifications"/>
 <img src="assets/certs.svg" width="100%" alt="Certifications: AWS Certified Cloud Practitioner, AWS Academy Graduate (ML for NLP), AWS Machine Learning Foundations, AWS Academy Cloud Foundations, Machine Learning Specialization (Stanford / DeepLearning.AI), Tools of the Trade: Linux and SQL (Google), Introduction to Data Engineering (IBM), Python for Data Science, AI & Development (IBM), LangChain (Electro Pi), Natural Language Processing (Electro Pi), Computer Vision (Electro Pi & Kaggle)."/>
@@ -129,7 +129,7 @@ Off-keyboard: chess, gym, reading about 5GW/6GW warfare.
 
 - **M.Sc. Artificial Intelligence & Data Science (Excellent with Honors, CGPA 4.03 / 4.30)**, Queen's University, Kingston, Canada (Jan 2026 - Dec 2026): thesis on MinimalLM, verbosity-aware decoding for LLMs; supervisor Dr. Rahatara Ferdousi; sponsor Deloitte (mentor collaboration bridging academic LLM research with enterprise AI deployment).
 - **Aspire Leaders Program**, Harvard University (Apr - Aug 2024).
-- **B.Sc. Artificial Intelligence (Very Good with Honors, CGPA 3.14 / 4.00)**, Egyptian Russian University (ERU), Cairo (Oct 2020 - Jul 2024): studied ML, DL, NLP, CV; Russian Language 1 & 2 (A+ in both); represented ERU in AI competitions at AUC, Nile University, Military Technical College and Air Defense College. Graduation project LinkedUp: academic networking platform for the Egyptian education sector connecting students, teachers and universities with relevant jobs via recommendations (Python, Django, REST APIs, ML, cosine similarity).
+- **B.Sc. Artificial Intelligence (Very Good with Honors, CGPA 3.17 / 4.00)**, Egyptian Russian University (ERU), Cairo (Oct 2020 - Jul 2024): studied ML, DL, NLP, CV; Russian Language 1 & 2 (A+ in both); represented ERU in AI competitions at AUC, Nile University, Military Technical College and Air Defense College. Graduation project LinkedUp: academic networking platform for the Egyptian education sector connecting students, teachers and universities with relevant jobs via recommendations (Python, Django, REST APIs, ML, cosine similarity).
 
 ### Certifications
 
