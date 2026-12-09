@@ -56,7 +56,7 @@ Practice: [problem-solving-python](https://github.com/elsayedelmandoh/problem-so
 <img src="assets/divider.svg" width="100%" alt=""/>
 
 <img src="assets/h-activity.svg" width="100%" alt="Activity"/>
-<img src="assets/generated/stats.svg" width="100%" alt="GitHub stats: repositories, stars, commits, followers, contributions in the last year and total lines of code"/>
+<img src="assets/generated/stats.svg" width="100%" alt="GitHub stats: repositories, stars, commits, followers, contributions in the last year, total lines of code, projects and coursework repositories"/>
 <img src="assets/generated/streak.svg" width="100%" alt="Contribution streak: current streak, longest streak and total contributions in the last year"/>
 
 <picture>

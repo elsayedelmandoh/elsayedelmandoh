@@ -160,6 +160,23 @@ def fetch_stats():
                 add=add, dele=dele, contrib_total=cal["totalContributions"], calendar=calendar, langs=langs)
 
 
+def repo_index():
+    """repo counts from repos/README.md, the hand-kept index: {"Projects": 54, "Coursework": 14, ...}."""
+    path = ROOT / "repos" / "README.md"
+    try:
+        text = path.read_text(encoding="utf-8")
+    except FileNotFoundError:
+        return {}
+    counts, section = {}, None
+    for line in text.splitlines():
+        if line.startswith("## "):
+            section = re.sub(r"\s*\(\d+\)\s*$", "", line[3:]).strip()
+            counts[section] = 0
+        elif section and line.startswith("| **["):
+            counts[section] += 1
+    return counts
+
+
 def uptime():
     t = date.today()
     y, m, d = t.year - BIRTHDAY.year, t.month - BIRTHDAY.month, t.day - BIRTHDAY.day
@@ -338,9 +355,18 @@ def build_stats(s):
     svg.text(TILE_X + 20, 210, n(net), 40, "ac", True, bold=True)
     end = svg.text(TILE_X + 20, 248, add, 18, "ok", True)
     svg.text(end + 24, 248, dele, 18, "bad", True)
+    idx = s.get("index") or {}
+    xr = TILE_X + 1144 - 20
+    for i, (lab, val) in enumerate([("Projects", idx.get("Projects", 0)),
+                                    ("Coursework", idx.get("Coursework", 0))]):
+        x = xr - (1 - i) * 200
+        svg.text(x, 164, lab, 13, "mu", True, "end")
+        svg.text(x, 210, n(val), 40, "ac", True, "end", True)
     svg.label = (f"GitHub stats: {n(s['repos'])} repositories, {n(s['stars'])} stars, {n(s['commits'])} commits, "
                  f"{n(s['followers'])} followers, {n(s['contrib_total'])} contributions in the last year, "
-                 f"{n(net)} net lines of code ({add} {dele})")
+                 f"{n(net)} net lines of code ({add} {dele}), "
+                 f"{n((s.get('index') or {}).get('Projects', 0))} projects and "
+                 f"{n((s.get('index') or {}).get('Coursework', 0))} coursework repos")
     return svg.render()
 
 
@@ -409,6 +435,7 @@ def build_langs(s):
 
 if __name__ == "__main__":
     stats = fetch_stats()
+    stats["index"] = repo_index()
     GEN.mkdir(parents=True, exist_ok=True)
     (GEN / "stats.svg").write_text(build_stats(stats), encoding="utf-8")
     (GEN / "streak.svg").write_text(build_streak(stats), encoding="utf-8")
