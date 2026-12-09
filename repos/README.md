@@ -2,7 +2,7 @@
 
 Every repository on this account, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private.
 
-## Projects (56)
+## Projects (54)
 
 - **[Medgenius](https://github.com/elsayedelmandoh/Medgenius)** — AI healthcare platform for faster diagnosis and remote consultation. 16th UGRF Competition.
 - **[egyptian-tts-tiny-voca](https://github.com/elsayedelmandoh/egyptian-tts-tiny-voca)** — Egyptian Arabic and MSA text to speech on the CPU through ONNX Runtime, with samples and measured speed.
@@ -14,7 +14,6 @@ Every repository on this account, grouped by kind, newest first in each group. C
 - **[orchestrate-practice](https://github.com/elsayedelmandoh/orchestrate-practice)** — Practice agent template for the HackerRank Orchestrate hackathon.
 - **[planetx-nasa26](https://github.com/elsayedelmandoh/planetx-nasa26)** — Web tool that blinks SPHEREx sky images over time, built for the 2026 NASA Space Apps Challenge.
 - **[spaceeye-geoai](https://github.com/elsayedelmandoh/spaceeye-geoai)** — Ranks 12 coded R7 compounds for an inspection committee from free satellite data, with a Streamlit dashboard and a hybrid RAG chatbot.
-- **[horus](https://github.com/elsayedelmandoh/horus)** `private` — Project page and documentation for Horus, pointing at horus-df for the implementation.
 - **[atari-rl-benchmarking](https://github.com/elsayedelmandoh/atari-rl-benchmarking)** — Reproducible DQN, PPO and DiscreteSAC benchmarks on Atari 2600, with playback, diagnostics and TensorBoard logs.
 - **[lightweight-speech-emotion-recognition-on-open-datasets](https://github.com/elsayedelmandoh/lightweight-speech-emotion-recognition-on-open-datasets)** — CISC 867 project: six-class speech emotion recognition on RAVDESS, a 150k-parameter 1D CNN against an MFCC and SVM baseline.
 - **[cisc886-cloud-based-conversational-chatbot](https://github.com/elsayedelmandoh/cisc886-cloud-based-conversational-chatbot)** — Cloud-based conversational chatbot on AWS (EC2, EMR, S3): QLoRA fine-tuning with PySpark, served with Ollama and Open WebUI.
@@ -25,7 +24,6 @@ Every repository on this account, grouped by kind, newest first in each group. C
 - **[web-search](https://github.com/elsayedelmandoh/web-search)** — Gradio app that combines Google Search with Gemini for grounded, contextual answers.
 - **[multimodal-chatbot](https://github.com/elsayedelmandoh/multimodal-chatbot)** — Chatbot that takes text and images together and reasons over the visual content.
 - **[instructor-for-agentic-ai](https://github.com/elsayedelmandoh/instructor-for-agentic-ai)** — AI instructor for agentic AI, built with the Groq API and Gradio.
-- **[horus-df](https://github.com/elsayedelmandoh/horus-df)** `private` — Horus implementation: blue team (Arabic and English text detection, account graph analysis, profiling, DFIR forensics) plus red team modules and a C2 orchestrator.
 - **[evaluating-language-models-for-harmful-prompt-detection](https://github.com/elsayedelmandoh/evaluating-language-models-for-harmful-prompt-detection)** — Compares Gemini 1.5 Flash and Claude 3 Sonnet on detecting harmful prompts, with LangChain and prompt engineering.
 - **[skin_cancer_mnist](https://github.com/elsayedelmandoh/skin_cancer_mnist)** — Developed a skin cancer detection model using the VGG16 architecture and the MNIST dataset of skin cancer images. The project involved data preparation,...
 - **[LSI-LaBSE-semantic-search-widebot](https://github.com/elsayedelmandoh/LSI-LaBSE-semantic-search-widebot)** — Semantic search over movie plots with LSI and LaBSE, 87% MAP. Built during a Widebot NLP programme.
@@ -115,11 +113,13 @@ Every repository on this account, grouped by kind, newest first in each group. C
 - **[pykan](https://github.com/elsayedelmandoh/pykan)** — Fork of KindXiaoming/pykan.
 - **[generative-ai-python](https://github.com/elsayedelmandoh/generative-ai-python)** — Fork of google-gemini/deprecated-generative-ai-python.
 
-## Ideas with no code yet (13)
+## Ideas with no code yet (15)
 
+- **[horus](https://github.com/elsayedelmandoh/horus)** `private` — Project page and documentation for Horus, pointing at horus-df for the implementation.
 - **[recon-on-cyber-target](https://github.com/elsayedelmandoh/recon-on-cyber-target)** — Project definition for a multi-agent reconnaissance system: a planner plus specialised OSINT agents. No code yet.
 - **[base-product](https://github.com/elsayedelmandoh/base-product)** `private` — Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own.
 - **[ammit](https://github.com/elsayedelmandoh/ammit)** — Reading list and notes towards a multi-agent project definition. No implementation yet.
+- **[horus-df](https://github.com/elsayedelmandoh/horus-df)** `private` — Horus implementation: blue team (Arabic and English text detection, account graph analysis, profiling, DFIR forensics) plus red team modules and a C2 orchestrator.
 - **[wan](https://github.com/elsayedelmandoh/wan)** `private` — Automation machine learning, data analysis and chatbot.
 - **[mommy](https://github.com/elsayedelmandoh/mommy)** — Reference papers and links for a recommender-system idea.
 - **[elsny3ya](https://github.com/elsayedelmandoh/elsny3ya)** — Freelance work: an intent chatbot that answers in English or Arabic, plus review-sentiment notebooks.
