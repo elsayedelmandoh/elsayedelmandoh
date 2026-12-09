@@ -4,137 +4,151 @@ Every repository on this account, grouped by kind, newest first in each group. C
 
 ## Projects (54)
 
-- **[Medgenius](https://github.com/elsayedelmandoh/Medgenius)** — AI healthcare platform for faster diagnosis and remote consultation. 16th UGRF Competition.
-- **[egyptian-tts-tiny-voca](https://github.com/elsayedelmandoh/egyptian-tts-tiny-voca)** — Egyptian Arabic and MSA text to speech on the CPU through ONNX Runtime, with samples and measured speed.
-- **[egyptian-dialect-agent](https://github.com/elsayedelmandoh/egyptian-dialect-agent)** — Voice agent on a CPU: faster-whisper hears the question, Jais-3-7B or Karnak-6B answers, tiny-voca speaks it back.
-- **[arabic-meeting-interpreter](https://github.com/elsayedelmandoh/arabic-meeting-interpreter)** — Live interpreter in both directions: Arabic speech to English voice in the meeting, and the meeting's English audio back to Arabic text and speech.
-- **[home-visit-whatsapp-bot](https://github.com/elsayedelmandoh/home-visit-whatsapp-bot)** `private` — Arabic WhatsApp home-visit bot for a nurse - pilot.
-- **[whatsapp-bot-templates](https://github.com/elsayedelmandoh/whatsapp-bot-templates)** — Arabic WhatsApp clinic bot: instant replies, appointment booking and reminders on the free WhatsApp Cloud API, n8n and Sheets.
-- **[arabic-hybrid-rag](https://github.com/elsayedelmandoh/arabic-hybrid-rag)** — Hybrid retrieval over Arabic text: BM25 + bge-m3 + reranker feeding ALLaM-7B, with a Langfuse/LangSmith observability guide.
-- **[orchestrate-practice](https://github.com/elsayedelmandoh/orchestrate-practice)** — Practice agent template for the HackerRank Orchestrate hackathon.
-- **[planetx-nasa26](https://github.com/elsayedelmandoh/planetx-nasa26)** — Web tool that blinks SPHEREx sky images over time, built for the 2026 NASA Space Apps Challenge.
-- **[spaceeye-geoai](https://github.com/elsayedelmandoh/spaceeye-geoai)** — Ranks 12 coded R7 compounds for an inspection committee from free satellite data, with a Streamlit dashboard and a hybrid RAG chatbot.
-- **[atari-rl-benchmarking](https://github.com/elsayedelmandoh/atari-rl-benchmarking)** — Reproducible DQN, PPO and DiscreteSAC benchmarks on Atari 2600, with playback, diagnostics and TensorBoard logs.
-- **[lightweight-speech-emotion-recognition-on-open-datasets](https://github.com/elsayedelmandoh/lightweight-speech-emotion-recognition-on-open-datasets)** — CISC 867 project: six-class speech emotion recognition on RAVDESS, a 150k-parameter 1D CNN against an MFCC and SVM baseline.
-- **[cisc886-cloud-based-conversational-chatbot](https://github.com/elsayedelmandoh/cisc886-cloud-based-conversational-chatbot)** — Cloud-based conversational chatbot on AWS (EC2, EMR, S3): QLoRA fine-tuning with PySpark, served with Ollama and Open WebUI.
-- **[Ensemble-Learning-for-Predicting-Bike-Availability-Risk-in-Toronto](https://github.com/elsayedelmandoh/Ensemble-Learning-for-Predicting-Bike-Availability-Risk-in-Toronto)** — Predicting, one hour ahead, whether a Toronto bike-share station will be usable: available, at risk, or empty.
-- **[sentiment-sleuth](https://github.com/elsayedelmandoh/sentiment-sleuth)** — Tests whether classical ML still holds up for sentiment: an SGD pipeline at 0.89 accuracy, built to run cheap.
-- **[russ-rag-based-tutor-for-specific-subjects-genai-queens](https://github.com/elsayedelmandoh/russ-rag-based-tutor-for-specific-subjects-genai-queens)** — Offline RAG tutor that ingests course PDFs and answers with citations, scoped to the student's own material.
-- **[rag-in-production-from-prototype-to-deployment](https://github.com/elsayedelmandoh/rag-in-production-from-prototype-to-deployment)** — Six research notebooks that build a RAG pipeline piece by piece, then the package they feed.
-- **[web-search](https://github.com/elsayedelmandoh/web-search)** — Gradio app that combines Google Search with Gemini for grounded, contextual answers.
-- **[multimodal-chatbot](https://github.com/elsayedelmandoh/multimodal-chatbot)** — Chatbot that takes text and images together and reasons over the visual content.
-- **[instructor-for-agentic-ai](https://github.com/elsayedelmandoh/instructor-for-agentic-ai)** — AI instructor for agentic AI, built with the Groq API and Gradio.
-- **[evaluating-language-models-for-harmful-prompt-detection](https://github.com/elsayedelmandoh/evaluating-language-models-for-harmful-prompt-detection)** — Compares Gemini 1.5 Flash and Claude 3 Sonnet on detecting harmful prompts, with LangChain and prompt engineering.
-- **[skin_cancer_mnist](https://github.com/elsayedelmandoh/skin_cancer_mnist)** — Developed a skin cancer detection model using the VGG16 architecture and the MNIST dataset of skin cancer images. The project involved data preparation,...
-- **[LSI-LaBSE-semantic-search-widebot](https://github.com/elsayedelmandoh/LSI-LaBSE-semantic-search-widebot)** — Semantic search over movie plots with LSI and LaBSE, 87% MAP. Built during a Widebot NLP programme.
-- **[naive-bayes-LSTM-for-sentiment-analysis-NLP-widebot](https://github.com/elsayedelmandoh/naive-bayes-LSTM-for-sentiment-analysis-NLP-widebot)** — Sentiment classification with Naive Bayes and LSTM, built during a Widebot NLP programme.
-- **[Ubuntu-Automated-Customer-Service](https://github.com/elsayedelmandoh/Ubuntu-Automated-Customer-Service)** — Developed a Transformer-based model and fine-tuned GPT-2 for building an automated customer service chatbot using the Ubuntu Dialogue Corpus. The...
-- **[Detection-of-Denial-of-Service](https://github.com/elsayedelmandoh/Detection-of-Denial-of-Service)** — Paper on denial-of-service attacks.
-- **[automated-scrape-events](https://github.com/elsayedelmandoh/automated-scrape-events)** — Tool that scrapes event listings from local sites and structures them for a database, using NER and an LLM.
-- **[Devices-Price-Classification-System-using-Python](https://github.com/elsayedelmandoh/Devices-Price-Classification-System-using-Python)** — Developed a Devices Price Classification System utilizing a pipeline that incorporates StandardScaler, SelectFromModel, and RandomForestClassifier,...
-- **[GemiLla](https://github.com/elsayedelmandoh/GemiLla)** — GemiLla is a Streamlit-based project that allows two conversational agents, Gemini and LLaMA, to engage in interactive discussions. It demonstrates the...
-- **[Sentiment-Analysis-on-Social-Media-Posts-with-LSTM](https://github.com/elsayedelmandoh/Sentiment-Analysis-on-Social-Media-Posts-with-LSTM)** — Developed sentiment analysis to classify social media posts into positive or negative. Utilized NLTK for text preprocessing, TF-IDF for feature extraction,...
-- **[Medical-Image-Analysis-with-VGG16-ResNet-CNN](https://github.com/elsayedelmandoh/Medical-Image-Analysis-with-VGG16-ResNet-CNN)** — Developed multi-models to analyze X-ray images for detecting diseases or abnormalities. Utilized VGG16 with a training accuracy of 74% and a test accuracy...
-- **[code-evaluator](https://github.com/elsayedelmandoh/code-evaluator)** — Streamlit app that reviews submitted code for task alignment, modularity and efficiency, and flags AI-generated solutions.
-- **[AI-Generated-Blog-Generator](https://github.com/elsayedelmandoh/AI-Generated-Blog-Generator)** — Streamlit app that writes a blog post from a title using a text model and a matching image model.
-- **[recognition-id-eru](https://github.com/elsayedelmandoh/recognition-id-eru)** — Streamlit app that reads a university ID card with Tesseract OCR and returns the student's details as a table.
-- **[dashboard_ElectroPI](https://github.com/elsayedelmandoh/dashboard_ElectroPI)** — Streamlit dashboards over an organisation's platform data: activity, subscriptions, course completion, capstone evaluation and grants.
-- **[market_segmentation_neural_networks](https://github.com/elsayedelmandoh/market_segmentation_neural_networks)** — Developed a neural network with 4 Dense layers for market segmentation using customer data. The model achieved a mean absolute error of 2.8181 on training...
-- **[twitter_disaster_classifier](https://github.com/elsayedelmandoh/twitter_disaster_classifier)** — Developed a sentiment analysis pipeline to classify disaster tweets. Utilized NLTK for preprocessing, and fine-tuned the TF-IDF vectorizer and Naive Bayes...
-- **[customer_segmentation](https://github.com/elsayedelmandoh/customer_segmentation)** — Developed a K-means clustering model for customer segmentation and personalization in an e-commerce context. Utilized PCA for dimensionality reduction and...
-- **[automated_ml](https://github.com/elsayedelmandoh/automated_ml)** — AutoML platform covering the whole model lifecycle for classification and regression, no code required.
-- **[detect-terrorists](https://github.com/elsayedelmandoh/detect-terrorists)** — YOLOv8x model that separates civilians from armed individuals and detects weapons. Air Defense College competition.
-- **[Airbnb-Listing-EDA](https://github.com/elsayedelmandoh/Airbnb-Listing-EDA)** — Performed an exploratory data analysis on the Airbnb listings dataset for Amsterdam, revealing that the highest average prices were recorded in 2023, while...
-- **[automated_eda](https://github.com/elsayedelmandoh/automated_eda)** — AutoEDA platform that runs the full exploratory analysis lifecycle, from data acquisition to visualisation.
-- **[tic_tac_toc](https://github.com/elsayedelmandoh/tic_tac_toc)** — Tic-tac-toe on a 3x3 board, three in a row to win.
-- **[sela-health-bot](https://github.com/elsayedelmandoh/sela-health-bot)** — Medical Q&A bot that sorts patient complaints and routes them to the right department. lablab MENA hackathon, Aug 2023.
-- **[Sentiment-analysis-of-public-opinion-related-to-military-operations-politics](https://github.com/elsayedelmandoh/Sentiment-analysis-of-public-opinion-related-to-military-operations-politics)** — Sentiment analysis of public opinion around military operations and politics, at the proposal stage.
-- **[Arabic_Abstractive_Summarization](https://github.com/elsayedelmandoh/Arabic_Abstractive_Summarization)** — Fine-tuning mT5 for Arabic abstractive summarisation, evaluated with ROUGE. Competition entry, Military Technical College.
-- **[Brazilian_E-Commerce](https://github.com/elsayedelmandoh/Brazilian_E-Commerce)** — Predicts whether a Brazilian marketplace order ends with a satisfied customer, from the order's own numbers, with a Streamlit app on top.
-- **[CARD_MATCH_CHALLENGE](https://github.com/elsayedelmandoh/CARD_MATCH_CHALLENGE)** — Card-matching game in Tkinter, hand against the deck.
-- **[persoal_assistant_GPT-3](https://github.com/elsayedelmandoh/persoal_assistant_GPT-3)** — Developed Personal Assistant using OpenAI GPT-3 integrates AI-driven text and speech interactions. This tool offers intelligent responses through both...
-- **[OCR_CNN](https://github.com/elsayedelmandoh/OCR_CNN)** — Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets.
-- **[sentiment_analysis_NLP](https://github.com/elsayedelmandoh/sentiment_analysis_NLP)** — Developed a sentiment analysis to classify text as positive, negative, or neutral. Utilized NLTK for preprocessing and fine-tuned the TF-IDF vectorizer and...
-- **[face-recognition-attendance-system](https://github.com/elsayedelmandoh/face-recognition-attendance-system)** — Webcam face-recognition attendance, in a single notebook.
-- **[Attendance_management_system](https://github.com/elsayedelmandoh/Attendance_management_system)** — Face-recognition attendance: faces are encoded, matched against a known set and logged to a sheet.
-- **[self-driving-car](https://github.com/elsayedelmandoh/self-driving-car)** — Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack.
+| Repo | Description |
+| --- | --- |
+| **[Medgenius](https://github.com/elsayedelmandoh/Medgenius)** | AI healthcare platform for faster diagnosis and remote consultation. 16th UGRF Competition. |
+| **[egyptian-tts-tiny-voca](https://github.com/elsayedelmandoh/egyptian-tts-tiny-voca)** | Egyptian Arabic and MSA text to speech on the CPU through ONNX Runtime, with samples and measured speed. |
+| **[egyptian-dialect-agent](https://github.com/elsayedelmandoh/egyptian-dialect-agent)** | Voice agent on a CPU: faster-whisper hears the question, Jais-3-7B or Karnak-6B answers, tiny-voca speaks it back. |
+| **[arabic-meeting-interpreter](https://github.com/elsayedelmandoh/arabic-meeting-interpreter)** | Live interpreter in both directions: Arabic speech to English voice in the meeting, and the meeting's English audio back to Arabic text and speech. |
+| **[home-visit-whatsapp-bot](https://github.com/elsayedelmandoh/home-visit-whatsapp-bot)** `private` | Arabic WhatsApp home-visit bot for a nurse - pilot. |
+| **[whatsapp-bot-templates](https://github.com/elsayedelmandoh/whatsapp-bot-templates)** | Arabic WhatsApp clinic bot: instant replies, appointment booking and reminders on the free WhatsApp Cloud API, n8n and Sheets. |
+| **[arabic-hybrid-rag](https://github.com/elsayedelmandoh/arabic-hybrid-rag)** | Hybrid retrieval over Arabic text: BM25 + bge-m3 + reranker feeding ALLaM-7B, with a Langfuse/LangSmith observability guide. |
+| **[orchestrate-practice](https://github.com/elsayedelmandoh/orchestrate-practice)** | Practice agent template for the HackerRank Orchestrate hackathon. |
+| **[planetx-nasa26](https://github.com/elsayedelmandoh/planetx-nasa26)** | Web tool that blinks SPHEREx sky images over time, built for the 2026 NASA Space Apps Challenge. |
+| **[spaceeye-geoai](https://github.com/elsayedelmandoh/spaceeye-geoai)** | Ranks 12 coded R7 compounds for an inspection committee from free satellite data, with a Streamlit dashboard and a hybrid RAG chatbot. |
+| **[atari-rl-benchmarking](https://github.com/elsayedelmandoh/atari-rl-benchmarking)** | Reproducible DQN, PPO and DiscreteSAC benchmarks on Atari 2600, with playback, diagnostics and TensorBoard logs. |
+| **[lightweight-speech-emotion-recognition-on-open-datasets](https://github.com/elsayedelmandoh/lightweight-speech-emotion-recognition-on-open-datasets)** | CISC 867 project: six-class speech emotion recognition on RAVDESS, a 150k-parameter 1D CNN against an MFCC and SVM baseline. |
+| **[cisc886-cloud-based-conversational-chatbot](https://github.com/elsayedelmandoh/cisc886-cloud-based-conversational-chatbot)** | Cloud-based conversational chatbot on AWS (EC2, EMR, S3): QLoRA fine-tuning with PySpark, served with Ollama and Open WebUI. |
+| **[Ensemble-Learning-for-Predicting-Bike-Availability-Risk-in-Toronto](https://github.com/elsayedelmandoh/Ensemble-Learning-for-Predicting-Bike-Availability-Risk-in-Toronto)** | Predicting, one hour ahead, whether a Toronto bike-share station will be usable: available, at risk, or empty. |
+| **[sentiment-sleuth](https://github.com/elsayedelmandoh/sentiment-sleuth)** | Tests whether classical ML still holds up for sentiment: an SGD pipeline at 0.89 accuracy, built to run cheap. |
+| **[russ-rag-based-tutor-for-specific-subjects-genai-queens](https://github.com/elsayedelmandoh/russ-rag-based-tutor-for-specific-subjects-genai-queens)** | Offline RAG tutor that ingests course PDFs and answers with citations, scoped to the student's own material. |
+| **[rag-in-production-from-prototype-to-deployment](https://github.com/elsayedelmandoh/rag-in-production-from-prototype-to-deployment)** | Six research notebooks that build a RAG pipeline piece by piece, then the package they feed. |
+| **[web-search](https://github.com/elsayedelmandoh/web-search)** | Gradio app that combines Google Search with Gemini for grounded, contextual answers. |
+| **[multimodal-chatbot](https://github.com/elsayedelmandoh/multimodal-chatbot)** | Chatbot that takes text and images together and reasons over the visual content. |
+| **[instructor-for-agentic-ai](https://github.com/elsayedelmandoh/instructor-for-agentic-ai)** | AI instructor for agentic AI, built with the Groq API and Gradio. |
+| **[evaluating-language-models-for-harmful-prompt-detection](https://github.com/elsayedelmandoh/evaluating-language-models-for-harmful-prompt-detection)** | Compares Gemini 1.5 Flash and Claude 3 Sonnet on detecting harmful prompts, with LangChain and prompt engineering. |
+| **[skin_cancer_mnist](https://github.com/elsayedelmandoh/skin_cancer_mnist)** | Developed a skin cancer detection model using the VGG16 architecture and the MNIST dataset of skin cancer images. The project involved data preparation,... |
+| **[LSI-LaBSE-semantic-search-widebot](https://github.com/elsayedelmandoh/LSI-LaBSE-semantic-search-widebot)** | Semantic search over movie plots with LSI and LaBSE, 87% MAP. Built during a Widebot NLP programme. |
+| **[naive-bayes-LSTM-for-sentiment-analysis-NLP-widebot](https://github.com/elsayedelmandoh/naive-bayes-LSTM-for-sentiment-analysis-NLP-widebot)** | Sentiment classification with Naive Bayes and LSTM, built during a Widebot NLP programme. |
+| **[Ubuntu-Automated-Customer-Service](https://github.com/elsayedelmandoh/Ubuntu-Automated-Customer-Service)** | Developed a Transformer-based model and fine-tuned GPT-2 for building an automated customer service chatbot using the Ubuntu Dialogue Corpus. The... |
+| **[Detection-of-Denial-of-Service](https://github.com/elsayedelmandoh/Detection-of-Denial-of-Service)** | Paper on denial-of-service attacks. |
+| **[automated-scrape-events](https://github.com/elsayedelmandoh/automated-scrape-events)** | Tool that scrapes event listings from local sites and structures them for a database, using NER and an LLM. |
+| **[Devices-Price-Classification-System-using-Python](https://github.com/elsayedelmandoh/Devices-Price-Classification-System-using-Python)** | Developed a Devices Price Classification System utilizing a pipeline that incorporates StandardScaler, SelectFromModel, and RandomForestClassifier,... |
+| **[GemiLla](https://github.com/elsayedelmandoh/GemiLla)** | GemiLla is a Streamlit-based project that allows two conversational agents, Gemini and LLaMA, to engage in interactive discussions. It demonstrates the... |
+| **[Sentiment-Analysis-on-Social-Media-Posts-with-LSTM](https://github.com/elsayedelmandoh/Sentiment-Analysis-on-Social-Media-Posts-with-LSTM)** | Developed sentiment analysis to classify social media posts into positive or negative. Utilized NLTK for text preprocessing, TF-IDF for feature extraction,... |
+| **[Medical-Image-Analysis-with-VGG16-ResNet-CNN](https://github.com/elsayedelmandoh/Medical-Image-Analysis-with-VGG16-ResNet-CNN)** | Developed multi-models to analyze X-ray images for detecting diseases or abnormalities. Utilized VGG16 with a training accuracy of 74% and a test accuracy... |
+| **[code-evaluator](https://github.com/elsayedelmandoh/code-evaluator)** | Streamlit app that reviews submitted code for task alignment, modularity and efficiency, and flags AI-generated solutions. |
+| **[AI-Generated-Blog-Generator](https://github.com/elsayedelmandoh/AI-Generated-Blog-Generator)** | Streamlit app that writes a blog post from a title using a text model and a matching image model. |
+| **[recognition-id-eru](https://github.com/elsayedelmandoh/recognition-id-eru)** | Streamlit app that reads a university ID card with Tesseract OCR and returns the student's details as a table. |
+| **[dashboard_ElectroPI](https://github.com/elsayedelmandoh/dashboard_ElectroPI)** | Streamlit dashboards over an organisation's platform data: activity, subscriptions, course completion, capstone evaluation and grants. |
+| **[market_segmentation_neural_networks](https://github.com/elsayedelmandoh/market_segmentation_neural_networks)** | Developed a neural network with 4 Dense layers for market segmentation using customer data. The model achieved a mean absolute error of 2.8181 on training... |
+| **[twitter_disaster_classifier](https://github.com/elsayedelmandoh/twitter_disaster_classifier)** | Developed a sentiment analysis pipeline to classify disaster tweets. Utilized NLTK for preprocessing, and fine-tuned the TF-IDF vectorizer and Naive Bayes... |
+| **[customer_segmentation](https://github.com/elsayedelmandoh/customer_segmentation)** | Developed a K-means clustering model for customer segmentation and personalization in an e-commerce context. Utilized PCA for dimensionality reduction and... |
+| **[automated_ml](https://github.com/elsayedelmandoh/automated_ml)** | AutoML platform covering the whole model lifecycle for classification and regression, no code required. |
+| **[detect-terrorists](https://github.com/elsayedelmandoh/detect-terrorists)** | YOLOv8x model that separates civilians from armed individuals and detects weapons. Air Defense College competition. |
+| **[Airbnb-Listing-EDA](https://github.com/elsayedelmandoh/Airbnb-Listing-EDA)** | Performed an exploratory data analysis on the Airbnb listings dataset for Amsterdam, revealing that the highest average prices were recorded in 2023, while... |
+| **[automated_eda](https://github.com/elsayedelmandoh/automated_eda)** | AutoEDA platform that runs the full exploratory analysis lifecycle, from data acquisition to visualisation. |
+| **[tic_tac_toc](https://github.com/elsayedelmandoh/tic_tac_toc)** | Tic-tac-toe on a 3x3 board, three in a row to win. |
+| **[sela-health-bot](https://github.com/elsayedelmandoh/sela-health-bot)** | Medical Q&A bot that sorts patient complaints and routes them to the right department. lablab MENA hackathon, Aug 2023. |
+| **[Sentiment-analysis-of-public-opinion-related-to-military-operations-politics](https://github.com/elsayedelmandoh/Sentiment-analysis-of-public-opinion-related-to-military-operations-politics)** | Sentiment analysis of public opinion around military operations and politics, at the proposal stage. |
+| **[Arabic_Abstractive_Summarization](https://github.com/elsayedelmandoh/Arabic_Abstractive_Summarization)** | Fine-tuning mT5 for Arabic abstractive summarisation, evaluated with ROUGE. Competition entry, Military Technical College. |
+| **[Brazilian_E-Commerce](https://github.com/elsayedelmandoh/Brazilian_E-Commerce)** | Predicts whether a Brazilian marketplace order ends with a satisfied customer, from the order's own numbers, with a Streamlit app on top. |
+| **[CARD_MATCH_CHALLENGE](https://github.com/elsayedelmandoh/CARD_MATCH_CHALLENGE)** | Card-matching game in Tkinter, hand against the deck. |
+| **[persoal_assistant_GPT-3](https://github.com/elsayedelmandoh/persoal_assistant_GPT-3)** | Developed Personal Assistant using OpenAI GPT-3 integrates AI-driven text and speech interactions. This tool offers intelligent responses through both... |
+| **[OCR_CNN](https://github.com/elsayedelmandoh/OCR_CNN)** | Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets. |
+| **[sentiment_analysis_NLP](https://github.com/elsayedelmandoh/sentiment_analysis_NLP)** | Developed a sentiment analysis to classify text as positive, negative, or neutral. Utilized NLTK for preprocessing and fine-tuned the TF-IDF vectorizer and... |
+| **[face-recognition-attendance-system](https://github.com/elsayedelmandoh/face-recognition-attendance-system)** | Webcam face-recognition attendance, in a single notebook. |
+| **[Attendance_management_system](https://github.com/elsayedelmandoh/Attendance_management_system)** | Face-recognition attendance: faces are encoded, matched against a known set and logged to a sheet. |
+| **[self-driving-car](https://github.com/elsayedelmandoh/self-driving-car)** | Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack. |
 
 ## Self-study and practice (14)
 
-- **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** — Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023.
-- **[python-crash-course](https://github.com/elsayedelmandoh/python-crash-course)** — Hands-On, Project-Based Introduction to Programming by Eric Matthes.
-- **[Python-for-Data-Science-AI-Development](https://github.com/elsayedelmandoh/Python-for-Data-Science-AI-Development)** — Python for Data Science, AI & Development on Coursera.
-- **[aws_ml_coding](https://github.com/elsayedelmandoh/aws_ml_coding)** — Course work from an AWS machine-learning program, kept as notebooks: three modules, the module labs, a linear-regression lab, and a Python-for-AI set.
-- **[imssg-head-of-artificial-intelligence](https://github.com/elsayedelmandoh/imssg-head-of-artificial-intelligence)** — Classroom material from the AI programme I ran as Head of AI at International Modern School Sayed Galal, 2024-2025.
-- **[problem-solving-python](https://github.com/elsayedelmandoh/problem-solving-python)** — Python problem solving: LeetCode and HackerRank solutions as Jupyter notebooks.
-- **[natural_language_processing](https://github.com/elsayedelmandoh/natural_language_processing)** — NLP notebooks in Python, from the basics to advanced text processing.
-- **[unsupervised_machine_learning](https://github.com/elsayedelmandoh/unsupervised_machine_learning)** — Unsupervised-learning notebooks: k-means, PCA and t-SNE.
-- **[artificial_neural_networks](https://github.com/elsayedelmandoh/artificial_neural_networks)** — Neural networks built three ways: from scratch in NumPy, in TensorFlow and in PyTorch.
-- **[deep_neural_networks](https://github.com/elsayedelmandoh/deep_neural_networks)** — Deep-learning notebooks: data preparation, CNNs, LSTMs, embeddings and inference.
-- **[computer_vision](https://github.com/elsayedelmandoh/computer_vision)** — Computer-vision notebooks in Python, from image basics to advanced processing.
-- **[supervised_machine_learning](https://github.com/elsayedelmandoh/supervised_machine_learning)** — Supervised-learning notebooks, classification and regression, with PyCaret examples.
-- **[explority_data_analysis](https://github.com/elsayedelmandoh/explority_data_analysis)** — Exploratory data analysis notebooks: techniques for finding structure in a dataset.
-- **[python](https://github.com/elsayedelmandoh/python)** — Python scripts and examples, from beginner exercises upward.
+| Repo | Description |
+| --- | --- |
+| **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** | Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023. |
+| **[python-crash-course](https://github.com/elsayedelmandoh/python-crash-course)** | Hands-On, Project-Based Introduction to Programming by Eric Matthes. |
+| **[Python-for-Data-Science-AI-Development](https://github.com/elsayedelmandoh/Python-for-Data-Science-AI-Development)** | Python for Data Science, AI & Development on Coursera. |
+| **[aws_ml_coding](https://github.com/elsayedelmandoh/aws_ml_coding)** | Course work from an AWS machine-learning program, kept as notebooks: three modules, the module labs, a linear-regression lab, and a Python-for-AI set. |
+| **[imssg-head-of-artificial-intelligence](https://github.com/elsayedelmandoh/imssg-head-of-artificial-intelligence)** | Classroom material from the AI programme I ran as Head of AI at International Modern School Sayed Galal, 2024-2025. |
+| **[problem-solving-python](https://github.com/elsayedelmandoh/problem-solving-python)** | Python problem solving: LeetCode and HackerRank solutions as Jupyter notebooks. |
+| **[natural_language_processing](https://github.com/elsayedelmandoh/natural_language_processing)** | NLP notebooks in Python, from the basics to advanced text processing. |
+| **[unsupervised_machine_learning](https://github.com/elsayedelmandoh/unsupervised_machine_learning)** | Unsupervised-learning notebooks: k-means, PCA and t-SNE. |
+| **[artificial_neural_networks](https://github.com/elsayedelmandoh/artificial_neural_networks)** | Neural networks built three ways: from scratch in NumPy, in TensorFlow and in PyTorch. |
+| **[deep_neural_networks](https://github.com/elsayedelmandoh/deep_neural_networks)** | Deep-learning notebooks: data preparation, CNNs, LSTMs, embeddings and inference. |
+| **[computer_vision](https://github.com/elsayedelmandoh/computer_vision)** | Computer-vision notebooks in Python, from image basics to advanced processing. |
+| **[supervised_machine_learning](https://github.com/elsayedelmandoh/supervised_machine_learning)** | Supervised-learning notebooks, classification and regression, with PyCaret examples. |
+| **[explority_data_analysis](https://github.com/elsayedelmandoh/explority_data_analysis)** | Exploratory data analysis notebooks: techniques for finding structure in a dataset. |
+| **[python](https://github.com/elsayedelmandoh/python)** | Python scripts and examples, from beginner exercises upward. |
 
 ## Bachelor's coursework (12)
 
-- **[Hospital_Management_System](https://github.com/elsayedelmandoh/Hospital_Management_System)** — Hospital database schema with a Tkinter desktop front end.
-- **[MindMate](https://github.com/elsayedelmandoh/MindMate)** — App that gives people somewhere private to talk a problem through with an AI chatbot.
-- **[car-system-java](https://github.com/elsayedelmandoh/car-system-java)** — Java exercise in classes and inheritance: a car agency that rents and sells.
-- **[library-DB-system](https://github.com/elsayedelmandoh/library-DB-system)** — Library database design: logical ERD, physical schema, class diagram and the SQL.
-- **[sentiment_analysis](https://github.com/elsayedelmandoh/sentiment_analysis)** — Sentiment-classification deck: TF-IDF and Naive Bayes pipeline at 93%, results visualised.
-- **[Traffic_lights](https://github.com/elsayedelmandoh/Traffic_lights)** — Four-way traffic-light controller with pedestrian crossing, written in Assembly.
-- **[Pharmacy](https://github.com/elsayedelmandoh/Pharmacy)** — Semester 3 coursework.
-- **[Dany_walker](https://github.com/elsayedelmandoh/Dany_walker)** — Written reports on Dandy-Walker malformation and its image processing.
-- **[course_registration_system](https://github.com/elsayedelmandoh/course_registration_system)** — Course-enrolment website: HTML and CSS front end with a C# back end.
-- **[chatbot](https://github.com/elsayedelmandoh/chatbot)** — Semester 6 NLP coursework.
-- **[Rio-Game](https://github.com/elsayedelmandoh/Rio-Game)** — Small Python game with a bot opponent.
-- **[Arduino-menu](https://github.com/elsayedelmandoh/Arduino-menu)** — Arduino menu on a screen, scrolled and set with a rotary encoder.
+| Repo | Description |
+| --- | --- |
+| **[Hospital_Management_System](https://github.com/elsayedelmandoh/Hospital_Management_System)** | Hospital database schema with a Tkinter desktop front end. |
+| **[MindMate](https://github.com/elsayedelmandoh/MindMate)** | App that gives people somewhere private to talk a problem through with an AI chatbot. |
+| **[car-system-java](https://github.com/elsayedelmandoh/car-system-java)** | Java exercise in classes and inheritance: a car agency that rents and sells. |
+| **[library-DB-system](https://github.com/elsayedelmandoh/library-DB-system)** | Library database design: logical ERD, physical schema, class diagram and the SQL. |
+| **[sentiment_analysis](https://github.com/elsayedelmandoh/sentiment_analysis)** | Sentiment-classification deck: TF-IDF and Naive Bayes pipeline at 93%, results visualised. |
+| **[Traffic_lights](https://github.com/elsayedelmandoh/Traffic_lights)** | Four-way traffic-light controller with pedestrian crossing, written in Assembly. |
+| **[Pharmacy](https://github.com/elsayedelmandoh/Pharmacy)** | Semester 3 coursework. |
+| **[Dany_walker](https://github.com/elsayedelmandoh/Dany_walker)** | Written reports on Dandy-Walker malformation and its image processing. |
+| **[course_registration_system](https://github.com/elsayedelmandoh/course_registration_system)** | Course-enrolment website: HTML and CSS front end with a C# back end. |
+| **[chatbot](https://github.com/elsayedelmandoh/chatbot)** | Semester 6 NLP coursework. |
+| **[Rio-Game](https://github.com/elsayedelmandoh/Rio-Game)** | Small Python game with a bot opponent. |
+| **[Arduino-menu](https://github.com/elsayedelmandoh/Arduino-menu)** | Arduino menu on a screen, scrolled and set with a rotary encoder. |
 
 ## Master's deliverables (7)
 
-- **[cisc-856-assignment-3](https://github.com/elsayedelmandoh/cisc-856-assignment-3)** — SARSA and Q-learning on a 10x9 gridworld.
-- **[cisc-856-assignment-2](https://github.com/elsayedelmandoh/cisc-856-assignment-2)** — Four Monte Carlo RL algorithms on a 3x4 gridworld: exploring starts, epsilon-greedy and off-policy weighted importance sampling.
-- **[cisc-856-assignment-1](https://github.com/elsayedelmandoh/cisc-856-assignment-1)** — Gridworld MDP solved with a linear system, value iteration and policy iteration.
-- **[cisc839-assignment-3](https://github.com/elsayedelmandoh/cisc839-assignment-3)** — PR review-effort analysis with k-means and TF-IDF on the MSR 2026 mining-challenge dataset.
-- **[cisc839-assignment-2](https://github.com/elsayedelmandoh/cisc839-assignment-2)** — Regression and survival analysis of AI- versus human-authored pull requests; AI PRs merge 79.5% faster.
-- **[lab8-cicd](https://github.com/elsayedelmandoh/lab8-cicd)** — A small tasks API built to practise CI/CD: Node and Express in front of PostgreSQL, containerised with Docker, with a GitHub Actions pipeline.
-- **[cisc839-assignment-1](https://github.com/elsayedelmandoh/cisc839-assignment-1)** — Whether AI-authored pull requests need more review effort: EDA, hypothesis tests and OLS on 27,640 PRs.
+| Repo | Description |
+| --- | --- |
+| **[cisc-856-assignment-3](https://github.com/elsayedelmandoh/cisc-856-assignment-3)** | SARSA and Q-learning on a 10x9 gridworld. |
+| **[cisc-856-assignment-2](https://github.com/elsayedelmandoh/cisc-856-assignment-2)** | Four Monte Carlo RL algorithms on a 3x4 gridworld: exploring starts, epsilon-greedy and off-policy weighted importance sampling. |
+| **[cisc-856-assignment-1](https://github.com/elsayedelmandoh/cisc-856-assignment-1)** | Gridworld MDP solved with a linear system, value iteration and policy iteration. |
+| **[cisc839-assignment-3](https://github.com/elsayedelmandoh/cisc839-assignment-3)** | PR review-effort analysis with k-means and TF-IDF on the MSR 2026 mining-challenge dataset. |
+| **[cisc839-assignment-2](https://github.com/elsayedelmandoh/cisc839-assignment-2)** | Regression and survival analysis of AI- versus human-authored pull requests; AI PRs merge 79.5% faster. |
+| **[lab8-cicd](https://github.com/elsayedelmandoh/lab8-cicd)** | A small tasks API built to practise CI/CD: Node and Express in front of PostgreSQL, containerised with Docker, with a GitHub Actions pipeline. |
+| **[cisc839-assignment-1](https://github.com/elsayedelmandoh/cisc839-assignment-1)** | Whether AI-authored pull requests need more review effort: EDA, hypothesis tests and OLS on 27,640 PRs. |
 
 ## Forks (9)
 
-- **[camel_tools](https://github.com/elsayedelmandoh/camel_tools)** — Fork of CAMeL-Lab/camel_tools.
-- **[Maha](https://github.com/elsayedelmandoh/Maha)** — Fork of TRoboto/Maha.
-- **[jabarti-llm-from-scratch](https://github.com/elsayedelmandoh/jabarti-llm-from-scratch)** — Fork of bakrianoo/jabarti-llm-from-scratch.
-- **[rag](https://github.com/elsayedelmandoh/rag)** — Fork of bakrianoo/mini-rag.
-- **[Hands-On-Large-Language-Models](https://github.com/elsayedelmandoh/Hands-On-Large-Language-Models)** — Fork of HandsOnLLM/Hands-On-Large-Language-Models.
-- **[generative-ai-for-beginners](https://github.com/elsayedelmandoh/generative-ai-for-beginners)** — Fork of microsoft/generative-ai-for-beginners.
-- **[auto-annotate](https://github.com/elsayedelmandoh/auto-annotate)** — Fork of roboflow/auto-annotate.
-- **[pykan](https://github.com/elsayedelmandoh/pykan)** — Fork of KindXiaoming/pykan.
-- **[generative-ai-python](https://github.com/elsayedelmandoh/generative-ai-python)** — Fork of google-gemini/deprecated-generative-ai-python.
+| Repo | Description |
+| --- | --- |
+| **[camel_tools](https://github.com/elsayedelmandoh/camel_tools)** | Fork of CAMeL-Lab/camel_tools. |
+| **[Maha](https://github.com/elsayedelmandoh/Maha)** | Fork of TRoboto/Maha. |
+| **[jabarti-llm-from-scratch](https://github.com/elsayedelmandoh/jabarti-llm-from-scratch)** | Fork of bakrianoo/jabarti-llm-from-scratch. |
+| **[rag](https://github.com/elsayedelmandoh/rag)** | Fork of bakrianoo/mini-rag. |
+| **[Hands-On-Large-Language-Models](https://github.com/elsayedelmandoh/Hands-On-Large-Language-Models)** | Fork of HandsOnLLM/Hands-On-Large-Language-Models. |
+| **[generative-ai-for-beginners](https://github.com/elsayedelmandoh/generative-ai-for-beginners)** | Fork of microsoft/generative-ai-for-beginners. |
+| **[auto-annotate](https://github.com/elsayedelmandoh/auto-annotate)** | Fork of roboflow/auto-annotate. |
+| **[pykan](https://github.com/elsayedelmandoh/pykan)** | Fork of KindXiaoming/pykan. |
+| **[generative-ai-python](https://github.com/elsayedelmandoh/generative-ai-python)** | Fork of google-gemini/deprecated-generative-ai-python. |
 
 ## Ideas with no code yet (15)
 
-- **[horus](https://github.com/elsayedelmandoh/horus)** `private` — Project page and documentation for Horus, pointing at horus-df for the implementation.
-- **[recon-on-cyber-target](https://github.com/elsayedelmandoh/recon-on-cyber-target)** — Project definition for a multi-agent reconnaissance system: a planner plus specialised OSINT agents. No code yet.
-- **[base-product](https://github.com/elsayedelmandoh/base-product)** `private` — Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own.
-- **[ammit](https://github.com/elsayedelmandoh/ammit)** — Reading list and notes towards a multi-agent project definition. No implementation yet.
-- **[horus-df](https://github.com/elsayedelmandoh/horus-df)** `private` — Horus implementation: blue team (Arabic and English text detection, account graph analysis, profiling, DFIR forensics) plus red team modules and a C2 orchestrator.
-- **[wan](https://github.com/elsayedelmandoh/wan)** `private` — Automation machine learning, data analysis and chatbot.
-- **[mommy](https://github.com/elsayedelmandoh/mommy)** — Reference papers and links for a recommender-system idea.
-- **[elsny3ya](https://github.com/elsayedelmandoh/elsny3ya)** — Freelance work: an intent chatbot that answers in English or Arabic, plus review-sentiment notebooks.
-- **[gimy](https://github.com/elsayedelmandoh/gimy)** — Instagram scraper scripts and the pitch for a reels summariser.
-- **[Voices-of-the-Pharaohs](https://github.com/elsayedelmandoh/Voices-of-the-Pharaohs)** — Egyptian-dialect speech recognition for noisy, overlapping audio. 8th International Competition of the Military Technical College (AIC-2).
-- **[smart-farming](https://github.com/elsayedelmandoh/smart-farming)** — ADC 2023 entry (project 359): zero-pesticide farming with free electricity.
-- **[guardian-angel](https://github.com/elsayedelmandoh/guardian-angel)** — Computer-vision notebooks for activity and feeling recognition, caregiver recognition and clothing segmentation.
-- **[AI_laser_weapon](https://github.com/elsayedelmandoh/AI_laser_weapon)** `private` — Change Makers CM2023.
-- **[3D-printing](https://github.com/elsayedelmandoh/3D-printing)** — "Power of 3D": a Global Sustainability Space Challenge application proposing 3D-printed food personalised for each astronaut.
-- **[JobsX](https://github.com/elsayedelmandoh/JobsX)** — KivyMD job-board app with sign-up and login over a socket server.
+| Repo | Description |
+| --- | --- |
+| **[horus](https://github.com/elsayedelmandoh/horus)** `private` | Project page and documentation for Horus, pointing at horus-df for the implementation. |
+| **[recon-on-cyber-target](https://github.com/elsayedelmandoh/recon-on-cyber-target)** | Project definition for a multi-agent reconnaissance system: a planner plus specialised OSINT agents. No code yet. |
+| **[base-product](https://github.com/elsayedelmandoh/base-product)** `private` | Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own. |
+| **[ammit](https://github.com/elsayedelmandoh/ammit)** | Reading list and notes towards a multi-agent project definition. No implementation yet. |
+| **[horus-df](https://github.com/elsayedelmandoh/horus-df)** `private` | Horus implementation: blue team (Arabic and English text detection, account graph analysis, profiling, DFIR forensics) plus red team modules and a C2 orchestrator. |
+| **[wan](https://github.com/elsayedelmandoh/wan)** `private` | Automation machine learning, data analysis and chatbot. |
+| **[mommy](https://github.com/elsayedelmandoh/mommy)** | Reference papers and links for a recommender-system idea. |
+| **[elsny3ya](https://github.com/elsayedelmandoh/elsny3ya)** | Freelance work: an intent chatbot that answers in English or Arabic, plus review-sentiment notebooks. |
+| **[gimy](https://github.com/elsayedelmandoh/gimy)** | Instagram scraper scripts and the pitch for a reels summariser. |
+| **[Voices-of-the-Pharaohs](https://github.com/elsayedelmandoh/Voices-of-the-Pharaohs)** | Egyptian-dialect speech recognition for noisy, overlapping audio. 8th International Competition of the Military Technical College (AIC-2). |
+| **[smart-farming](https://github.com/elsayedelmandoh/smart-farming)** | ADC 2023 entry (project 359): zero-pesticide farming with free electricity. |
+| **[guardian-angel](https://github.com/elsayedelmandoh/guardian-angel)** | Computer-vision notebooks for activity and feeling recognition, caregiver recognition and clothing segmentation. |
+| **[AI_laser_weapon](https://github.com/elsayedelmandoh/AI_laser_weapon)** `private` | Change Makers CM2023. |
+| **[3D-printing](https://github.com/elsayedelmandoh/3D-printing)** | "Power of 3D": a Global Sustainability Space Challenge application proposing 3D-printed food personalised for each astronaut. |
+| **[JobsX](https://github.com/elsayedelmandoh/JobsX)** | KivyMD job-board app with sign-up and login over a socket server. |
 
 ## Profile and site (2)
 
-- **[elsayedelmandoh.github.io](https://github.com/elsayedelmandoh/elsayedelmandoh.github.io)** — Portfolio site, served on GitHub Pages.
-- **[elsayedelmandoh](https://github.com/elsayedelmandoh/elsayedelmandoh)** — Profile README.
+| Repo | Description |
+| --- | --- |
+| **[elsayedelmandoh.github.io](https://github.com/elsayedelmandoh/elsayedelmandoh.github.io)** | Portfolio site, served on GitHub Pages. |
+| **[elsayedelmandoh](https://github.com/elsayedelmandoh/elsayedelmandoh)** | Profile README. |
 
 ---
 
