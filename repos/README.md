@@ -76,7 +76,7 @@ Every repository on this account, grouped by kind, newest first in each group. C
 - **[explority_data_analysis](https://github.com/elsayedelmandoh/explority_data_analysis)** — Exploratory data analysis notebooks: techniques for finding structure in a dataset.
 - **[python](https://github.com/elsayedelmandoh/python)** — Python scripts and examples, from beginner exercises upward.
 
-## University coursework (12)
+## Bachelor's coursework (12)
 
 - **[Hospital_Management_System](https://github.com/elsayedelmandoh/Hospital_Management_System)** — Hospital database schema with a Tkinter desktop front end.
 - **[MindMate](https://github.com/elsayedelmandoh/MindMate)** — App that gives people somewhere private to talk a problem through with an AI chatbot.
