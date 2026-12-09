@@ -2,7 +2,7 @@
 
 Every repository on this account, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private.
 
-## Projects (63)
+## Projects (56)
 
 - **[Medgenius](https://github.com/elsayedelmandoh/Medgenius)** — AI healthcare platform for faster diagnosis and remote consultation. 16th UGRF Competition.
 - **[egyptian-tts-tiny-voca](https://github.com/elsayedelmandoh/egyptian-tts-tiny-voca)** — Egyptian Arabic and MSA text to speech on the CPU through ONNX Runtime, with samples and measured speed.
@@ -30,10 +30,6 @@ Every repository on this account, grouped by kind, newest first in each group. C
 - **[skin_cancer_mnist](https://github.com/elsayedelmandoh/skin_cancer_mnist)** — Developed a skin cancer detection model using the VGG16 architecture and the MNIST dataset of skin cancer images. The project involved data preparation,...
 - **[LSI-LaBSE-semantic-search-widebot](https://github.com/elsayedelmandoh/LSI-LaBSE-semantic-search-widebot)** — Semantic search over movie plots with LSI and LaBSE, 87% MAP. Built during a Widebot NLP programme.
 - **[naive-bayes-LSTM-for-sentiment-analysis-NLP-widebot](https://github.com/elsayedelmandoh/naive-bayes-LSTM-for-sentiment-analysis-NLP-widebot)** — Sentiment classification with Naive Bayes and LSTM, built during a Widebot NLP programme.
-- **[elsny3ya](https://github.com/elsayedelmandoh/elsny3ya)** — Freelance work: an intent chatbot that answers in English or Arabic, plus review-sentiment notebooks.
-- **[Voices-of-the-Pharaohs](https://github.com/elsayedelmandoh/Voices-of-the-Pharaohs)** — Egyptian-dialect speech recognition for noisy, overlapping audio. 8th International Competition of the Military Technical College (AIC-2).
-- **[smart-farming](https://github.com/elsayedelmandoh/smart-farming)** — ADC 2023 entry (project 359): zero-pesticide farming with free electricity.
-- **[guardian-angel](https://github.com/elsayedelmandoh/guardian-angel)** — Computer-vision notebooks for activity and feeling recognition, caregiver recognition and clothing segmentation.
 - **[Ubuntu-Automated-Customer-Service](https://github.com/elsayedelmandoh/Ubuntu-Automated-Customer-Service)** — Developed a Transformer-based model and fine-tuned GPT-2 for building an automated customer service chatbot using the Ubuntu Dialogue Corpus. The...
 - **[Detection-of-Denial-of-Service](https://github.com/elsayedelmandoh/Detection-of-Denial-of-Service)** — Paper on denial-of-service attacks.
 - **[automated-scrape-events](https://github.com/elsayedelmandoh/automated-scrape-events)** — Tool that scrapes event listings from local sites and structures them for a database, using NER and an LLM.
@@ -63,10 +59,7 @@ Every repository on this account, grouped by kind, newest first in each group. C
 - **[sentiment_analysis_NLP](https://github.com/elsayedelmandoh/sentiment_analysis_NLP)** — Developed a sentiment analysis to classify text as positive, negative, or neutral. Utilized NLTK for preprocessing and fine-tuned the TF-IDF vectorizer and...
 - **[face-recognition-attendance-system](https://github.com/elsayedelmandoh/face-recognition-attendance-system)** — Webcam face-recognition attendance, in a single notebook.
 - **[Attendance_management_system](https://github.com/elsayedelmandoh/Attendance_management_system)** — Face-recognition attendance: faces are encoded, matched against a known set and logged to a sheet.
-- **[AI_laser_weapon](https://github.com/elsayedelmandoh/AI_laser_weapon)** `private` — Change Makers CM2023.
 - **[self-driving-car](https://github.com/elsayedelmandoh/self-driving-car)** — Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack.
-- **[3D-printing](https://github.com/elsayedelmandoh/3D-printing)** — "Power of 3D": a Global Sustainability Space Challenge application proposing 3D-printed food personalised for each astronaut.
-- **[JobsX](https://github.com/elsayedelmandoh/JobsX)** — KivyMD job-board app with sign-up and login over a socket server.
 
 ## Self-study and practice (14)
 
@@ -122,14 +115,21 @@ Every repository on this account, grouped by kind, newest first in each group. C
 - **[pykan](https://github.com/elsayedelmandoh/pykan)** — Fork of KindXiaoming/pykan.
 - **[generative-ai-python](https://github.com/elsayedelmandoh/generative-ai-python)** — Fork of google-gemini/deprecated-generative-ai-python.
 
-## Ideas with no code yet (6)
+## Ideas with no code yet (13)
 
 - **[recon-on-cyber-target](https://github.com/elsayedelmandoh/recon-on-cyber-target)** — Project definition for a multi-agent reconnaissance system: a planner plus specialised OSINT agents. No code yet.
 - **[base-product](https://github.com/elsayedelmandoh/base-product)** `private` — Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own.
 - **[ammit](https://github.com/elsayedelmandoh/ammit)** — Reading list and notes towards a multi-agent project definition. No implementation yet.
 - **[wan](https://github.com/elsayedelmandoh/wan)** `private` — Automation machine learning, data analysis and chatbot.
 - **[mommy](https://github.com/elsayedelmandoh/mommy)** — Reference papers and links for a recommender-system idea.
+- **[elsny3ya](https://github.com/elsayedelmandoh/elsny3ya)** — Freelance work: an intent chatbot that answers in English or Arabic, plus review-sentiment notebooks.
 - **[gimy](https://github.com/elsayedelmandoh/gimy)** — Instagram scraper scripts and the pitch for a reels summariser.
+- **[Voices-of-the-Pharaohs](https://github.com/elsayedelmandoh/Voices-of-the-Pharaohs)** — Egyptian-dialect speech recognition for noisy, overlapping audio. 8th International Competition of the Military Technical College (AIC-2).
+- **[smart-farming](https://github.com/elsayedelmandoh/smart-farming)** — ADC 2023 entry (project 359): zero-pesticide farming with free electricity.
+- **[guardian-angel](https://github.com/elsayedelmandoh/guardian-angel)** — Computer-vision notebooks for activity and feeling recognition, caregiver recognition and clothing segmentation.
+- **[AI_laser_weapon](https://github.com/elsayedelmandoh/AI_laser_weapon)** `private` — Change Makers CM2023.
+- **[3D-printing](https://github.com/elsayedelmandoh/3D-printing)** — "Power of 3D": a Global Sustainability Space Challenge application proposing 3D-printed food personalised for each astronaut.
+- **[JobsX](https://github.com/elsayedelmandoh/JobsX)** — KivyMD job-board app with sign-up and login over a socket server.
 
 ## Profile and site (2)
 
