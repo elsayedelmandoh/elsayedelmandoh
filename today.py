@@ -1,6 +1,7 @@
 """builds dark_mode.svg + light_mode.svg for the github profile readme.
 needs env ACCESS_TOKEN (classic PAT: repo + read:user). no token = offline preview with dummy numbers.
 """
+import json
 import os
 from datetime import date, datetime
 from html import escape
@@ -9,6 +10,7 @@ from pathlib import Path
 import re
 
 import requests
+from concurrent.futures import ThreadPoolExecutor
 
 from tools.svgkit import Svg
 
@@ -43,10 +45,30 @@ load_env(ROOT / ".env")
 TOKEN = os.environ.get("ACCESS_TOKEN")
 
 
+import time
+
+
+def _req(method, url, **kw):
+    """request with retries on transient github/network failures."""
+    last = None
+    for attempt in range(6):
+        try:
+            r = requests.request(method, url, timeout=60, **kw)
+            if r.status_code in (429, 500, 502, 503, 504):
+                last = f"HTTP {r.status_code}"
+                time.sleep(2 * (attempt + 1))
+                continue
+            r.raise_for_status()
+            return r
+        except (requests.ConnectionError, requests.Timeout) as exc:
+            last = str(exc)
+            time.sleep(2 * (attempt + 1))
+    raise RuntimeError(f"giving up on {url}: {last}")
+
+
 def gql(query, variables):
-    r = requests.post(API, json={"query": query, "variables": variables},
-                      headers={"Authorization": f"bearer {TOKEN}"}, timeout=60)
-    r.raise_for_status()
+    r = _req("POST", API, json={"query": query, "variables": variables},
+             headers={"Authorization": f"bearer {TOKEN}"})
     data = r.json()
     if "errors" in data:
         raise RuntimeError(data["errors"])
@@ -88,6 +110,80 @@ def rank_langs(items):
     return keep + ([("Other", OTHER_COLOR, rest)] if rest else [])
 
 
+def list_branches(owner, name):
+    """every branch name in one repo (rest, 100 per page)."""
+    out, page = [], 1
+    while True:
+        r = _req("GET", f"https://api.github.com/repos/{owner}/{name}/branches",
+                 params={"per_page": 100, "page": page},
+                 headers={"Authorization": f"bearer {TOKEN}"})
+        page_items = r.json()
+        out += [b["name"] for b in page_items]
+        if len(page_items) < 100:
+            return out
+        page += 1
+
+
+def branch_authored(owner, name, branch, uid):
+    """{oid: parent count} for the commits he authored reachable from one branch."""
+    seen = {}
+    if True:
+        cursor = None
+        while True:
+            h = gql("""query($o:String!,$n:String!,$q:String!,$uid:ID!,$c:String){
+                repository(owner:$o,name:$n){ref(qualifiedName:$q){target{... on Commit{
+                history(first:100,after:$c,author:{id:$uid}){
+                pageInfo{hasNextPage endCursor} nodes{oid parents(first:2){totalCount}}}}}}}}""",
+                    {"o": owner, "n": name, "q": f"refs/heads/{branch}", "uid": uid, "c": cursor}
+                    )["repository"]["ref"]
+            if not h or not h["target"]:
+                break
+            h = h["target"]["history"]
+            for n in h["nodes"]:
+                seen[n["oid"]] = n["parents"]["totalCount"]
+            if not h["pageInfo"]["hasNextPage"]:
+                break
+            cursor = h["pageInfo"]["endCursor"]
+    return seen
+
+
+BRANCH_CACHE = ROOT / ".branchwalk.json"
+
+
+def all_authored_commits(owned, uid):
+    """{oid: parent count} for every commit he authored on any branch of any repo he owns.
+
+    branches are listed first (rest, parallel per repo) then walked in parallel per
+    branch, because one repo can hold over a hundred branches and walking them one
+    repo at a time makes that repo the whole build time.
+    """
+    key = sorted((r["owner"]["login"], r["name"]) for r in owned)
+    if BRANCH_CACHE.exists():
+        c = json.loads(BRANCH_CACHE.read_text(encoding="utf-8"))
+        if c.get("key") == key and c.get("uid") == uid and "per_repo" in c:
+            print("branch walk: cache hit,", len(c["authored"]), "commits")
+            return c["authored"], c["per_repo"]
+    t0 = time.time()
+    with ThreadPoolExecutor(max_workers=16) as pool:
+        lists = list(pool.map(
+            lambda r: (r["owner"]["login"], r["name"],
+                       list_branches(r["owner"]["login"], r["name"])), owned))
+    pairs = [(o, n, b) for o, n, bs in lists for b in bs]
+    print("branch walk: %d branches in %d repos, listed in %.1fs"
+          % (len(pairs), len(lists), time.time() - t0))
+    with ThreadPoolExecutor(max_workers=32) as pool:
+        maps = list(pool.map(lambda p: branch_authored(p[0], p[1], p[2], uid), pairs))
+    authored, by_repo = {}, {}
+    for (o, n, _b), m in zip(pairs, maps):
+        authored.update(m)
+        by_repo.setdefault(n, set()).update(m)
+    per_repo = {n: len(oids) for n, oids in by_repo.items()}
+    print("branch walk: %d authored commits in %.1fs" % (len(authored), time.time() - t0))
+    BRANCH_CACHE.write_text(json.dumps({"key": key, "uid": uid, "authored": authored,
+                                        "per_repo": per_repo}), encoding="utf-8")
+    return authored, per_repo
+
+
 def fetch_stats():
     if not TOKEN:
         print("no ACCESS_TOKEN -> offline preview with dummy numbers")
@@ -119,7 +215,8 @@ def fetch_stats():
     # commits he authored on each repo's default branch, and the lines of code
     # those commits added and removed. counted per repo, not from the opaque
     # contributionsCollection field, so the number does not depend on the token.
-    add = dele = commits = 0
+    add = dele = 0
+    default_oids = set()
     for r in repos:
         if not r["defaultBranchRef"]:
             continue
@@ -127,17 +224,24 @@ def fetch_stats():
         while True:
             h = gql("""query($o:String!,$n:String!,$uid:ID!,$c:String){repository(owner:$o,name:$n){
                 defaultBranchRef{target{... on Commit{history(first:100,after:$c,author:{id:$uid}){
-                totalCount pageInfo{hasNextPage endCursor} nodes{additions deletions}}}}}}}""",
+                totalCount pageInfo{hasNextPage endCursor} nodes{oid additions deletions}}}}}}}""",
                     {"o": r["owner"]["login"], "n": r["name"], "uid": uid, "c": cursor}
                     )["repository"]["defaultBranchRef"]["target"]["history"]
-            if cursor is None and r["owner"]["login"] == USER:
-                commits += h["totalCount"]
             for n in h["nodes"]:
                 add += n["additions"]
                 dele += n["deletions"]
+                if r["owner"]["login"] == USER:
+                    default_oids.add(n["oid"])
             if not h["pageInfo"]["hasNextPage"]:
                 break
             cursor = h["pageInfo"]["endCursor"]
+
+    # every commit he authored, on every branch of every repo he owns
+    owned = [r for r in repos if r["owner"]["login"] == USER]
+    authored, per_repo = all_authored_commits(owned, uid)
+    commits = len(authored)
+    merges = sum(1 for parents in authored.values() if parents >= 2)
+    non_default = len(set(authored) - default_oids)
 
     # contribution calendar, default last-year window
     cal = gql("""query($l:String!){user(login:$l){contributionsCollection{contributionCalendar{
@@ -151,6 +255,7 @@ def fetch_stats():
     return dict(repos=u["repositories"]["totalCount"],
                 contributed=u["repositoriesContributedTo"]["totalCount"],
                 stars=stars, commits=commits, followers=u["followers"]["totalCount"],
+                merges=merges, non_default=non_default, repos_with_commits=sum(1 for c in per_repo.values() if c),
                 add=add, dele=dele, contrib_total=cal["totalContributions"], calendar=calendar, langs=langs)
 
 
