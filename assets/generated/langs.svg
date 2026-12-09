@@ -16,11 +16,11 @@ text{font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif}
 <rect x=".5" y=".5" width="1199" height="145" rx="12" class="card"/>
 <text x="28" y="34" font-size="14" class="mu m">Top languages</text>
 <clipPath id="bc"><rect x="28" y="48" width="1144" height="14" rx="7"/></clipPath><g clip-path="url(#bc)">
-<rect x="28.00" y="48" width="561.94" height="14" fill="#3572A5"/>
-<rect x="589.94" y="48" width="485.43" height="14" fill="#e34c26"/>
-<rect x="1075.36" y="48" width="47.06" height="14" fill="#f1e05a"/>
-<rect x="1122.42" y="48" width="25.23" height="14" fill="#663399"/>
-<rect x="1147.64" y="48" width="11.85" height="14" fill="#3178c6"/>
+<rect x="28.00" y="48" width="562.03" height="14" fill="#3572A5"/>
+<rect x="590.03" y="48" width="485.34" height="14" fill="#e34c26"/>
+<rect x="1075.38" y="48" width="47.05" height="14" fill="#f1e05a"/>
+<rect x="1122.42" y="48" width="25.22" height="14" fill="#663399"/>
+<rect x="1147.65" y="48" width="11.85" height="14" fill="#3178c6"/>
 <rect x="1159.49" y="48" width="12.51" height="14" fill="#8b949e"/>
 </g>
 <circle cx="33" cy="92" r="5" fill="#3572A5"/>
