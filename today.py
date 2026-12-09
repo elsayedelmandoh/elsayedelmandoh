@@ -116,18 +116,10 @@ def fetch_stats():
 
     stars = sum(r["stargazerCount"] for r in repos if r["owner"]["login"] == USER)
 
-    # commits, year by year (api caps contributionsCollection at 1 year)
-    commits = 0
-    start_year = datetime.fromisoformat(u["createdAt"].replace("Z", "+00:00")).year
-    for y in range(start_year, date.today().year + 1):
-        c = gql("""query($l:String!,$f:DateTime!,$t:DateTime!){user(login:$l){
-            contributionsCollection(from:$f,to:$t){totalCommitContributions restrictedContributionsCount}}}""",
-                {"l": USER, "f": f"{y}-01-01T00:00:00Z", "t": f"{y}-12-31T23:59:59Z"}
-                )["user"]["contributionsCollection"]
-        commits += c["totalCommitContributions"] + c["restrictedContributionsCount"]
-
-    # lines of code: sum additions/deletions of MY commits on each default branch
-    add = dele = 0
+    # commits he authored on each repo's default branch, and the lines of code
+    # those commits added and removed. counted per repo, not from the opaque
+    # contributionsCollection field, so the number does not depend on the token.
+    add = dele = commits = 0
     for r in repos:
         if not r["defaultBranchRef"]:
             continue
@@ -135,9 +127,11 @@ def fetch_stats():
         while True:
             h = gql("""query($o:String!,$n:String!,$uid:ID!,$c:String){repository(owner:$o,name:$n){
                 defaultBranchRef{target{... on Commit{history(first:100,after:$c,author:{id:$uid}){
-                pageInfo{hasNextPage endCursor} nodes{additions deletions}}}}}}}""",
+                totalCount pageInfo{hasNextPage endCursor} nodes{additions deletions}}}}}}}""",
                     {"o": r["owner"]["login"], "n": r["name"], "uid": uid, "c": cursor}
                     )["repository"]["defaultBranchRef"]["target"]["history"]
+            if cursor is None and r["owner"]["login"] == USER:
+                commits += h["totalCount"]
             for n in h["nodes"]:
                 add += n["additions"]
                 dele += n["deletions"]
