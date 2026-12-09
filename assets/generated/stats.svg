@@ -31,13 +31,15 @@ text{font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif}
 <text x="972" y="48" font-size="13" class="mu">Contributions</text>
 <text x="972" y="86" font-size="30" class="ac m b">2,099</text>
 <text x="972" y="108" font-size="12" class="mu">Last year</text>
-<rect x="28" y="136" width="1144" height="134" rx="10" class="card" style="stroke:var(--ac)" stroke-width="1.5"/>
-<text x="48" y="164" font-size="13" class="mu">Lines of code</text>
-<text x="48" y="210" font-size="40" class="ac m b">2,646,043</text>
-<text x="48" y="248" font-size="18" class="ok m">+3,415,083</text>
-<text x="180" y="248" font-size="18" class="bad m">-769,040</text>
-<text x="952" y="164" font-size="13" class="mu m" text-anchor="end">Projects</text>
-<text x="952" y="210" font-size="40" class="ac m b" text-anchor="end">54</text>
-<text x="1152" y="164" font-size="13" class="mu m" text-anchor="end">Coursework</text>
-<text x="1152" y="210" font-size="40" class="ac m b" text-anchor="end">14</text>
+<rect x="28" y="136" width="370" height="134" rx="10" class="card" style="stroke:var(--ac)" stroke-width="1.5"/>
+<text x="44" y="164" font-size="13" class="mu">Lines of code</text>
+<text x="44" y="210" font-size="40" class="ac m b">2,646,043</text>
+<text x="44" y="248" font-size="18" class="ok m">+3,415,083</text>
+<text x="176" y="248" font-size="18" class="bad m">-769,040</text>
+<rect x="414" y="136" width="370" height="134" rx="10" class="card"/>
+<text x="430" y="164" font-size="13" class="mu">Projects</text>
+<text x="430" y="210" font-size="40" class="ac m b">54</text>
+<rect x="800" y="136" width="370" height="134" rx="10" class="card"/>
+<text x="816" y="164" font-size="13" class="mu">Coursework</text>
+<text x="816" y="210" font-size="40" class="ac m b">14</text>
 </svg>

@@ -341,6 +341,7 @@ def tile(s, x, y, w, h, label, value, sub=None, size=30):
 
 def build_stats(s):
     n = lambda x: f"{x:,}"
+    idx = s.get("index") or {}
     svg = Svg(1200, 290, "github stats")
     tiles = [("Repositories", n(s["repos"]), f'+ {n(s["contributed"])} contributed to'),
              ("Stars", n(s["stars"]), None), ("Commits", n(s["commits"]), None),
@@ -348,25 +349,28 @@ def build_stats(s):
              ("Contributions", n(s["contrib_total"]), "Last year")]
     for i, (lab, val, sub) in enumerate(tiles):
         tile(svg, TILE_X + i * (TILE_W + TILE_GAP), 20, TILE_W, 100, lab, val, sub)
+
+    # middle row: three cards on the same three-column grid as the streak row
+    w3 = (1144 - 2 * TILE_GAP) // 3
+    y2, h2 = 136, 134
     net, add, dele = s["add"] - s["dele"], f'+{s["add"]:,}', f'-{s["dele"]:,}'
-    svg.add(f'<rect x="{TILE_X}" y="136" width="1144" height="134" rx="10" class="card" '
+    svg.add(f'<rect x="{TILE_X}" y="{y2}" width="{w3}" height="{h2}" rx="10" class="card" '
             'style="stroke:var(--ac)" stroke-width="1.5"/>')
-    svg.text(TILE_X + 20, 164, "Lines of code", 13, "mu")
-    svg.text(TILE_X + 20, 210, n(net), 40, "ac", True, bold=True)
-    end = svg.text(TILE_X + 20, 248, add, 18, "ok", True)
-    svg.text(end + 24, 248, dele, 18, "bad", True)
-    idx = s.get("index") or {}
-    xr = TILE_X + 1144 - 20
+    svg.text(TILE_X + 16, y2 + 28, "Lines of code", 13, "mu")
+    svg.text(TILE_X + 16, y2 + 74, n(net), 40, "ac", True, bold=True)
+    end_x = svg.text(TILE_X + 16, y2 + 112, add, 18, "ok", True)
+    svg.text(end_x + 24, y2 + 112, dele, 18, "bad", True)
     for i, (lab, val) in enumerate([("Projects", idx.get("Projects", 0)),
-                                    ("Coursework", idx.get("Coursework", 0))]):
-        x = xr - (1 - i) * 200
-        svg.text(x, 164, lab, 13, "mu", True, "end")
-        svg.text(x, 210, n(val), 40, "ac", True, "end", True)
+                                    ("Coursework", idx.get("Coursework", 0))], start=1):
+        x = TILE_X + i * (w3 + TILE_GAP)
+        svg.add(f'<rect x="{x}" y="{y2}" width="{w3}" height="{h2}" rx="10" class="card"/>')
+        svg.text(x + 16, y2 + 28, lab, 13, "mu")
+        svg.text(x + 16, y2 + 74, n(val), 40, "ac", True, bold=True)
+
     svg.label = (f"GitHub stats: {n(s['repos'])} repositories, {n(s['stars'])} stars, {n(s['commits'])} commits, "
                  f"{n(s['followers'])} followers, {n(s['contrib_total'])} contributions in the last year, "
                  f"{n(net)} net lines of code ({add} {dele}), "
-                 f"{n((s.get('index') or {}).get('Projects', 0))} projects and "
-                 f"{n((s.get('index') or {}).get('Coursework', 0))} coursework repos")
+                 f"{n(idx.get('Projects', 0))} projects and {n(idx.get('Coursework', 0))} coursework repos")
     return svg.render()
 
 
