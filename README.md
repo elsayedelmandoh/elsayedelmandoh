@@ -20,7 +20,7 @@
 <img src="assets/divider.svg" width="100%" alt=""/>
 
 <img src="assets/h-about.svg" width="100%" alt="About"/>
-<img src="assets/about.svg" width="100%" alt="NLP & LLM engineer with 2+ years of experience delivering 15+ ML systems, specializing in RAG pipelines, AI agents (LangChain, LangGraph), LLM fine-tuning, and sentiment analysis. M.Sc. in AI & Data Science from Queen's University (Dec 2026, Excellent with Honors, CGPA 4.03 / 4.30), with research on LLM decoding optimization that reduced output tokens. Proficient in Python, PyTorch, Hugging Face, FastAPI, Docker, AWS, SQL and Git. Languages: Arabic, English, Russian (basics).
+<img src="assets/about.svg" width="100%" alt="AI Engineer, ML Engineer and LLM Engineer with 2+ years building ML and LLM systems: RAG pipelines, AI agents, LLM fine-tuning and sentiment analysis. M.Sc. in AI & Data Science from Queen's University (Dec 2026, Excellent with Honors, CGPA 4.03 / 4.30), with research on LLM decoding optimization that reduced output tokens. Proficient in Python, PyTorch, Hugging Face, FastAPI, Docker, AWS, SQL and Git. Languages: Arabic, English, Russian (basics).
 Off-keyboard: chess, gym, 5GW/6GW warfare."/>
 
 <img src="assets/h-focus.svg" width="100%" alt="Current Focus"/>
@@ -110,7 +110,7 @@ Repos: [Arabic_Abstractive_Summarization](https://github.com/elsayedelmandoh/Ara
 
 ### About
 
-NLP & LLM engineer with 2+ years of experience delivering 15+ ML systems, specializing in RAG pipelines, AI agents (LangChain, LangGraph), LLM fine-tuning, and sentiment analysis.
+AI Engineer, ML Engineer and LLM Engineer with 2+ years building ML and LLM systems: RAG pipelines, AI agents, LLM fine-tuning and sentiment analysis.
 
 M.Sc. in AI & Data Science from Queen's University (Dec 2026, Excellent with Honors, CGPA 4.03 / 4.30), with research on LLM decoding optimization that reduced output tokens. Proficient in Python, PyTorch, Hugging Face, FastAPI, Docker, AWS, SQL and Git.
 
@@ -122,7 +122,7 @@ Off-keyboard: chess, gym, reading about 5GW/6GW warfare.
 - **Data Science Training (Internship)**, Administrative Capital for Urban Development, New Capital, Egypt (Oct - Nov 2026): smart-city IoT/GIS data cleaning and integration (Python, SQL/DuckDB), documented quality checks with PII masking (Law 151/2020), KPI pipeline with variance and root-cause analysis. Built the AI component of SpaceEye-GeoAI: inspection-file agent with verification log, complaints classifier, dashboard search/filters/map click, chatbot integration (Python, Streamlit, FastAPI, DuckDB, ChromaDB, Gemini, scikit-learn, Google Earth Engine data).
 - **DigiLians Program**, Egyptian Military Academy / MCIT, New Capital, Egypt (Sep 2025 - Dec 2026): selected from 40K+ applicants for the M.Sc. at Queen's University. Workshops with Deloitte (pre-training vs fine-tuning, RAG architectures, passive chatbots to active AI agents, ETL/ELT for GenAI, MLOps lifecycle), IBM (resume building, networking, STAR interviews) and DotPy (startup fundamentals, freelancing); sessions at Cairo ICT (Cyshield) on AI agents and at EDEX on AI in drones, air defense and defense systems.
 - **Head of Artificial Intelligence**, International Modern School Sayed Galal, Cairo, Egypt (Oct 2024 - Jun 2025): joined as AI teacher (Oct - Nov 2024), then Head of AI (Dec 2024 - Jun 2025) leading AI curriculum development and the AI teaching team. Taught Python and AI to Years 5-8 and Grades 7-10 across American and British curricula; trained 25 students in 5 teams for the British Council Code Club competition; ran internal competitions for the Code Challenge Championship (Scratch, Python, AI).
-- **Machine Learning Engineer**, Electro Pi, New Cairo, Egypt (Aug 2023 - Aug 2025, part-time, hybrid): designed and shipped 15+ production ML systems (harmful-prompt detector for LLMs, customer-service chatbot, code-quality evaluator, medical image analysis, automated EDA, automated ML); semantic search engine (TF-IDF, LSI, LaBSE) at 87% mAP; sentiment pipeline (Naive Bayes + LSTM, NLTK) at 93% test accuracy; zero-code AutoML and AutoEDA platforms; completed 11 specialization tracks (Python, EDA, ML, DL, CV, NLP, LLMs, RAG, Prompt Engineering, LangChain).
+- **Machine Learning Engineer**, Electro Pi, New Cairo, Egypt (Aug 2023 - Aug 2025, part-time, hybrid): designed and shipped production ML systems (harmful-prompt detector for LLMs, customer-service chatbot, code-quality evaluator, medical image analysis, automated EDA, automated ML); semantic search engine (TF-IDF, LSI, LaBSE) at 87% mAP; sentiment pipeline (Naive Bayes + LSTM, NLTK) at 93% test accuracy; zero-code AutoML and AutoEDA platforms; completed 11 specialization tracks (Python, EDA, ML, DL, CV, NLP, LLMs, RAG, Prompt Engineering, LangChain).
 - **AI Instructor**, Huawei ICT Academy, Egypt (Dec 2022 - Feb 2023, part-time, remote): trained 30+ university students from engineering and AI faculties in Python and machine learning (HCIA syllabus); wrote session plans, assignments and hands-on labs. Before that, AI Intern (Oct - Nov 2022): completed Huawei's HCIA course and explored Huawei's AI services and tools.
 
 ### Education
