@@ -15,7 +15,7 @@ Every repository on this account, grouped by what it is. Projects come first, st
 - **[sentiment-sleuth](https://github.com/elsayedelmandoh/sentiment-sleuth)** — Tests whether classical ML still holds up for sentiment: an SGD pipeline at 0.89 accuracy, built to run cheap.
 - **[atari-rl-benchmarking](https://github.com/elsayedelmandoh/atari-rl-benchmarking)** — Reproducible DQN, PPO and DiscreteSAC benchmarks on Atari 2600, with playback, diagnostics and TensorBoard logs.
 - **[Medgenius](https://github.com/elsayedelmandoh/Medgenius)** — AI healthcare platform for faster diagnosis and remote consultation. 16th UGRF Competition.
-- **[sela-health-bot](https://github.com/elsayedelmandoh/sela-health-bot)** — Medical Q&A bot that sorts patient complaints and routes them to the right<｜begin▁of▁sentence｜>department. lablab MENA hackathon, Aug 2023.
+- **[sela-health-bot](https://github.com/elsayedelmandoh/sela-health-bot)** — Medical Q&A bot that sorts patient complaints and routes them to the right department. lablab MENA hackathon, Aug 2023.
 - **[Voices-of-the-Pharaohs](https://github.com/elsayedelmandoh/Voices-of-the-Pharaohs)** — Egyptian-dialect speech recognition for noisy, overlapping audio. 8th International Competition of the Military Technical College (AIC-2).
 - **[detect-terrorists](https://github.com/elsayedelmandoh/detect-terrorists)** — YOLOv8x model that separates civilians from armed individuals and detects weapons. Air Defense College competition.
 - **[Arabic_Abstractive_Summarization](https://github.com/elsayedelmandoh/Arabic_Abstractive_Summarization)** — Fine-tuning mT5 for Arabic abstractive summarisation, evaluated with ROUGE. Competition entry, Military Technical College.
