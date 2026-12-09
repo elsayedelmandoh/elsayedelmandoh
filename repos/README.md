@@ -61,7 +61,7 @@ Every repository on this account, grouped by kind, newest first in each group. C
 | **[Attendance_management_system](https://github.com/elsayedelmandoh/Attendance_management_system)** | Face-recognition attendance: faces are encoded, matched against a known set and logged to a sheet. |
 | **[self-driving-car](https://github.com/elsayedelmandoh/self-driving-car)** | Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack. |
 
-## Self-study and practice (14)
+## Coursework (14)
 
 | Repo | Description |
 | --- | --- |
@@ -80,7 +80,7 @@ Every repository on this account, grouped by kind, newest first in each group. C
 | **[explority_data_analysis](https://github.com/elsayedelmandoh/explority_data_analysis)** | Exploratory data analysis notebooks: techniques for finding structure in a dataset. |
 | **[python](https://github.com/elsayedelmandoh/python)** | Python scripts and examples, from beginner exercises upward. |
 
-## Bachelor's coursework (12)
+## Bachelor's deliverables (12)
 
 | Repo | Description |
 | --- | --- |
@@ -123,7 +123,7 @@ Every repository on this account, grouped by kind, newest first in each group. C
 | **[pykan](https://github.com/elsayedelmandoh/pykan)** | Fork of KindXiaoming/pykan. |
 | **[generative-ai-python](https://github.com/elsayedelmandoh/generative-ai-python)** | Fork of google-gemini/deprecated-generative-ai-python. |
 
-## Ideas with no code yet (15)
+## Ideas (15)
 
 | Repo | Description |
 | --- | --- |
@@ -143,7 +143,7 @@ Every repository on this account, grouped by kind, newest first in each group. C
 | **[3D-printing](https://github.com/elsayedelmandoh/3D-printing)** | "Power of 3D": a Global Sustainability Space Challenge application proposing 3D-printed food personalised for each astronaut. |
 | **[JobsX](https://github.com/elsayedelmandoh/JobsX)** | KivyMD job-board app with sign-up and login over a socket server. |
 
-## Profile and site (2)
+## Profile (2)
 
 | Repo | Description |
 | --- | --- |
