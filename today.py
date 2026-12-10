@@ -373,9 +373,9 @@ def build(theme, s):
         kv("Commits", n(s["commits"])),
         kv("Contributions", [(n(s["contrib_total"]), "val"), (" (all time)", "text")]),
         kv("Followers", n(s["followers"])),
-        kv("Lines of Code on GitHub", [(n(s["add"] - s["dele"]), "val"), (" ( ", "text"),
-                                       (f'{n(s["add"])}++', "add"), (", ", "text"),
-                                       (f'{n(s["dele"])}--', "dele"), (" )", "text")]),
+        kv("Lines of Code", [(n(s["add"] - s["dele"]), "val"), (" ( ", "text"),
+                             (f'{n(s["add"])}++', "add"), (", ", "text"),
+                             (f'{n(s["dele"])}--', "dele"), (" )", "text")]),
     ]
     ascii_lines = (ROOT / "ascii.txt").read_text().splitlines()
     c = THEMES[theme]
