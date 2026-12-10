@@ -16,7 +16,7 @@ from tools.svgkit import Svg
 
 # ---------- config: edit these ----------
 USER = "elsayedelmandoh"
-BIRTHDAY = date(2002, 1, 1)          # TODO: put your real birthday (uptime = age)
+BIRTHDAY = date(2002, 6, 18)
 X_HANDLE = "aangparker"              # TODO: confirm (old readme had aangpy)
 EMAIL = "elsayedelmandoh7@gmail.com"
 LINKEDIN = "elsayed-elmandoh-b5849a1b8"
