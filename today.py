@@ -184,11 +184,38 @@ def all_authored_commits(owned, uid):
     return authored, per_repo
 
 
+def fetch_contributions():
+    """(all-time total, every day) by summing one span per contribution year.
+
+    contributionsCollection defaults to a rolling year, so each year of
+    contributionYears is queried in its own span inside that calendar year and the
+    calendars are joined; the current year stops today.
+    """
+    years = gql("""query($l:String!){user(login:$l){contributionsCollection{contributionYears}}}""",
+                {"l": USER})["user"]["contributionsCollection"]["contributionYears"]
+    today = date.today()
+    total, days = 0, []
+    for year in sorted(years):
+        frm = f"{year}-01-01T00:00:00Z"
+        to = (f"{today.isoformat()}T23:59:59Z" if year == today.year
+              else f"{year}-12-31T23:59:59Z")
+        cal = gql("""query($l:String!,$f:DateTime!,$t:DateTime!){user(login:$l){
+            contributionsCollection(from:$f,to:$t){contributionCalendar{totalContributions
+            weeks{contributionDays{date contributionCount contributionLevel}}}}}}""",
+                  {"l": USER, "f": frm, "t": to}
+                  )["user"]["contributionsCollection"]["contributionCalendar"]
+        total += cal["totalContributions"]
+        days += [dict(date=d["date"], count=d["contributionCount"], level=d["contributionLevel"])
+                 for w in cal["weeks"] for d in w["contributionDays"]]
+    print("contributions: %d years, %d total, %d days" % (len(years), total, len(days)))
+    return total, days
+
+
 def fetch_stats():
     if not TOKEN:
         print("no ACCESS_TOKEN -> offline preview with dummy numbers")
         return dict(repos=0, contributed=0, stars=0, commits=0, followers=0, add=0, dele=0,
-                    contrib_total=0, calendar=[], langs=[])
+                    contrib_total=0, contrib_last_year=0, calendar=[], all_days=[], langs=[])
 
     u = gql("""query($l:String!){user(login:$l){id createdAt
         followers{totalCount}
@@ -243,12 +270,13 @@ def fetch_stats():
     merges = sum(1 for parents in authored.values() if parents >= 2)
     non_default = len(set(authored) - default_oids)
 
-    # contribution calendar, default last-year window
+    # heatmap grid stays the default last-year window; the numbers are all-time
     cal = gql("""query($l:String!){user(login:$l){contributionsCollection{contributionCalendar{
         totalContributions weeks{contributionDays{date contributionCount contributionLevel}}}}}}""",
               {"l": USER})["user"]["contributionsCollection"]["contributionCalendar"]
     calendar = [[dict(date=d["date"], count=d["contributionCount"], level=d["contributionLevel"])
                  for d in w["contributionDays"]] for w in cal["weeks"]]
+    contrib_total, all_days = fetch_contributions()
 
     langs = fetch_langs()
 
@@ -256,7 +284,9 @@ def fetch_stats():
                 contributed=u["repositoriesContributedTo"]["totalCount"],
                 stars=stars, commits=commits, followers=u["followers"]["totalCount"],
                 merges=merges, non_default=non_default, repos_with_commits=sum(1 for c in per_repo.values() if c),
-                add=add, dele=dele, contrib_total=cal["totalContributions"], calendar=calendar, langs=langs)
+                add=add, dele=dele, contrib_total=contrib_total,
+                contrib_last_year=cal["totalContributions"], calendar=calendar,
+                all_days=all_days, langs=langs)
 
 
 def repo_index():
@@ -341,7 +371,7 @@ def build(theme, s):
         kv("Repos", [(n(s["repos"]), "val"), (" {Contributed: ", "text"), (n(s["contributed"]), "val"), ("}", "text")]),
         kv("Stars", n(s["stars"])),
         kv("Commits", n(s["commits"])),
-        kv("Contributions", [(n(s["contrib_total"]), "val"), (" (last year)", "text")]),
+        kv("Contributions", [(n(s["contrib_total"]), "val"), (" (all time)", "text")]),
         kv("Followers", n(s["followers"])),
         kv("Lines of Code on GitHub", [(n(s["add"] - s["dele"]), "val"), (" ( ", "text"),
                                        (f'{n(s["add"])}++', "add"), (", ", "text"),
@@ -382,7 +412,7 @@ MORE_W = 30  # generous estimate of "More" at 11px, keeps legend squares clear o
 
 def build_heatmap(theme, s):
     c, colors = THEMES[theme], HEAT[theme]
-    total = s["contrib_total"]
+    total = s["contrib_last_year"]  # the grid is one year wide
     weeks = max(len(s["calendar"]), 53)
     gx, gy = PAD + LEFT, TOP + MONTH_H
     width = gx + weeks * STEP - GAP + PAD
@@ -445,7 +475,7 @@ def build_stats(s):
     tiles = [("Repositories", n(s["repos"]), f'+ {n(s["contributed"])} contributed to'),
              ("Stars", n(s["stars"]), None), ("Commits", n(s["commits"]), None),
              ("Followers", n(s["followers"]), None),
-             ("Contributions", n(s["contrib_total"]), "Last year")]
+             ("Contributions", n(s["contrib_total"]), "All time")]
     for i, (lab, val, sub) in enumerate(tiles):
         tile(svg, TILE_X + i * (TILE_W + TILE_GAP), 20, TILE_W, 100, lab, val, sub)
 
@@ -467,15 +497,14 @@ def build_stats(s):
         svg.text(x + 16, y2 + 74, n(val), 40, "ac", True, bold=True)
 
     svg.label = (f"GitHub stats: {n(s['repos'])} repositories, {n(s['stars'])} stars, {n(s['commits'])} commits, "
-                 f"{n(s['followers'])} followers, {n(s['contrib_total'])} contributions in the last year, "
+                 f"{n(s['followers'])} followers, {n(s['contrib_total'])} contributions all time, "
                  f"{n(net)} net lines of code ({add} {dele}), "
                  f"{n(idx.get('Projects', 0))} projects and {n(idx.get('Coursework', 0))} coursework repos")
     return svg.render()
 
 
-def streak_stats(calendar, today=None):
-    """(current, longest) from weeks->days. current may end today or yesterday."""
-    days = [d for w in calendar for d in w]
+def streak_stats(days, today=None):
+    """(current, longest) from a flat list of days. current may end today or yesterday."""
     if today:
         days = [d for d in days if d["date"] <= today]
     days.sort(key=lambda d: d["date"])
@@ -494,12 +523,12 @@ def streak_stats(calendar, today=None):
 
 
 def build_streak(s):
-    cur, best = streak_stats(s["calendar"], date.today().isoformat())
+    cur, best = streak_stats(s["all_days"], date.today().isoformat())
     svg = Svg(1200, 150, f"Streak: current {cur} days, longest {best} days, "
-                         f"{s['contrib_total']:,} contributions in the last year")
+                         f"{s['contrib_total']:,} contributions all time")
     w = (1144 - 2 * TILE_GAP) // 3
     for i, (lab, val, sub) in enumerate([("Current streak", cur, "Days"), ("Longest streak", best, "Days"),
-                                         ("Total contributions", s["contrib_total"], "Last year")]):
+                                         ("Total contributions", s["contrib_total"], "All time")]):
         tile(svg, TILE_X + i * (w + TILE_GAP), 20, w, 110, lab, f"{val:,}", sub, 38)
     return svg.render()
 
