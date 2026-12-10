@@ -2,10 +2,11 @@
 
 Every repository on this account, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private.
 
-## Projects (54)
+## Projects (55)
 
 | Repo | Description |
 | --- | --- |
+| **[rate-limiter](https://github.com/elsayedelmandoh/rate-limiter)** | Thread-safe API rate limiting in Python: a sliding window per client and endpoint, and a token bucket with time-based refill, behind one interface, with a measured offered-load benchmark. |
 | **[Medgenius](https://github.com/elsayedelmandoh/Medgenius)** | AI healthcare platform for faster diagnosis and remote consultation. 16th UGRF Competition. |
 | **[egyptian-tts-tiny-voca](https://github.com/elsayedelmandoh/egyptian-tts-tiny-voca)** | Egyptian Arabic and MSA text to speech on the CPU through ONNX Runtime, with samples and measured speed. |
 | **[egyptian-dialect-agent](https://github.com/elsayedelmandoh/egyptian-dialect-agent)** | Voice agent on a CPU: faster-whisper hears the question, Jais-3-7B or Karnak-6B answers, tiny-voca speaks it back. |
