@@ -2,16 +2,19 @@
 
 Every repository on this account, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private.
 
-## Projects (55)
+## Projects (56)
 
 | Repo | Description |
 | --- | --- |
 | **[rate-limiter](https://github.com/elsayedelmandoh/rate-limiter)** | Thread-safe API rate limiting in Python: a sliding window per client and endpoint, and a token bucket with time-based refill, behind one interface, with a measured offered-load benchmark. |
+| **[storefront-concierge](https://github.com/elsayedelmandoh/storefront-concierge)** | Arabic product-enquiry assistant for an online beauty store: answers from the shop's own catalog and policies, shows the source under every reply, and abstains instead of guessing. Ships twice: PyTorch with multilingual-e5-small on Gradio, and the same retrieval in the browser through Pyodide. |
+| **[viewing-desk](https://github.com/elsayedelmandoh/viewing-desk)** | Photo-aware Arabic enquiry desk for estate agencies: a buyer sends a question with a photo, the desk says in one line what the photo shows, matches the question to the agency's listings with sources, and books a viewing when one fits. Sample inventory of 25 listings. |
+| **[lord-fit](https://github.com/elsayedelmandoh/lord-fit)** | lord.fit, a subscription coaching platform for fitness trainers with three levels (platform owner, coach, client): workout plans, nutrition programs, a video library and subscription management, each coach's workspace isolated. No signup and no server. |
 | **[Medgenius](https://github.com/elsayedelmandoh/Medgenius)** | AI healthcare platform for faster diagnosis and remote consultation. 16th UGRF Competition. |
 | **[egyptian-tts-tiny-voca](https://github.com/elsayedelmandoh/egyptian-tts-tiny-voca)** | Egyptian Arabic and MSA text to speech on the CPU through ONNX Runtime, with samples and measured speed. |
 | **[egyptian-dialect-agent](https://github.com/elsayedelmandoh/egyptian-dialect-agent)** | Voice agent on a CPU: faster-whisper hears the question, Jais-3-7B or Karnak-6B answers, tiny-voca speaks it back. |
 | **[arabic-meeting-interpreter](https://github.com/elsayedelmandoh/arabic-meeting-interpreter)** | Live interpreter in both directions: Arabic speech to English voice in the meeting, and the meeting's English audio back to Arabic text and speech. |
-| **[home-visit-whatsapp-bot](https://github.com/elsayedelmandoh/home-visit-whatsapp-bot)** `private` | Arabic WhatsApp home-visit bot for a nurse - pilot. |
+| **[home-visit-whatsapp-bot](https://github.com/elsayedelmandoh/home-visit-whatsapp-bot)** | Arabic WhatsApp home-visit bot for a nurse - pilot. |
 | **[whatsapp-bot-templates](https://github.com/elsayedelmandoh/whatsapp-bot-templates)** | Arabic WhatsApp clinic bot: instant replies, appointment booking and reminders on the free WhatsApp Cloud API, n8n and Sheets. |
 | **[arabic-hybrid-rag](https://github.com/elsayedelmandoh/arabic-hybrid-rag)** | Hybrid retrieval over Arabic text: BM25 + bge-m3 + reranker feeding ALLaM-7B, with a Langfuse/LangSmith observability guide. |
 | **[orchestrate-practice](https://github.com/elsayedelmandoh/orchestrate-practice)** | Practice agent template for the HackerRank Orchestrate hackathon. |
@@ -29,14 +32,13 @@ Every repository on this account, grouped by kind, newest first in each group. C
 | **[instructor-for-agentic-ai](https://github.com/elsayedelmandoh/instructor-for-agentic-ai)** | AI instructor for agentic AI, built with the Groq API and Gradio. |
 | **[evaluating-language-models-for-harmful-prompt-detection](https://github.com/elsayedelmandoh/evaluating-language-models-for-harmful-prompt-detection)** | Compares Gemini 1.5 Flash and Claude 3 Sonnet on detecting harmful prompts, with LangChain and prompt engineering. |
 | **[skin_cancer_mnist](https://github.com/elsayedelmandoh/skin_cancer_mnist)** | Developed a skin cancer detection model using the VGG16 architecture and the MNIST dataset of skin cancer images. The project involved data preparation,... |
-| **[LSI-LaBSE-semantic-search-widebot](https://github.com/elsayedelmandoh/LSI-LaBSE-semantic-search-widebot)** | Semantic search over movie plots with LSI and LaBSE, 87% MAP. Built during a Widebot NLP programme. |
-| **[naive-bayes-LSTM-for-sentiment-analysis-NLP-widebot](https://github.com/elsayedelmandoh/naive-bayes-LSTM-for-sentiment-analysis-NLP-widebot)** | Sentiment classification with Naive Bayes and LSTM, built during a Widebot NLP programme. |
+| **[semantic-search-lsi-labse](https://github.com/elsayedelmandoh/semantic-search-lsi-labse)** | Semantic search over movie plots with LSI and LaBSE, 87% MAP. Built during a Widebot NLP programme. |
 | **[Ubuntu-Automated-Customer-Service](https://github.com/elsayedelmandoh/Ubuntu-Automated-Customer-Service)** | Developed a Transformer-based model and fine-tuned GPT-2 for building an automated customer service chatbot using the Ubuntu Dialogue Corpus. The... |
 | **[Detection-of-Denial-of-Service](https://github.com/elsayedelmandoh/Detection-of-Denial-of-Service)** | Paper on denial-of-service attacks. |
 | **[automated-scrape-events](https://github.com/elsayedelmandoh/automated-scrape-events)** | Tool that scrapes event listings from local sites and structures them for a database, using NER and an LLM. |
 | **[Devices-Price-Classification-System-using-Python](https://github.com/elsayedelmandoh/Devices-Price-Classification-System-using-Python)** | Developed a Devices Price Classification System utilizing a pipeline that incorporates StandardScaler, SelectFromModel, and RandomForestClassifier,... |
 | **[GemiLla](https://github.com/elsayedelmandoh/GemiLla)** | GemiLla is a Streamlit-based project that allows two conversational agents, Gemini and LLaMA, to engage in interactive discussions. It demonstrates the... |
-| **[Sentiment-Analysis-on-Social-Media-Posts-with-LSTM](https://github.com/elsayedelmandoh/Sentiment-Analysis-on-Social-Media-Posts-with-LSTM)** | Developed sentiment analysis to classify social media posts into positive or negative. Utilized NLTK for text preprocessing, TF-IDF for feature extraction,... |
+| **[sentiment-analysis-amazon-reviews-lstm](https://github.com/elsayedelmandoh/sentiment-analysis-amazon-reviews-lstm)** | Developed sentiment analysis to classify social media posts into positive or negative. Utilized NLTK for text preprocessing, TF-IDF for feature extraction,... |
 | **[Medical-Image-Analysis-with-VGG16-ResNet-CNN](https://github.com/elsayedelmandoh/Medical-Image-Analysis-with-VGG16-ResNet-CNN)** | Developed multi-models to analyze X-ray images for detecting diseases or abnormalities. Utilized VGG16 with a training accuracy of 74% and a test accuracy... |
 | **[code-evaluator](https://github.com/elsayedelmandoh/code-evaluator)** | Streamlit app that reviews submitted code for task alignment, modularity and efficiency, and flags AI-generated solutions. |
 | **[AI-Generated-Blog-Generator](https://github.com/elsayedelmandoh/AI-Generated-Blog-Generator)** | Streamlit app that writes a blog post from a title using a text model and a matching image model. |
@@ -57,7 +59,6 @@ Every repository on this account, grouped by kind, newest first in each group. C
 | **[CARD_MATCH_CHALLENGE](https://github.com/elsayedelmandoh/CARD_MATCH_CHALLENGE)** | Card-matching game in Tkinter, hand against the deck. |
 | **[persoal_assistant_GPT-3](https://github.com/elsayedelmandoh/persoal_assistant_GPT-3)** | Developed Personal Assistant using OpenAI GPT-3 integrates AI-driven text and speech interactions. This tool offers intelligent responses through both... |
 | **[OCR_CNN](https://github.com/elsayedelmandoh/OCR_CNN)** | Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets. |
-| **[sentiment_analysis_NLP](https://github.com/elsayedelmandoh/sentiment_analysis_NLP)** | Developed a sentiment analysis to classify text as positive, negative, or neutral. Utilized NLTK for preprocessing and fine-tuned the TF-IDF vectorizer and... |
 | **[face-recognition-attendance-system](https://github.com/elsayedelmandoh/face-recognition-attendance-system)** | Webcam face-recognition attendance, in a single notebook. |
 | **[Attendance_management_system](https://github.com/elsayedelmandoh/Attendance_management_system)** | Face-recognition attendance: faces are encoded, matched against a known set and logged to a sheet. |
 | **[self-driving-car](https://github.com/elsayedelmandoh/self-driving-car)** | Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack. |
