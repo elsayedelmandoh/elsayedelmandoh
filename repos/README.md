@@ -1,14 +1,14 @@
 # Repositories
 
 Every repository on this account, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private.
-## Contents (114 repositories in total)
+## Contents (113 repositories in total)
 
 - [Projects (63)](#projects-63)
 - [Coursework (14)](#coursework-14)
 - [Bachelor's deliverables (12)](#bachelors-deliverables-12)
 - [Master's deliverables (7)](#masters-deliverables-7)
 - [Forks (9)](#forks-9)
-- [Ideas (7)](#ideas-7)
+- [Ideas (6)](#ideas-6)
 - [Profile (2)](#profile-2)
 
 ## Projects (63)
@@ -141,7 +141,7 @@ Every repository on this account, grouped by kind, newest first in each group. C
 | **[pykan](https://github.com/elsayedelmandoh/pykan)** | Fork of KindXiaoming/pykan. |
 | **[generative-ai-python](https://github.com/elsayedelmandoh/generative-ai-python)** | Fork of google-gemini/deprecated-generative-ai-python. |
 
-## Ideas (7)
+## Ideas (6)
 
 | Repo | Description |
 | --- | --- |
@@ -151,7 +151,6 @@ Every repository on this account, grouped by kind, newest first in each group. C
 | **[ammit](https://github.com/elsayedelmandoh/ammit)** | Reading list and notes towards a multi-agent project definition. No implementation yet. |
 | **[smart-farming](https://github.com/elsayedelmandoh/smart-farming)** | ADC 2023 entry (project 359): zero-pesticide farming with free electricity. |
 | **[3D-printing](https://github.com/elsayedelmandoh/3D-printing)** | "Power of 3D": a Global Sustainability Space Challenge application proposing 3D-printed food personalised for each astronaut. |
-| **[JobsX](https://github.com/elsayedelmandoh/JobsX)** | KivyMD job-board app with sign-up and login over a socket server. |
 
 ## Profile (2)
 
