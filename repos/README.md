@@ -148,7 +148,7 @@ Every repository on this account, grouped by kind, newest first in each group. C
 | **[recon-on-cyber-target](https://github.com/elsayedelmandoh/recon-on-cyber-target)** | Project definition for a multi-agent reconnaissance system: a planner plus specialised OSINT agents. No code yet. |
 | **[base-product](https://github.com/elsayedelmandoh/base-product)** `private` | Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own. |
 | **[ammit](https://github.com/elsayedelmandoh/ammit)** | Reading list and notes towards a multi-agent project definition. No implementation yet. |
-| **[horus-df](https://github.com/elsayedelmandoh/horus-df)** `private` | Horus implementation: blue team (Arabic and English text detection, account graph analysis, profiling, DFIR forensics) plus red team modules and a C2 orchestrator. |
+| **[red-blue-campaign-sim](https://github.com/elsayedelmandoh/red-blue-campaign-sim)** `private` | Horus implementation: blue team (Arabic and English text detection, account graph analysis, profiling, DFIR forensics) plus red team modules and a C2 orchestrator. |
 | **[wan](https://github.com/elsayedelmandoh/wan)** `private` | Automation machine learning, data analysis and chatbot. |
 | **[smart-farming](https://github.com/elsayedelmandoh/smart-farming)** | ADC 2023 entry (project 359): zero-pesticide farming with free electricity. |
 | **[3D-printing](https://github.com/elsayedelmandoh/3D-printing)** | "Power of 3D": a Global Sustainability Space Challenge application proposing 3D-printed food personalised for each astronaut. |
