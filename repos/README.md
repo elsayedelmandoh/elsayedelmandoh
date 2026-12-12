@@ -1,6 +1,6 @@
 # Repositories
 
-Every repository on this account, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private.
+Every repository on this account, 114 in total, 110 public and 4 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private.
 ## Contents (114 repositories in total)
 
 - [Projects (64)](#projects-64)
