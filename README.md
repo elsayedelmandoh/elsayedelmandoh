@@ -88,7 +88,7 @@ Practice: [problem-solving-python](https://github.com/elsayedelmandoh/problem-so
 <img src="assets/h-competitions.svg" width="100%" alt="Competitions"/>
 <img src="assets/competitions.svg" width="100%" alt="Competitions: Arabic Abstractive Summarization at ICMTC-23 (fine-tuned mT5); Terrorist Detection at ITC-23 (YOLOv8x, 0.738 mAP50). Also MedGenius - 16th UGRF, SU Real Life Competition, ITC-Egypt ADC, AIC, Egyptian Startup Olympics."/>
 
-Repos: [Arabic_Abstractive_Summarization](https://github.com/elsayedelmandoh/Arabic_Abstractive_Summarization) · [detect-terrorists](https://github.com/elsayedelmandoh/detect-terrorists)
+Repos: [arabic-summarization-mt5](https://github.com/elsayedelmandoh/arabic-summarization-mt5) · [detect-terrorists](https://github.com/elsayedelmandoh/detect-terrorists)
 
 <img src="assets/h-connect.svg" width="100%" alt="Connect"/>
 
@@ -150,7 +150,7 @@ Off-keyboard: chess, gym, reading about 5GW/6GW warfare.
 
 ### Competitions
 
-- Arabic Abstractive Summarization @ ICMTC-23 (Military Technical College): fine-tuned mT5, ROUGE R1 0.10 / R2 0.02 / RL 0.08 ([repo](https://github.com/elsayedelmandoh/Arabic_Abstractive_Summarization))
+- Arabic Abstractive Summarization @ ICMTC-23 (Military Technical College): fine-tuned mT5, ROUGE R1 0.10 / R2 0.02 / RL 0.08 ([repo](https://github.com/elsayedelmandoh/arabic-summarization-mt5))
 - Terrorist Detection @ ITC-23 (Air Defense College): YOLOv8x + Autodistill, civilian/military classification and weapon detection, 0.738 mAP50 / 0.637 mAP50-95 ([repo](https://github.com/elsayedelmandoh/detect-terrorists))
 - Also participated: MedGenius - 16th UGRF Competition, SU Real Life Competition, ITC-Egypt ADC Competition, Artificial Intelligence Competition (AIC), Egyptian Startup Olympics
 

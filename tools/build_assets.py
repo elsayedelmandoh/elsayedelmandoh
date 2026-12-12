@@ -462,7 +462,7 @@ def competitions():
             "arabic abstractive summarization",
             "icmtc-23 · military technical college",
             "fine-tuned mt5. rouge r1 0.10 / r2 0.02 / rl 0.08",
-            "repo: Arabic_Abstractive_Summarization",
+            "repo: arabic-summarization-mt5",
         ),
         (
             "terrorist detection",
