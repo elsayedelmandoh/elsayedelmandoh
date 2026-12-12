@@ -6,12 +6,12 @@ Every repository on this account, grouped by kind, newest first in each group. C
 ## Contents
 
 - [Projects (56)](#projects-56)
-- - [Coursework (14)](#coursework-14)
-  - - [Bachelor's deliverables (12)](#bachelors-deliverables-12)
-    - - [Master's deliverables (7)](#masters-deliverables-7)
-      - - [Forks (9)](#forks-9)
-        - - [Ideas (15)](#ideas-15)
-          - - [Profile (2)](#profile-2)
+- [Coursework (14)](#coursework-14)
+- [Bachelor's deliverables (12)](#bachelors-deliverables-12)
+- [Master's deliverables (7)](#masters-deliverables-7)
+- [Forks (9)](#forks-9)
+- [Ideas (15)](#ideas-15)
+- [Profile (2)](#profile-2)
 
 ## Projects (56)
 
