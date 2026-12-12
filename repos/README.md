@@ -15,7 +15,7 @@ Every repository on this account, grouped by kind, newest first in each group. C
 
 | Repo | Description |
 | --- | --- |
-| **[AI_laser_weapon](https://github.com/elsayedelmandoh/AI_laser_weapon)** `private` | Change Makers CM2023. |
+| **[laser-targeting-robot-design](https://github.com/elsayedelmandoh/laser-targeting-robot-design)** `private` | Design entry for a small mobile robot with two Raspberry Pi boards, a camera and a laser on a stepper motor: the project document, the 3D model and the bill of materials. A design and a first model, no source code. |
 | **[rate-limiter](https://github.com/elsayedelmandoh/rate-limiter)** | Thread-safe API rate limiting in Python: a sliding window per client and endpoint, and a token bucket with time-based refill, behind one interface, with a measured offered-load benchmark. |
 | **[storefront-concierge](https://github.com/elsayedelmandoh/storefront-concierge)** | Arabic product-enquiry assistant for an online beauty store: answers from the shop's own catalog and policies, shows the source under every reply, and abstains instead of guessing. Ships twice: PyTorch with multilingual-e5-small on Gradio, and the same retrieval in the browser through Pyodide. |
 | **[viewing-desk](https://github.com/elsayedelmandoh/viewing-desk)** | Photo-aware Arabic enquiry desk for estate agencies: a buyer sends a question with a photo, the desk says in one line what the photo shows, matches the question to the agency's listings with sources, and books a viewing when one fits. Sample inventory of 25 listings. |
@@ -27,10 +27,10 @@ Every repository on this account, grouped by kind, newest first in each group. C
 | **[home-visit-whatsapp-bot](https://github.com/elsayedelmandoh/home-visit-whatsapp-bot)** | Arabic WhatsApp home-visit bot for a nurse - pilot. |
 | **[whatsapp-bot-templates](https://github.com/elsayedelmandoh/whatsapp-bot-templates)** | Arabic WhatsApp clinic bot: instant replies, appointment booking and reminders on the free WhatsApp Cloud API, n8n and Sheets. |
 | **[arabic-hybrid-rag](https://github.com/elsayedelmandoh/arabic-hybrid-rag)** | Hybrid retrieval over Arabic text: BM25 + bge-m3 + reranker feeding ALLaM-7B, with a Langfuse/LangSmith observability guide. |
-| **[Voices-of-the-Pharaohs](https://github.com/elsayedelmandoh/Voices-of-the-Pharaohs)** | Egyptian-dialect speech recognition for noisy, overlapping audio. 8th International Competition of the Military Technical College (AIC-2). |
-| **[guardian-angel](https://github.com/elsayedelmandoh/guardian-angel)** | Computer-vision notebooks for activity and feeling recognition, caregiver recognition and clothing segmentation. |
-| **[elsny3ya](https://github.com/elsayedelmandoh/elsny3ya)** | Freelance work: an intent chatbot that answers in English or Arabic, plus review-sentiment notebooks. |
-| **[gimy](https://github.com/elsayedelmandoh/gimy)** | Instagram scraper scripts and the pitch for a reels summariser. |
+| **[egyptian-dialect-asr-paper](https://github.com/elsayedelmandoh/egyptian-dialect-asr-paper)** | Competition paper on Arabic speech recognition for the Egyptian dialect in noisy, overlapping audio; the notebook holds the abstract, the work itself is the two PDFs. |
+| **[childcare-vision-notebooks](https://github.com/elsayedelmandoh/childcare-vision-notebooks)** | Four computer-vision notebooks on watching over a child: activity recognition, facial expression, clothing segmentation with a similarity pass, and child and caregiver detection with YOLOv8. Modelling work, no app. |
+| **[bilingual-intent-chatbot](https://github.com/elsayedelmandoh/bilingual-intent-chatbot)** | Intent chatbot that answers in English or Arabic from the matched intent, plus review-sentiment notebooks including a bidirectional LSTM; ships a saved Keras model. |
+| **[instagram-media-scraper](https://github.com/elsayedelmandoh/instagram-media-scraper)** | Scripts that pull media off Instagram: a single-reel downloader that takes a session id, and a Selenium flow that searches a handle or keyword and collects each post's images and videos. Needs your own logged-in session. |
 | **[orchestrate-practice](https://github.com/elsayedelmandoh/orchestrate-practice)** | Practice agent template for the HackerRank Orchestrate hackathon. |
 | **[planetx-nasa26](https://github.com/elsayedelmandoh/planetx-nasa26)** | Web tool that blinks SPHEREx sky images over time, built for the 2026 NASA Space Apps Challenge. |
 | **[spaceeye-geoai](https://github.com/elsayedelmandoh/spaceeye-geoai)** | Ranks 12 coded R7 compounds for an inspection committee from free satellite data, with a Streamlit dashboard and a hybrid RAG chatbot. |
@@ -66,9 +66,9 @@ Every repository on this account, grouped by kind, newest first in each group. C
 | **[Airbnb-Listing-EDA](https://github.com/elsayedelmandoh/Airbnb-Listing-EDA)** | Performed an exploratory data analysis on the Airbnb listings dataset for Amsterdam, revealing that the highest average prices were recorded in 2023, while... |
 | **[automated_eda](https://github.com/elsayedelmandoh/automated_eda)** | AutoEDA platform that runs the full exploratory analysis lifecycle, from data acquisition to visualisation. |
 | **[tic_tac_toc](https://github.com/elsayedelmandoh/tic_tac_toc)** | Tic-tac-toe on a 3x3 board, three in a row to win. |
-| **[sela-health-bot](https://github.com/elsayedelmandoh/sela-health-bot)** | Medical Q&A bot that sorts patient complaints and routes them to the right department. lablab MENA hackathon, Aug 2023. |
+| **[medical-intent-chatbot](https://github.com/elsayedelmandoh/medical-intent-chatbot)** | Medical Q&A bot over 19 intents: a bag-of-words sentence, a three-layer PyTorch classifier, a reply from the matched intent's list, and a 0.75 confidence gate that says it does not understand instead of guessing. |
 | **[Sentiment-analysis-of-public-opinion-related-to-military-operations-politics](https://github.com/elsayedelmandoh/Sentiment-analysis-of-public-opinion-related-to-military-operations-politics)** | Sentiment analysis of public opinion around military operations and politics, at the proposal stage. |
-| **[Arabic_Abstractive_Summarization](https://github.com/elsayedelmandoh/Arabic_Abstractive_Summarization)** | Fine-tuning mT5 for Arabic abstractive summarisation, evaluated with ROUGE. Competition entry, Military Technical College. |
+| **[arabic-summarization-mt5](https://github.com/elsayedelmandoh/arabic-summarization-mt5)** | Fine-tuned mT5-base for Arabic abstractive summarization: a paragraph in, a short summary out, scored with ROUGE on the competition validation set (R-1 0.10, R-2 0.02, R-L 0.08). |
 | **[Brazilian_E-Commerce](https://github.com/elsayedelmandoh/Brazilian_E-Commerce)** | Predicts whether a Brazilian marketplace order ends with a satisfied customer, from the order's own numbers, with a Streamlit app on top. |
 | **[CARD_MATCH_CHALLENGE](https://github.com/elsayedelmandoh/CARD_MATCH_CHALLENGE)** | Card-matching game in Tkinter, hand against the deck. |
 | **[persoal_assistant_GPT-3](https://github.com/elsayedelmandoh/persoal_assistant_GPT-3)** | Developed Personal Assistant using OpenAI GPT-3 integrates AI-driven text and speech interactions. This tool offers intelligent responses through both... |
@@ -143,7 +143,7 @@ Every repository on this account, grouped by kind, newest first in each group. C
 
 | Repo | Description |
 | --- | --- |
-| **[mommy](https://github.com/elsayedelmandoh/mommy)** | Reference papers and links for a recommender-system idea. |
+| **[recommender-systems-reading-list](https://github.com/elsayedelmandoh/recommender-systems-reading-list)** | Research and planning for a recommender system: two papers, a source and dataset list, and no code yet. |
 | **[horus](https://github.com/elsayedelmandoh/horus)** `private` | Project page and documentation for Horus, pointing at horus-df for the implementation. |
 | **[recon-on-cyber-target](https://github.com/elsayedelmandoh/recon-on-cyber-target)** | Project definition for a multi-agent reconnaissance system: a planner plus specialised OSINT agents. No code yet. |
 | **[base-product](https://github.com/elsayedelmandoh/base-product)** `private` | Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own. |
