@@ -76,7 +76,7 @@ Every repository on this account, grouped by kind, newest first in each group. C
 | **[face-recognition-attendance-system](https://github.com/elsayedelmandoh/face-recognition-attendance-system)** | Webcam face-recognition attendance, in a single notebook. |
 | **[Attendance_management_system](https://github.com/elsayedelmandoh/Attendance_management_system)** | Face-recognition attendance: faces are encoded, matched against a known set and logged to a sheet. |
 | **[self-driving-car](https://github.com/elsayedelmandoh/self-driving-car)** | Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack. |
-| **[recommender-systems-reading-list](https://github.com/elsayedelmandoh/recommender-systems-reading-list)** | Research and planning for a recommender system: two papers, a source and dataset list, and no code yet. |
+| **[friend-recommender](https://github.com/elsayedelmandoh/friend-recommender)** | Seven recommender models on the public Last.fm Asia graph, evaluated against each other, with the figures and the sources in the repository. |
 
 ## Coursework (14)
 
