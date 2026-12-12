@@ -3,18 +3,19 @@
 Every repository on this account, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private.
 ## Contents (115 repositories in total)
 
-- [Projects (56)](#projects-56)
+- [Projects (62)](#projects-62)
 - [Coursework (14)](#coursework-14)
 - [Bachelor's deliverables (12)](#bachelors-deliverables-12)
 - [Master's deliverables (7)](#masters-deliverables-7)
 - [Forks (9)](#forks-9)
-- [Ideas (15)](#ideas-15)
+- [Ideas (9)](#ideas-9)
 - [Profile (2)](#profile-2)
 
-## Projects (56)
+## Projects (62)
 
 | Repo | Description |
 | --- | --- |
+| **[AI_laser_weapon](https://github.com/elsayedelmandoh/AI_laser_weapon)** `private` | Change Makers CM2023. |
 | **[rate-limiter](https://github.com/elsayedelmandoh/rate-limiter)** | Thread-safe API rate limiting in Python: a sliding window per client and endpoint, and a token bucket with time-based refill, behind one interface, with a measured offered-load benchmark. |
 | **[storefront-concierge](https://github.com/elsayedelmandoh/storefront-concierge)** | Arabic product-enquiry assistant for an online beauty store: answers from the shop's own catalog and policies, shows the source under every reply, and abstains instead of guessing. Ships twice: PyTorch with multilingual-e5-small on Gradio, and the same retrieval in the browser through Pyodide. |
 | **[viewing-desk](https://github.com/elsayedelmandoh/viewing-desk)** | Photo-aware Arabic enquiry desk for estate agencies: a buyer sends a question with a photo, the desk says in one line what the photo shows, matches the question to the agency's listings with sources, and books a viewing when one fits. Sample inventory of 25 listings. |
@@ -26,6 +27,11 @@ Every repository on this account, grouped by kind, newest first in each group. C
 | **[home-visit-whatsapp-bot](https://github.com/elsayedelmandoh/home-visit-whatsapp-bot)** | Arabic WhatsApp home-visit bot for a nurse - pilot. |
 | **[whatsapp-bot-templates](https://github.com/elsayedelmandoh/whatsapp-bot-templates)** | Arabic WhatsApp clinic bot: instant replies, appointment booking and reminders on the free WhatsApp Cloud API, n8n and Sheets. |
 | **[arabic-hybrid-rag](https://github.com/elsayedelmandoh/arabic-hybrid-rag)** | Hybrid retrieval over Arabic text: BM25 + bge-m3 + reranker feeding ALLaM-7B, with a Langfuse/LangSmith observability guide. |
+| **[Voices-of-the-Pharaohs](https://github.com/elsayedelmandoh/Voices-of-the-Pharaohs)** | Egyptian-dialect speech recognition for noisy, overlapping audio. 8th International Competition of the Military Technical College (AIC-2). |
+| **[guardian-angel](https://github.com/elsayedelmandoh/guardian-angel)** | Computer-vision notebooks for activity and feeling recognition, caregiver recognition and clothing segmentation. |
+| **[elsny3ya](https://github.com/elsayedelmandoh/elsny3ya)** | Freelance work: an intent chatbot that answers in English or Arabic, plus review-sentiment notebooks. |
+| **[mommy](https://github.com/elsayedelmandoh/mommy)** | Reference papers and links for a recommender-system idea. |
+| **[gimy](https://github.com/elsayedelmandoh/gimy)** | Instagram scraper scripts and the pitch for a reels summariser. |
 | **[orchestrate-practice](https://github.com/elsayedelmandoh/orchestrate-practice)** | Practice agent template for the HackerRank Orchestrate hackathon. |
 | **[planetx-nasa26](https://github.com/elsayedelmandoh/planetx-nasa26)** | Web tool that blinks SPHEREx sky images over time, built for the 2026 NASA Space Apps Challenge. |
 | **[spaceeye-geoai](https://github.com/elsayedelmandoh/spaceeye-geoai)** | Ranks 12 coded R7 compounds for an inspection committee from free satellite data, with a Streamlit dashboard and a hybrid RAG chatbot. |
@@ -134,7 +140,7 @@ Every repository on this account, grouped by kind, newest first in each group. C
 | **[pykan](https://github.com/elsayedelmandoh/pykan)** | Fork of KindXiaoming/pykan. |
 | **[generative-ai-python](https://github.com/elsayedelmandoh/generative-ai-python)** | Fork of google-gemini/deprecated-generative-ai-python. |
 
-## Ideas (15)
+## Ideas (9)
 
 | Repo | Description |
 | --- | --- |
@@ -144,13 +150,7 @@ Every repository on this account, grouped by kind, newest first in each group. C
 | **[ammit](https://github.com/elsayedelmandoh/ammit)** | Reading list and notes towards a multi-agent project definition. No implementation yet. |
 | **[horus-df](https://github.com/elsayedelmandoh/horus-df)** `private` | Horus implementation: blue team (Arabic and English text detection, account graph analysis, profiling, DFIR forensics) plus red team modules and a C2 orchestrator. |
 | **[wan](https://github.com/elsayedelmandoh/wan)** `private` | Automation machine learning, data analysis and chatbot. |
-| **[mommy](https://github.com/elsayedelmandoh/mommy)** | Reference papers and links for a recommender-system idea. |
-| **[elsny3ya](https://github.com/elsayedelmandoh/elsny3ya)** | Freelance work: an intent chatbot that answers in English or Arabic, plus review-sentiment notebooks. |
-| **[gimy](https://github.com/elsayedelmandoh/gimy)** | Instagram scraper scripts and the pitch for a reels summariser. |
-| **[Voices-of-the-Pharaohs](https://github.com/elsayedelmandoh/Voices-of-the-Pharaohs)** | Egyptian-dialect speech recognition for noisy, overlapping audio. 8th International Competition of the Military Technical College (AIC-2). |
 | **[smart-farming](https://github.com/elsayedelmandoh/smart-farming)** | ADC 2023 entry (project 359): zero-pesticide farming with free electricity. |
-| **[guardian-angel](https://github.com/elsayedelmandoh/guardian-angel)** | Computer-vision notebooks for activity and feeling recognition, caregiver recognition and clothing segmentation. |
-| **[AI_laser_weapon](https://github.com/elsayedelmandoh/AI_laser_weapon)** `private` | Change Makers CM2023. |
 | **[3D-printing](https://github.com/elsayedelmandoh/3D-printing)** | "Power of 3D": a Global Sustainability Space Challenge application proposing 3D-printed food personalised for each astronaut. |
 | **[JobsX](https://github.com/elsayedelmandoh/JobsX)** | KivyMD job-board app with sign-up and login over a socket server. |
 
