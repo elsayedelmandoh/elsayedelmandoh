@@ -1,7 +1,7 @@
 # Repositories
 
 Every repository on this account, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private.
-## Contents
+## Contents (115 repositories in total)
 
 - [Projects (56)](#projects-56)
 - [Coursework (14)](#coursework-14)
