@@ -1,5 +1,3 @@
-**115 repositories in total** - 56 Projects, 14 Coursework, 12 Bachelor's deliverables, 7 Master's deliverables, 9 Forks, 15 Ideas, 2 Profile
-
 # Repositories
 
 Every repository on this account, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private.
