@@ -1,9 +1,9 @@
 # Repositories
 
 Every repository on this account, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private.
-## Contents (115 repositories in total)
+## Contents (114 repositories in total)
 
-- [Projects (65)](#projects-65)
+- [Projects (64)](#projects-64)
 - [Coursework (14)](#coursework-14)
 - [Bachelor's deliverables (12)](#bachelors-deliverables-12)
 - [Master's deliverables (7)](#masters-deliverables-7)
@@ -11,14 +11,13 @@ Every repository on this account, grouped by kind, newest first in each group. C
 - [Ideas (6)](#ideas-6)
 - [Profile (2)](#profile-2)
 
-## Projects (65)
+## Projects (64)
 
 | Repo | Description |
 | --- | --- |
 | **[red-blue-campaign-sim](https://github.com/elsayedelmandoh/red-blue-campaign-sim)** `private` | Horus implementation: a red team that runs a watermarked campaign in four phases from a few controlled accounts, and a blue team that scores coordination from text similarity, posting timing and the interaction graph, with account profiling and DFIR forensics, on Arabic and English text. `loop` runs both sides round after round, each adapting to the other. |
 | **[eleven-one](https://github.com/elsayedelmandoh/eleven-one)** `private` | Working record for the Eleven One brand as it stood on 12 December 2026: the decisions and the checks behind them, the questions still open, and the logo and palette artwork the identity was chosen from. Not a finished brand book. |
 | **[laser-targeting-robot](https://github.com/elsayedelmandoh/laser-targeting-robot)** | Record of entry R07, AI-Laser Weapon, for Change Makers 2023 from Egyptian Russian University: what the entry was for and the competition it was submitted to. No design material in the repository. |
-| **[laser-targeting-robot-design-archive](https://github.com/elsayedelmandoh/laser-targeting-robot-design-archive)** `private` | Design archive for entry R07, AI-Laser Weapon, Change Makers 2023: the submitted project document, the 3D model, the competition application and the itemised budget for a small mobile robot with two Raspberry Pi boards, a camera and a laser on a stepper motor. |
 | **[rate-limiter](https://github.com/elsayedelmandoh/rate-limiter)** | Thread-safe API rate limiting in Python: a sliding window per client and endpoint, and a token bucket with time-based refill, behind one interface, with a measured offered-load benchmark. |
 | **[storefront-concierge](https://github.com/elsayedelmandoh/storefront-concierge)** | Arabic product-enquiry assistant for an online beauty store: answers from the shop's own catalog and policies, shows the source under every reply, and abstains instead of guessing. Ships twice: PyTorch with multilingual-e5-small on Gradio, and the same retrieval in the browser through Pyodide. |
 | **[viewing-desk](https://github.com/elsayedelmandoh/viewing-desk)** | Photo-aware Arabic enquiry desk for estate agencies: a buyer sends a question with a photo, the desk says in one line what the photo shows, matches the question to the agency's listings with sources, and books a viewing when one fits. Sample inventory of 25 listings. |
