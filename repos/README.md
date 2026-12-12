@@ -3,15 +3,15 @@
 Every repository on this account, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private.
 ## Contents (115 repositories in total)
 
-- [Projects (62)](#projects-62)
+- [Projects (61)](#projects-61)
 - [Coursework (14)](#coursework-14)
 - [Bachelor's deliverables (12)](#bachelors-deliverables-12)
 - [Master's deliverables (7)](#masters-deliverables-7)
 - [Forks (9)](#forks-9)
-- [Ideas (9)](#ideas-9)
+- [Ideas (10)](#ideas-10)
 - [Profile (2)](#profile-2)
 
-## Projects (62)
+## Projects (61)
 
 | Repo | Description |
 | --- | --- |
@@ -30,7 +30,6 @@ Every repository on this account, grouped by kind, newest first in each group. C
 | **[Voices-of-the-Pharaohs](https://github.com/elsayedelmandoh/Voices-of-the-Pharaohs)** | Egyptian-dialect speech recognition for noisy, overlapping audio. 8th International Competition of the Military Technical College (AIC-2). |
 | **[guardian-angel](https://github.com/elsayedelmandoh/guardian-angel)** | Computer-vision notebooks for activity and feeling recognition, caregiver recognition and clothing segmentation. |
 | **[elsny3ya](https://github.com/elsayedelmandoh/elsny3ya)** | Freelance work: an intent chatbot that answers in English or Arabic, plus review-sentiment notebooks. |
-| **[mommy](https://github.com/elsayedelmandoh/mommy)** | Reference papers and links for a recommender-system idea. |
 | **[gimy](https://github.com/elsayedelmandoh/gimy)** | Instagram scraper scripts and the pitch for a reels summariser. |
 | **[orchestrate-practice](https://github.com/elsayedelmandoh/orchestrate-practice)** | Practice agent template for the HackerRank Orchestrate hackathon. |
 | **[planetx-nasa26](https://github.com/elsayedelmandoh/planetx-nasa26)** | Web tool that blinks SPHEREx sky images over time, built for the 2026 NASA Space Apps Challenge. |
@@ -140,10 +139,11 @@ Every repository on this account, grouped by kind, newest first in each group. C
 | **[pykan](https://github.com/elsayedelmandoh/pykan)** | Fork of KindXiaoming/pykan. |
 | **[generative-ai-python](https://github.com/elsayedelmandoh/generative-ai-python)** | Fork of google-gemini/deprecated-generative-ai-python. |
 
-## Ideas (9)
+## Ideas (10)
 
 | Repo | Description |
 | --- | --- |
+| **[mommy](https://github.com/elsayedelmandoh/mommy)** | Reference papers and links for a recommender-system idea. |
 | **[horus](https://github.com/elsayedelmandoh/horus)** `private` | Project page and documentation for Horus, pointing at horus-df for the implementation. |
 | **[recon-on-cyber-target](https://github.com/elsayedelmandoh/recon-on-cyber-target)** | Project definition for a multi-agent reconnaissance system: a planner plus specialised OSINT agents. No code yet. |
 | **[base-product](https://github.com/elsayedelmandoh/base-product)** `private` | Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own. |
