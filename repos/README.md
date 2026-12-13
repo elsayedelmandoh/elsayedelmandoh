@@ -3,15 +3,15 @@
 Every repository on this account, 118 in total, 114 public and 4 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private.
 ## Contents (118 repositories in total)
 
-- [Projects (67)](#projects-67)
+- [Projects (68)](#projects-68)
 - [Coursework (14)](#coursework-14)
 - [Bachelor's deliverables (12)](#bachelors-deliverables-12)
 - [Master's deliverables (7)](#masters-deliverables-7)
 - [Forks (13)](#forks-13)
-- [Ideas (3)](#ideas-3)
+- [Ideas (2)](#ideas-2)
 - [Profile (2)](#profile-2)
 
-## Projects (67)
+## Projects (68)
 
 | Repo | Description |
 | --- | --- |
@@ -55,6 +55,7 @@ Every repository on this account, 118 in total, 114 public and 4 private, groupe
 | **[Ubuntu-Automated-Customer-Service](https://github.com/elsayedelmandoh/Ubuntu-Automated-Customer-Service)** | Developed a Transformer-based model and fine-tuned GPT-2 for building an automated customer service chatbot using the Ubuntu Dialogue Corpus. The... |
 | **[Detection-of-Denial-of-Service](https://github.com/elsayedelmandoh/Detection-of-Denial-of-Service)** | Paper on denial-of-service attacks. |
 | **[qatar-events-scraper](https://github.com/elsayedelmandoh/qatar-events-scraper)** | Scraper for the Visit Qatar events calendar: 20 cards parsed into 10 unique events with venue, coordinates and dates, written to JSON and SQLite, plus a report on the four other sites. |
+| **[smart-farming](https://github.com/elsayedelmandoh/smart-farming)** | ADC 2023 entry (project 359): zero-pesticide farming with free electricity. The repository holds the 2023 entry's proposal and README; the implementation is being built. |
 | **[Devices-Price-Classification-System-using-Python](https://github.com/elsayedelmandoh/Devices-Price-Classification-System-using-Python)** | Developed a Devices Price Classification System utilizing a pipeline that incorporates StandardScaler, SelectFromModel, and RandomForestClassifier,... |
 | **[GemiLla](https://github.com/elsayedelmandoh/GemiLla)** | GemiLla is a Streamlit-based project that allows two conversational agents, Gemini and LLaMA, to engage in interactive discussions. It demonstrates the... |
 | **[sentiment-analysis-amazon-reviews-lstm](https://github.com/elsayedelmandoh/sentiment-analysis-amazon-reviews-lstm)** | Developed sentiment analysis to classify Amazon reviews into positive or negative. Utilized NLTK for text preprocessing, TF-IDF for feature extraction,... |
@@ -82,6 +83,7 @@ Every repository on this account, 118 in total, 114 public and 4 private, groupe
 | **[Attendance_management_system](https://github.com/elsayedelmandoh/Attendance_management_system)** | Face-recognition attendance: faces are encoded, matched against a known set and logged to a sheet. |
 | **[self-driving-car](https://github.com/elsayedelmandoh/self-driving-car)** | Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack. |
 | **[space-food-3d-printing](https://github.com/elsayedelmandoh/space-food-3d-printing)** | "Power of 3D": a Global Sustainability Space Challenge application proposing 3D-printed food for astronauts, with a slicing and material estimate of what one printed portion would cost. |
+
 ## Coursework (14)
 
 | Repo | Description |
@@ -148,13 +150,12 @@ Every repository on this account, 118 in total, 114 public and 4 private, groupe
 | **[pykan](https://github.com/elsayedelmandoh/pykan)** | Fork of KindXiaoming/pykan, Kolmogorov-Arnold Networks. A reference copy, with no changes of his. |
 | **[generative-ai-python](https://github.com/elsayedelmandoh/generative-ai-python)** | Fork of google-gemini/deprecated-generative-ai-python, the Google AI Python SDK. A reference copy, with no changes of his. |
 
-## Ideas (3)
+## Ideas (2)
 
 | Repo | Description |
 | --- | --- |
 | **[horus](https://github.com/elsayedelmandoh/horus)** `private` | Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation. |
 | **[base-product](https://github.com/elsayedelmandoh/base-product)** `private` | Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own. |
-| **[smart-farming](https://github.com/elsayedelmandoh/smart-farming)** | ADC 2023 entry (project 359): zero-pesticide farming with free electricity. |
 ## Profile (2)
 
 | Repo | Description |
