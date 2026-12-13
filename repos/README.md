@@ -52,7 +52,7 @@ Every repository on this account, 117 in total, 113 public and 4 private, groupe
 | **[childcare-vision-notebooks](https://github.com/elsayedelmandoh/childcare-vision-notebooks)** | Four computer-vision tasks around watching over a child: activity recognition, facial expression, clothing segmentation with a similarity pass, and child and caregiver detection with YOLOv8. The notebooks are the record; `src/childcare_vision` is the part that runs, one entry point per task. |
 | **[Ubuntu-Automated-Customer-Service](https://github.com/elsayedelmandoh/Ubuntu-Automated-Customer-Service)** | Developed a Transformer-based model and fine-tuned GPT-2 for building an automated customer service chatbot using the Ubuntu Dialogue Corpus. The... |
 | **[Detection-of-Denial-of-Service](https://github.com/elsayedelmandoh/Detection-of-Denial-of-Service)** | Paper on denial-of-service attacks. |
-| **[automated-scrape-events](https://github.com/elsayedelmandoh/automated-scrape-events)** | Tool that scrapes event listings from local sites and structures them for a database, using NER and an LLM. |
+| **[qatar-events-scraper](https://github.com/elsayedelmandoh/qatar-events-scraper)** | Scraper for the Visit Qatar events calendar: 20 cards parsed into 10 unique events with venue, coordinates and dates, written to JSON and SQLite, plus a report on the four other sites. |
 | **[Devices-Price-Classification-System-using-Python](https://github.com/elsayedelmandoh/Devices-Price-Classification-System-using-Python)** | Developed a Devices Price Classification System utilizing a pipeline that incorporates StandardScaler, SelectFromModel, and RandomForestClassifier,... |
 | **[GemiLla](https://github.com/elsayedelmandoh/GemiLla)** | GemiLla is a Streamlit-based project that allows two conversational agents, Gemini and LLaMA, to engage in interactive discussions. It demonstrates the... |
 | **[sentiment-analysis-amazon-reviews-lstm](https://github.com/elsayedelmandoh/sentiment-analysis-amazon-reviews-lstm)** | Developed sentiment analysis to classify Amazon reviews into positive or negative. Utilized NLTK for text preprocessing, TF-IDF for feature extraction,... |
@@ -70,7 +70,7 @@ Every repository on this account, 117 in total, 113 public and 4 private, groupe
 | **[automated_eda](https://github.com/elsayedelmandoh/automated_eda)** | AutoEDA platform that runs the full exploratory analysis lifecycle, from data acquisition to visualisation. |
 | **[tic_tac_toc](https://github.com/elsayedelmandoh/tic_tac_toc)** | Tic-tac-toe on a 3x3 board, three in a row to win. |
 | **[medical-intent-chatbot](https://github.com/elsayedelmandoh/medical-intent-chatbot)** | Medical Q&A bot over 19 intents: a bag-of-words sentence, a three-layer PyTorch classifier, a reply from the matched intent's list, and a 0.75 confidence gate that says it does not understand instead of guessing. |
-| **[Sentiment-analysis-of-public-opinion-related-to-military-operations-politics](https://github.com/elsayedelmandoh/Sentiment-analysis-of-public-opinion-related-to-military-operations-politics)** | Sentiment analysis of public opinion around military operations and politics, at the proposal stage. |
+| **[military-news-sentiment](https://github.com/elsayedelmandoh/military-news-sentiment)** | The ITC 2023 proposal, plus a pipeline over public news: 126 headlines sorted into politics-only and military, scored with VADER, with a hand-labelled precision and recall check. |
 | **[arabic-summarization-mt5](https://github.com/elsayedelmandoh/arabic-summarization-mt5)** | Fine-tuned mT5-base for Arabic abstractive summarization, run from the command line on a CPU with no GPU and no API key: a paragraph in, a short summary out, scored with ROUGE on the competition validation set (R-1 0.10, R-2 0.02, R-L 0.08). |
 | **[Brazilian_E-Commerce](https://github.com/elsayedelmandoh/Brazilian_E-Commerce)** | Predicts whether a Brazilian marketplace order ends with a satisfied customer, from the order's own numbers, with a Streamlit app on top. |
 | **[CARD_MATCH_CHALLENGE](https://github.com/elsayedelmandoh/CARD_MATCH_CHALLENGE)** | Card-matching game in Tkinter, hand against the deck. |
@@ -150,11 +150,11 @@ Every repository on this account, 117 in total, 113 public and 4 private, groupe
 | Repo | Description |
 | --- | --- |
 | **[horus](https://github.com/elsayedelmandoh/horus)** `private` | Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation. |
-| **[recon-on-cyber-target](https://github.com/elsayedelmandoh/recon-on-cyber-target)** | Project definition for a multi-agent reconnaissance system: a planner plus specialised OSINT agents. No code yet. |
+| **[passive-recon-orchestrator](https://github.com/elsayedelmandoh/passive-recon-orchestrator)** | The orchestration slice of a multi-agent reconnaissance system, built and run: scope validator, DNS, certificate transparency and RDAP agents, and the cross-check between sources. Two public targets in 2.39 s. |
 | **[base-product](https://github.com/elsayedelmandoh/base-product)** `private` | Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own. |
-| **[ammit](https://github.com/elsayedelmandoh/ammit)** | Reading list and notes towards a multi-agent project definition. No implementation yet. |
+| **[ammit-agent-sentinel](https://github.com/elsayedelmandoh/ammit-agent-sentinel)** | The written design of an ITC 2026 entry, plus the sentinel protocol built and measured: 5 of 5 injections caught at the first reasoning step, 3 killed automatically, 0 of the 5 clean documents flagged. |
 | **[smart-farming](https://github.com/elsayedelmandoh/smart-farming)** | ADC 2023 entry (project 359): zero-pesticide farming with free electricity. |
-| **[3D-printing](https://github.com/elsayedelmandoh/3D-printing)** | "Power of 3D": a Global Sustainability Space Challenge application proposing 3D-printed food personalised for each astronaut. |
+| **[space-food-3d-printing](https://github.com/elsayedelmandoh/space-food-3d-printing)** | "Power of 3D": a Global Sustainability Space Challenge application proposing 3D-printed food for astronauts, with a slicing and material estimate of what one printed portion would cost. |
 
 ## Profile (2)
 
