@@ -8,8 +8,7 @@ Every repository on this account, 118 in total, 114 public and 4 private, groupe
 - [Bachelor's deliverables (12)](#bachelors-deliverables-12)
 - [Master's deliverables (7)](#masters-deliverables-7)
 - [Forks (13)](#forks-13)
-- [Ideas (2)](#ideas-2)
-- [Profile (2)](#profile-2)
+- [Workspace (4)](#workspace-4)
 
 ## Projects (68)
 
@@ -150,17 +149,12 @@ Every repository on this account, 118 in total, 114 public and 4 private, groupe
 | **[pykan](https://github.com/elsayedelmandoh/pykan)** | Fork of KindXiaoming/pykan, Kolmogorov-Arnold Networks. A reference copy, with no changes of his. |
 | **[deprecated-generative-ai-python](https://github.com/elsayedelmandoh/deprecated-generative-ai-python)** | Fork of google-gemini/deprecated-generative-ai-python, the Google AI Python SDK. A reference copy, with no changes of his. |
 
-## Ideas (2)
+## Workspace (4)
 
 | Repo | Description |
 | --- | --- |
 | **[horus](https://github.com/elsayedelmandoh/horus)** `private` | Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation. |
-| **[base-product](https://github.com/elsayedelmandoh/base-product)** `private` | Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own. |
-
-## Profile (2)
-
-| Repo | Description |
-| --- | --- |
+| **[blueprint](https://github.com/elsayedelmandoh/base-product)** `private` | Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own. |
 | **[elsayedelmandoh.github.io](https://github.com/elsayedelmandoh/elsayedelmandoh.github.io)** | Portfolio site, served on GitHub Pages. |
 | **[elsayedelmandoh](https://github.com/elsayedelmandoh/elsayedelmandoh)** | Profile README. |
 
