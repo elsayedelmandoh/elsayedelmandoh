@@ -3,22 +3,22 @@
 Every repository on this account, 117 in total, 113 public and 4 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private.
 ## Contents (117 repositories in total)
 
-- [Projects (64)](#projects-64)
+- [Projects (67)](#projects-67)
 - [Coursework (14)](#coursework-14)
 - [Bachelor's deliverables (12)](#bachelors-deliverables-12)
 - [Master's deliverables (7)](#masters-deliverables-7)
 - [Forks (12)](#forks-12)
-- [Ideas (6)](#ideas-6)
+- [Ideas (3)](#ideas-3)
 - [Profile (2)](#profile-2)
 
-## Projects (64)
+## Projects (67)
 
 | Repo | Description |
 | --- | --- |
 | **[laser-targeting-robot](https://github.com/elsayedelmandoh/laser-targeting-robot)** | Record of entry R07, AI-Laser Weapon, for Change Makers 2023 from Egyptian Russian University: what the entry was for and the competition it was submitted to. No design material in the repository. |
 | **[eleven-one](https://github.com/elsayedelmandoh/eleven-one)** `private` | Working record for the Eleven One brand as it stood on 12 December 2026: the decisions and the checks behind them, the questions still open, and the logo and palette artwork the identity was chosen from. Not a finished brand book. |
-| **[lord-fit](https://github.com/elsayedelmandoh/lord-fit)** | lord.fit, a subscription coaching platform for fitness trainers with three levels (platform owner, coach, client): workout plans, nutrition programs, a video library and subscription management, each coach's workspace isolated. No signup and no server. |
 | **[home-visit-whatsapp-bot](https://github.com/elsayedelmandoh/home-visit-whatsapp-bot)** | Arabic WhatsApp home-visit bot for a nurse - pilot. |
+| **[lord-fit](https://github.com/elsayedelmandoh/lord-fit)** | lord.fit, a subscription coaching platform for fitness trainers with three levels (platform owner, coach, client): workout plans, nutrition programs, a video library and subscription management, each coach's workspace isolated. No signup and no server. |
 | **[storefront-concierge](https://github.com/elsayedelmandoh/storefront-concierge)** | Arabic product-enquiry assistant for an online beauty store: answers from the shop's own catalog and policies, shows the source under every reply, and abstains instead of guessing. Ships twice: PyTorch with multilingual-e5-small on Gradio, and the same retrieval in the browser through Pyodide. |
 | **[viewing-desk](https://github.com/elsayedelmandoh/viewing-desk)** | Photo-aware Arabic enquiry desk for estate agencies: a buyer sends a question with a photo, the desk says in one line what the photo shows, matches the question to the agency's listings with sources, and books a viewing when one fits. Sample inventory of 25 listings. |
 | **[rate-limiter](https://github.com/elsayedelmandoh/rate-limiter)** | Thread-safe API rate limiting in Python: a sliding window per client and endpoint, and a token bucket with time-based refill, behind one interface, with a measured offered-load benchmark. |
@@ -32,6 +32,7 @@ Every repository on this account, 117 in total, 113 public and 4 private, groupe
 | **[planetx-nasa26](https://github.com/elsayedelmandoh/planetx-nasa26)** | Web tool that blinks SPHEREx sky images over time, built for the 2026 NASA Space Apps Challenge. |
 | **[spaceeye-geoai](https://github.com/elsayedelmandoh/spaceeye-geoai)** | Ranks 12 coded R7 compounds for an inspection committee from free satellite data, with a Streamlit dashboard and a hybrid RAG chatbot. |
 | **[atari-rl-benchmarking](https://github.com/elsayedelmandoh/atari-rl-benchmarking)** | Reproducible DQN, PPO and DiscreteSAC benchmarks on Atari 2600, with playback, diagnostics and TensorBoard logs. |
+| **[passive-recon-orchestrator](https://github.com/elsayedelmandoh/passive-recon-orchestrator)** | The orchestration slice of a multi-agent reconnaissance system, built and run: scope validator, DNS, certificate transparency and RDAP agents, and the cross-check between sources. Two public targets in 2.39 s. |
 | **[lightweight-speech-emotion-recognition-on-open-datasets](https://github.com/elsayedelmandoh/lightweight-speech-emotion-recognition-on-open-datasets)** | CISC 867 project: six-class speech emotion recognition on RAVDESS, a 150k-parameter 1D CNN against an MFCC and SVM baseline. |
 | **[cisc886-cloud-based-conversational-chatbot](https://github.com/elsayedelmandoh/cisc886-cloud-based-conversational-chatbot)** | Cloud-based conversational chatbot on AWS (EC2, EMR, S3): QLoRA fine-tuning with PySpark, served with Ollama and Open WebUI. |
 | **[Ensemble-Learning-for-Predicting-Bike-Availability-Risk-in-Toronto](https://github.com/elsayedelmandoh/Ensemble-Learning-for-Predicting-Bike-Availability-Risk-in-Toronto)** | Predicting, one hour ahead, whether a Toronto bike-share station will be usable: available, at risk, or empty. |
@@ -42,6 +43,7 @@ Every repository on this account, 117 in total, 113 public and 4 private, groupe
 | **[multimodal-chatbot](https://github.com/elsayedelmandoh/multimodal-chatbot)** | Chatbot that takes text and images together and reasons over the visual content. |
 | **[instructor-for-agentic-ai](https://github.com/elsayedelmandoh/instructor-for-agentic-ai)** | AI instructor for agentic AI, built with the Groq API and Gradio. |
 | **[red-blue-campaign-sim](https://github.com/elsayedelmandoh/red-blue-campaign-sim)** `private` | Horus implementation: a red team that runs a watermarked campaign in four phases from a few controlled accounts, and a blue team that scores coordination from text similarity, posting timing and the interaction graph, with account profiling and DFIR forensics, on Arabic and English text. `loop` runs both sides round after round, each adapting to the other. |
+| **[ammit-agent-sentinel](https://github.com/elsayedelmandoh/ammit-agent-sentinel)** | The written design of an ITC 2026 entry, plus the sentinel protocol built and measured: 5 of 5 injections caught at the first reasoning step, 3 killed automatically, 0 of the 5 clean documents flagged. |
 | **[evaluating-language-models-for-harmful-prompt-detection](https://github.com/elsayedelmandoh/evaluating-language-models-for-harmful-prompt-detection)** | Compares Gemini 1.5 Flash and Claude 3 Sonnet on detecting harmful prompts, with LangChain and prompt engineering. |
 | **[skin_cancer_mnist](https://github.com/elsayedelmandoh/skin_cancer_mnist)** | Developed a skin cancer detection model using the VGG16 architecture and the MNIST dataset of skin cancer images. The project involved data preparation,... |
 | **[semantic-search-lsi-labse](https://github.com/elsayedelmandoh/semantic-search-lsi-labse)** | Semantic search over movie plots with LSI and LaBSE, 87% MAP. Built during a Widebot NLP programme. |
@@ -79,7 +81,7 @@ Every repository on this account, 117 in total, 113 public and 4 private, groupe
 | **[face-recognition-attendance-system](https://github.com/elsayedelmandoh/face-recognition-attendance-system)** | Webcam face-recognition attendance, in a single notebook. |
 | **[Attendance_management_system](https://github.com/elsayedelmandoh/Attendance_management_system)** | Face-recognition attendance: faces are encoded, matched against a known set and logged to a sheet. |
 | **[self-driving-car](https://github.com/elsayedelmandoh/self-driving-car)** | Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack. |
-
+| **[space-food-3d-printing](https://github.com/elsayedelmandoh/space-food-3d-printing)** | "Power of 3D": a Global Sustainability Space Challenge application proposing 3D-printed food for astronauts, with a slicing and material estimate of what one printed portion would cost. |
 ## Coursework (14)
 
 | Repo | Description |
@@ -145,17 +147,13 @@ Every repository on this account, 117 in total, 113 public and 4 private, groupe
 | **[pykan](https://github.com/elsayedelmandoh/pykan)** | Fork of KindXiaoming/pykan, Kolmogorov-Arnold Networks. A reference copy, with no changes of his. |
 | **[generative-ai-python](https://github.com/elsayedelmandoh/generative-ai-python)** | Fork of google-gemini/deprecated-generative-ai-python, the Google AI Python SDK. A reference copy, with no changes of his. |
 
-## Ideas (6)
+## Ideas (3)
 
 | Repo | Description |
 | --- | --- |
 | **[horus](https://github.com/elsayedelmandoh/horus)** `private` | Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation. |
-| **[passive-recon-orchestrator](https://github.com/elsayedelmandoh/passive-recon-orchestrator)** | The orchestration slice of a multi-agent reconnaissance system, built and run: scope validator, DNS, certificate transparency and RDAP agents, and the cross-check between sources. Two public targets in 2.39 s. |
 | **[base-product](https://github.com/elsayedelmandoh/base-product)** `private` | Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own. |
-| **[ammit-agent-sentinel](https://github.com/elsayedelmandoh/ammit-agent-sentinel)** | The written design of an ITC 2026 entry, plus the sentinel protocol built and measured: 5 of 5 injections caught at the first reasoning step, 3 killed automatically, 0 of the 5 clean documents flagged. |
 | **[smart-farming](https://github.com/elsayedelmandoh/smart-farming)** | ADC 2023 entry (project 359): zero-pesticide farming with free electricity. |
-| **[space-food-3d-printing](https://github.com/elsayedelmandoh/space-food-3d-printing)** | "Power of 3D": a Global Sustainability Space Challenge application proposing 3D-printed food for astronauts, with a slicing and material estimate of what one printed portion would cost. |
-
 ## Profile (2)
 
 | Repo | Description |
