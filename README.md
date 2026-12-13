@@ -128,6 +128,17 @@ Off-keyboard: chess, gym, reading about 5GW/6GW warfare.
 - **Machine Learning Engineer**, Electro Pi, New Cairo, Egypt (Aug 2023 - Aug 2025, part-time, hybrid): designed and shipped production ML systems (harmful-prompt detector for LLMs, customer-service chatbot, code-quality evaluator, medical image analysis, automated EDA, automated ML); semantic search engine (TF-IDF, LSI, LaBSE) at 87% mAP; sentiment pipeline (Naive Bayes + LSTM, NLTK) at 93% test accuracy; zero-code AutoML and AutoEDA platforms; completed 11 specialization tracks (Python, EDA, ML, DL, CV, NLP, LLMs, RAG, Prompt Engineering, LangChain).
 - **AI Instructor**, Huawei ICT Academy, Egypt (Dec 2022 - Feb 2023, part-time, remote): trained 30+ university students from engineering and AI faculties in Python and machine learning (HCIA syllabus); wrote session plans, assignments and hands-on labs. Before that, AI Intern (Oct - Nov 2022): completed Huawei's HCIA course and explored Huawei's AI services and tools.
 
+### Open source
+
+Pull requests into other people's repositories. Four merged.
+
+Merged:
+
+- shamy-arabic-nlp #474, 13 Dec 2026: six everyday Egyptian words now spell from the lexicon (matba5 -> مطبخ, tazkara -> تذكرة). https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/474
+- shamy-arabic-nlp #476, 13 Dec 2026: six more everyday words the letter rules got wrong (mesafer -> مسافر, shaghal -> شغال). https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/476
+- shamy-arqam #8, 13 Dec 2026: find_digits() returns every digit with its position and system, and digit_style() is now built on it. https://github.com/omarelshamy25x/shamy-arqam/pull/8
+- openhalal #64, 13 Dec 2026: an Arabic negation exception, so "contains no pork" and "alcohol-free" stop raising alarms; credited in the project's README and changelog. https://github.com/sTUNTOW/openhalal/pull/64
+
 ### Education
 
 - **M.Sc. Artificial Intelligence & Data Science (Excellent with Honors, CGPA 4.03 / 4.30)**, Queen's University, Kingston, Canada (Jan 2026 - Dec 2026): thesis on MinimalLM, verbosity-aware decoding for LLMs; supervisor Dr. Rahatara Ferdousi; sponsor Deloitte (mentor collaboration bridging academic LLM research with enterprise AI deployment).
