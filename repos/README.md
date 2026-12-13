@@ -107,7 +107,7 @@ Every repository on this account, 117 in total, 113 public and 4 private, groupe
 | **[MindMate](https://github.com/elsayedelmandoh/MindMate)** | App that gives people somewhere private to talk a problem through with an AI chatbot. |
 | **[car-system-java](https://github.com/elsayedelmandoh/car-system-java)** | Java exercise in classes and inheritance: a car agency that rents and sells. |
 | **[library-DB-system](https://github.com/elsayedelmandoh/library-DB-system)** | Library database design: logical ERD, physical schema, class diagram and the SQL. |
-| **[sentiment_analysis](https://github.com/elsayedelmandoh/sentiment_analysis)** | Sentiment-classification deck: TF-IDF and Naive Bayes pipeline at 93%, results visualised. |
+| **[text-emotion-classifier](https://github.com/elsayedelmandoh/text-emotion-classifier)** | Three-way classification of short social posts into negative, neutral or positive: TF-IDF and Naive Bayes at 94% validation and 91% test, against an LSTM at 92% and 93%. |
 | **[Traffic_lights](https://github.com/elsayedelmandoh/Traffic_lights)** | Four-way traffic-light controller with pedestrian crossing, written in Assembly. |
 | **[Pharmacy](https://github.com/elsayedelmandoh/Pharmacy)** | Semester 3 coursework. |
 | **[Dany_walker](https://github.com/elsayedelmandoh/Dany_walker)** | Written reports on Dandy-Walker malformation and its image processing. |
