@@ -61,17 +61,17 @@ Every repository on this account, 118 in total, 114 public and 4 private, groupe
 | **[sentiment-analysis-amazon-reviews-lstm](https://github.com/elsayedelmandoh/sentiment-analysis-amazon-reviews-lstm)** | Developed sentiment analysis to classify Amazon reviews into positive or negative. Utilized NLTK for text preprocessing, TF-IDF for feature extraction,... |
 | **[Medical-Image-Analysis-with-VGG16-ResNet-CNN](https://github.com/elsayedelmandoh/Medical-Image-Analysis-with-VGG16-ResNet-CNN)** | Developed multi-models to analyze X-ray images for detecting diseases or abnormalities. Utilized VGG16 with a training accuracy of 74% and a test accuracy... |
 | **[code-evaluator](https://github.com/elsayedelmandoh/code-evaluator)** | Streamlit app that reviews submitted code for task alignment, modularity and efficiency, and flags AI-generated solutions. |
-| **[AI-Generated-Blog-Generator](https://github.com/elsayedelmandoh/AI-Generated-Blog-Generator)** | Streamlit app that writes a blog post from a title using a text model and a matching image model. |
+| **[AI-Generated-Blog-Generator](https://github.com/elsayedelmandoh/ai-generated-blog-generator)** | Streamlit app that writes a blog post from a title using a text model and a matching image model. |
 | **[recognition-id-eru](https://github.com/elsayedelmandoh/recognition-id-eru)** | Streamlit app that reads a university ID card with Tesseract OCR and returns the student's details as a table. |
 | **[dashboard_ElectroPI](https://github.com/elsayedelmandoh/dashboard_ElectroPI)** | Streamlit dashboards over an organisation's platform data: activity, subscriptions, course completion, capstone evaluation and grants. |
 | **[market_segmentation_neural_networks](https://github.com/elsayedelmandoh/market_segmentation_neural_networks)** | Developed a neural network with 4 Dense layers for market segmentation using customer data. The model achieved a mean absolute error of 2.8181 on training... |
 | **[twitter_disaster_classifier](https://github.com/elsayedelmandoh/twitter_disaster_classifier)** | Developed a sentiment analysis pipeline to classify disaster tweets. Utilized NLTK for preprocessing, and fine-tuned the TF-IDF vectorizer and Naive Bayes... |
 | **[customer_segmentation](https://github.com/elsayedelmandoh/customer_segmentation)** | Developed a K-means clustering model for customer segmentation and personalization in an e-commerce context. Utilized PCA for dimensionality reduction and... |
-| **[automated_ml](https://github.com/elsayedelmandoh/automated_ml)** | AutoML platform covering the whole model lifecycle for classification and regression, no code required. |
+| **[automated_ml](https://github.com/elsayedelmandoh/automated-ml)** | AutoML platform covering the whole model lifecycle for classification and regression, no code required. |
 | **[detect-terrorists](https://github.com/elsayedelmandoh/detect-terrorists)** | YOLOv8x model that separates civilians from armed individuals and detects weapons. Air Defense College competition. |
-| **[Airbnb-Listing-EDA](https://github.com/elsayedelmandoh/Airbnb-Listing-EDA)** | Performed an exploratory data analysis on the Airbnb listings dataset for Amsterdam, revealing that the highest average prices were recorded in 2023, while... |
-| **[automated_eda](https://github.com/elsayedelmandoh/automated_eda)** | AutoEDA platform that runs the full exploratory analysis lifecycle, from data acquisition to visualisation. |
-| **[tic_tac_toc](https://github.com/elsayedelmandoh/tic_tac_toc)** | Tic-tac-toe on a 3x3 board, three in a row to win. |
+| **[Airbnb-Listing-EDA](https://github.com/elsayedelmandoh/airbnb-listing-eda)** | Performed an exploratory data analysis on the Airbnb listings dataset for Amsterdam, revealing that the highest average prices were recorded in 2023, while... |
+| **[automated_eda](https://github.com/elsayedelmandoh/automated-eda)** | AutoEDA platform that runs the full exploratory analysis lifecycle, from data acquisition to visualisation. |
+| **[tic_tac_toc](https://github.com/elsayedelmandoh/tic-tac-toc)** | Tic-tac-toe on a 3x3 board, three in a row to win. |
 | **[medical-intent-chatbot](https://github.com/elsayedelmandoh/medical-intent-chatbot)** | Medical Q&A bot over 19 intents: a bag-of-words sentence, a three-layer PyTorch classifier, a reply from the matched intent's list, and a 0.75 confidence gate that says it does not understand instead of guessing. |
 | **[military-news-sentiment](https://github.com/elsayedelmandoh/military-news-sentiment)** | The ITC 2023 proposal, plus a pipeline over public news: 126 headlines sorted into politics-only and military, scored with VADER, with a hand-labelled precision and recall check. |
 | **[arabic-summarization-mt5](https://github.com/elsayedelmandoh/arabic-summarization-mt5)** | Fine-tuned mT5-base for Arabic abstractive summarization, run from the command line on a CPU with no GPU and no API key: a paragraph in, a short summary out, scored with ROUGE on the competition validation set (R-1 0.10, R-2 0.02, R-L 0.08). |
@@ -80,7 +80,7 @@ Every repository on this account, 118 in total, 114 public and 4 private, groupe
 | **[personal-assistant-speech-text](https://github.com/elsayedelmandoh/personal-assistant-speech-text)** | Streamlit assistant that answers with Gemini (gemini-flash-latest, through its OpenAI-compatible endpoint), takes a spoken or typed question, and reads the reply back with pyttsx3. |
 | **[OCR_CNN](https://github.com/elsayedelmandoh/OCR_CNN)** | Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets. |
 | **[face-recognition-attendance-system](https://github.com/elsayedelmandoh/face-recognition-attendance-system)** | Webcam face-recognition attendance, in a single notebook. |
-| **[Attendance_management_system](https://github.com/elsayedelmandoh/Attendance_management_system)** | Face-recognition attendance: faces are encoded, matched against a known set and logged to a sheet. |
+| **[Attendance_management_system](https://github.com/elsayedelmandoh/attendance-management-system)** | Face-recognition attendance: faces are encoded, matched against a known set and logged to a sheet. |
 | **[self-driving-car](https://github.com/elsayedelmandoh/self-driving-car)** | Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack. |
 | **[space-food-3d-printing](https://github.com/elsayedelmandoh/space-food-3d-printing)** | "Power of 3D": a Global Sustainability Space Challenge application proposing 3D-printed food for astronauts, with a slicing and material estimate of what one printed portion would cost. |
 
@@ -96,7 +96,7 @@ Every repository on this account, 118 in total, 114 public and 4 private, groupe
 | **[problem-solving-python](https://github.com/elsayedelmandoh/problem-solving-python)** | Python problem solving: one file per problem for LeetCode and HackerRank in `leetcode/` and `hackerrank/`, with the earlier notebooks kept at the top level. |
 | **[natural_language_processing](https://github.com/elsayedelmandoh/natural_language_processing)** | NLP notebooks in Python, from the basics to advanced text processing. |
 | **[unsupervised_machine_learning](https://github.com/elsayedelmandoh/unsupervised_machine_learning)** | Unsupervised-learning notebooks: k-means, PCA and t-SNE. |
-| **[artificial_neural_networks](https://github.com/elsayedelmandoh/artificial_neural_networks)** | Neural networks built three ways: from scratch in NumPy, in TensorFlow and in PyTorch. |
+| **[artificial_neural_networks](https://github.com/elsayedelmandoh/artificial-neural-networks)** | Neural networks built three ways: from scratch in NumPy, in TensorFlow and in PyTorch. |
 | **[deep_neural_networks](https://github.com/elsayedelmandoh/deep_neural_networks)** | Deep-learning notebooks: data preparation, CNNs, LSTMs, embeddings and inference. |
 | **[computer_vision](https://github.com/elsayedelmandoh/computer_vision)** | Computer-vision notebooks in Python, from image basics to advanced processing. |
 | **[supervised_machine_learning](https://github.com/elsayedelmandoh/supervised_machine_learning)** | Supervised-learning notebooks, classification and regression, with PyCaret examples. |
@@ -118,7 +118,7 @@ Every repository on this account, 118 in total, 114 public and 4 private, groupe
 | **[course_registration_system](https://github.com/elsayedelmandoh/course_registration_system)** | Course-enrolment website: HTML and CSS front end with a C# back end. |
 | **[chatbot](https://github.com/elsayedelmandoh/chatbot)** | Semester 6 NLP coursework. |
 | **[Rio-Game](https://github.com/elsayedelmandoh/Rio-Game)** | Small Python game with a bot opponent. |
-| **[Arduino-menu](https://github.com/elsayedelmandoh/Arduino-menu)** | Arduino menu on a screen, scrolled and set with a rotary encoder. |
+| **[Arduino-menu](https://github.com/elsayedelmandoh/arduino-menu)** | Arduino menu on a screen, scrolled and set with a rotary encoder. |
 
 ## Master's deliverables (7)
 
