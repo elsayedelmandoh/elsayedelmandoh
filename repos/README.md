@@ -1,13 +1,13 @@
 # Repositories
 
-Every repository on this account, 118 in total, 114 public and 4 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private.
-## Contents (118 repositories in total)
+Every repository on this account, 111 in total, 107 public and 4 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private.
+## Contents (111 repositories in total)
 
 - [Projects (68)](#projects-68)
 - [Coursework (14)](#coursework-14)
 - [Bachelor's deliverables (12)](#bachelors-deliverables-12)
 - [Master's deliverables (7)](#masters-deliverables-7)
-- [Forks (13)](#forks-13)
+- [Forks (6)](#forks-6)
 - [Workspace (4)](#workspace-4)
 
 ## Projects (68)
@@ -131,23 +131,16 @@ Every repository on this account, 118 in total, 114 public and 4 private, groupe
 | **[lab8-cicd](https://github.com/elsayedelmandoh/lab8-cicd)** | A small tasks API built to practise CI/CD: Node and Express in front of PostgreSQL, containerised with Docker, with a GitHub Actions pipeline. |
 | **[cisc839-assignment-1](https://github.com/elsayedelmandoh/cisc839-assignment-1)** | Whether AI-authored pull requests need more review effort: EDA, hypothesis tests and OLS on 27,640 PRs. |
 
-## Forks (13)
+## Forks (6)
 
 | Repo | Description |
 | --- | --- |
-| **[ofinTech-Desk](https://github.com/elsayedelmandoh/ofinTech-Desk)** | Fork of OfinTech/ofinTech-Desk, OfinTech's desk project. His pull request folding Arabic once, so a word is found however it was written, is open (#140). |
-| **[openhalal](https://github.com/elsayedelmandoh/openhalal)** | Fork of sTUNTOW/openhalal: explainable halal screening of food ingredient lists in 9 languages, open rules in Python and JavaScript, which never says halal without a stated rule. His pull request on Arabic false alarms, "contains no pork" and "alcohol-free", is open (#64). |
+| **[ofinTech-Desk](https://github.com/elsayedelmandoh/ofinTech-Desk)** | Fork of OfinTech/ofinTech-Desk, OfinTech's desk project. His pull request folding Arabic once, so a word is found however it was written, is merged (#140). |
+| **[openhalal](https://github.com/elsayedelmandoh/openhalal)** | Fork of sTUNTOW/openhalal: explainable halal screening of food ingredient lists in 9 languages, open rules in Python and JavaScript, which never says halal without a stated rule. His pull request on Arabic false alarms, "contains no pork" and "alcohol-free", is merged (#64). |
 | **[shamy-arqam](https://github.com/elsayedelmandoh/shamy-arqam)** | Fork of omarelshamy25x/shamy-arqam: Arabic digits and separators, number parsing, and numbers written out in Egyptian Arabic, in pure Python. His pull request adding `find_digits()` and building `digit_style()` on it is merged (#8). |
 | **[shamy-arabic-nlp](https://github.com/elsayedelmandoh/shamy-arabic-nlp)** | Fork of omarelshamy25x/shamy-arabic-nlp: Arabic text normalization, Arabizi (Latin chat Arabic) to Arabic script, and a dialect-classifier baseline, in pure Python. Two of his lexicon pull requests are merged: six everyday Egyptian words (#474) and six everyday words (#476). |
 | **[camel_tools](https://github.com/elsayedelmandoh/camel_tools)** | Fork of CAMeL-Lab/camel_tools, the CAMeL Lab's suite of Arabic NLP tools. His pull request documenting the Analyzer backoff modes is open (#179). |
 | **[Maha](https://github.com/elsayedelmandoh/Maha)** | Fork of TRoboto/Maha, an Arabic text-processing library. Two pull requests of his are open: raising the typing-extensions constraint (#110) and bumping retired action pins so CI runs again (#111). |
-| **[jabarti-llm-from-scratch](https://github.com/elsayedelmandoh/jabarti-llm-from-scratch)** | Fork of bakrianoo/jabarti-llm-from-scratch, an Arabic LLM built from scratch. A reference copy, with no changes of his. |
-| **[mini-rag](https://github.com/elsayedelmandoh/mini-rag)** | Fork of bakrianoo/mini-rag, a step-by-step teaching implementation of a production RAG pipeline. A reference copy, with no changes of his. |
-| **[Hands-On-Large-Language-Models](https://github.com/elsayedelmandoh/Hands-On-Large-Language-Models)** | Fork of HandsOnLLM/Hands-On-Large-Language-Models, the code for the O'Reilly book. A reference copy, with no changes of his. |
-| **[generative-ai-for-beginners](https://github.com/elsayedelmandoh/generative-ai-for-beginners)** | Fork of microsoft/generative-ai-for-beginners, Microsoft's 18-lesson generative-AI course. A reference copy, with no changes of his. |
-| **[auto-annotate](https://github.com/elsayedelmandoh/auto-annotate)** | Fork of roboflow/auto-annotate, automatic image annotation through the Roboflow API. A reference copy, with no changes of his. |
-| **[pykan](https://github.com/elsayedelmandoh/pykan)** | Fork of KindXiaoming/pykan, Kolmogorov-Arnold Networks. A reference copy, with no changes of his. |
-| **[deprecated-generative-ai-python](https://github.com/elsayedelmandoh/deprecated-generative-ai-python)** | Fork of google-gemini/deprecated-generative-ai-python, the Google AI Python SDK. A reference copy, with no changes of his. |
 
 ## Workspace (4)
 
