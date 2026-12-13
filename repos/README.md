@@ -156,6 +156,7 @@ Every repository on this account, 118 in total, 114 public and 4 private, groupe
 | --- | --- |
 | **[horus](https://github.com/elsayedelmandoh/horus)** `private` | Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation. |
 | **[base-product](https://github.com/elsayedelmandoh/base-product)** `private` | Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own. |
+
 ## Profile (2)
 
 | Repo | Description |
