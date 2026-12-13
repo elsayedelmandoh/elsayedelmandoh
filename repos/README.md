@@ -1,13 +1,13 @@
 # Repositories
 
-Every repository on this account, 117 in total, 113 public and 4 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private.
-## Contents (117 repositories in total)
+Every repository on this account, 118 in total, 114 public and 4 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private.
+## Contents (118 repositories in total)
 
 - [Projects (67)](#projects-67)
 - [Coursework (14)](#coursework-14)
 - [Bachelor's deliverables (12)](#bachelors-deliverables-12)
 - [Master's deliverables (7)](#masters-deliverables-7)
-- [Forks (12)](#forks-12)
+- [Forks (13)](#forks-13)
 - [Ideas (3)](#ideas-3)
 - [Profile (2)](#profile-2)
 
@@ -130,10 +130,11 @@ Every repository on this account, 117 in total, 113 public and 4 private, groupe
 | **[lab8-cicd](https://github.com/elsayedelmandoh/lab8-cicd)** | A small tasks API built to practise CI/CD: Node and Express in front of PostgreSQL, containerised with Docker, with a GitHub Actions pipeline. |
 | **[cisc839-assignment-1](https://github.com/elsayedelmandoh/cisc839-assignment-1)** | Whether AI-authored pull requests need more review effort: EDA, hypothesis tests and OLS on 27,640 PRs. |
 
-## Forks (12)
+## Forks (13)
 
 | Repo | Description |
 | --- | --- |
+| **[ofinTech-Desk](https://github.com/elsayedelmandoh/ofinTech-Desk)** | Fork of OfinTech/ofinTech-Desk, OfinTech's desk project. His pull request folding Arabic once, so a word is found however it was written, is open (#140). |
 | **[openhalal](https://github.com/elsayedelmandoh/openhalal)** | Fork of sTUNTOW/openhalal: explainable halal screening of food ingredient lists in 9 languages, open rules in Python and JavaScript, which never says halal without a stated rule. His pull request on Arabic false alarms, "contains no pork" and "alcohol-free", is open (#64). |
 | **[shamy-arqam](https://github.com/elsayedelmandoh/shamy-arqam)** | Fork of omarelshamy25x/shamy-arqam: Arabic digits and separators, number parsing, and numbers written out in Egyptian Arabic, in pure Python. His pull request adding `find_digits()` and building `digit_style()` on it is merged (#8). |
 | **[shamy-arabic-nlp](https://github.com/elsayedelmandoh/shamy-arabic-nlp)** | Fork of omarelshamy25x/shamy-arabic-nlp: Arabic text normalization, Arabizi (Latin chat Arabic) to Arabic script, and a dialect-classifier baseline, in pure Python. Two of his lexicon pull requests are merged: six everyday Egyptian words (#474) and six everyday words (#476). |
