@@ -130,7 +130,7 @@ Off-keyboard: chess, gym, reading about 5GW/6GW warfare.
 
 ### Open source
 
-Pull requests into other people's repositories. Four merged.
+Pull requests into other people's repositories. Five merged.
 
 Merged:
 
@@ -138,6 +138,7 @@ Merged:
 - shamy-arabic-nlp #476, 13 Dec 2026: six more everyday words the letter rules got wrong (mesafer -> مسافر, shaghal -> شغال). https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/476
 - shamy-arqam #8, 13 Dec 2026: find_digits() returns every digit with its position and system, and digit_style() is now built on it. https://github.com/omarelshamy25x/shamy-arqam/pull/8
 - openhalal #64, 13 Dec 2026: an Arabic negation exception, so "contains no pork" and "alcohol-free" stop raising alarms; credited in the project's README and changelog. https://github.com/sTUNTOW/openhalal/pull/64
+- ofinTech-Desk #140, 13 Dec 2026: Arabic is folded once before the search runs, so a word is found however it was written. https://github.com/OfinTech/ofinTech-Desk/pull/140
 
 ### Education
 
