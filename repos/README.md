@@ -3,20 +3,19 @@
 Every repository on this account, 111 in total, 107 public and 4 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private.
 ## Contents (111 repositories in total)
 
-- [Projects (69)](#projects-69)
+- [Projects (68)](#projects-68)
 - [Coursework (14)](#coursework-14)
 - [Bachelor's deliverables (12)](#bachelors-deliverables-12)
 - [Master's deliverables (7)](#masters-deliverables-7)
 - [Forks (6)](#forks-6)
-- [Workspace (3)](#workspace-3)
+- [Workspace (4)](#workspace-4)
 
-## Projects (69)
+## Projects (68)
 
 | Repo | Description |
 | --- | --- |
 | **[elsayedelmandoh.github.io](https://github.com/elsayedelmandoh/elsayedelmandoh.github.io)** | Portfolio site, served on GitHub Pages. |
 | **[laser-targeting-robot](https://github.com/elsayedelmandoh/laser-targeting-robot)** | Record of entry R07, AI-Laser Weapon, for Change Makers 2023 from Egyptian Russian University: what the entry was for and the competition it was submitted to. No design material in the repository. |
-| **[eleven-one](https://github.com/elsayedelmandoh/eleven-one)** `private` | Working record for the Eleven One brand as it stood on 12 December 2026: the decisions and the checks behind them, the questions still open, and the logo and palette artwork the identity was chosen from. Not a finished brand book. |
 | **[home-visit-whatsapp-bot](https://github.com/elsayedelmandoh/home-visit-whatsapp-bot)** | Arabic WhatsApp home-visit bot for a nurse - pilot. |
 | **[lord-fit](https://github.com/elsayedelmandoh/lord-fit)** | lord.fit, a subscription coaching platform for fitness trainers with three levels (platform owner, coach, client): workout plans, nutrition programs, a video library and subscription management, each coach's workspace isolated. No signup and no server. |
 | **[storefront-concierge](https://github.com/elsayedelmandoh/storefront-concierge)** | Arabic product-enquiry assistant for an online beauty store: answers from the shop's own catalog and policies, shows the source under every reply, and abstains instead of guessing. Ships twice: PyTorch with multilingual-e5-small on Gradio, and the same retrieval in the browser through Pyodide. |
@@ -143,10 +142,11 @@ Every repository on this account, 111 in total, 107 public and 4 private, groupe
 | **[camel_tools](https://github.com/elsayedelmandoh/camel_tools)** | Fork of CAMeL-Lab/camel_tools, the CAMeL Lab's suite of Arabic NLP tools. His pull request documenting the Analyzer backoff modes is open (#179). |
 | **[Maha](https://github.com/elsayedelmandoh/Maha)** | Fork of TRoboto/Maha, an Arabic text-processing library. Two pull requests of his are open: raising the typing-extensions constraint (#110) and bumping retired action pins so CI runs again (#111). |
 
-## Workspace (3)
+## Workspace (4)
 
 | Repo | Description |
 | --- | --- |
+| **[eleven-one](https://github.com/elsayedelmandoh/eleven-one)** `private` | Working record for the Eleven One brand as it stood on 12 December 2026: the decisions and the checks behind them, the questions still open, and the logo and palette artwork the identity was chosen from. Not a finished brand book. |
 | **[horus](https://github.com/elsayedelmandoh/horus)** `private` | Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation. |
 | **[blueprint](https://github.com/elsayedelmandoh/blueprint)** `private` | Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own. |
 | **[elsayedelmandoh](https://github.com/elsayedelmandoh/elsayedelmandoh)** | Profile README. |
