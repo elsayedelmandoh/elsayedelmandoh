@@ -290,8 +290,8 @@ def fetch_stats():
 
 
 def repo_index():
-    """repo counts from repos/README.md, the hand-kept index: {"Projects": 54, "Coursework": 14, ...}."""
-    path = ROOT / "repos" / "README.md"
+    """repo counts from workspace/README.md, the hand-kept index: {"Projects": 54, "Coursework": 14, ...}."""
+    path = ROOT / "workspace" / "README.md"
     try:
         text = path.read_text(encoding="utf-8")
     except FileNotFoundError:

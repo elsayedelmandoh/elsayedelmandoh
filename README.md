@@ -17,7 +17,7 @@
     Portfolio: https://elsayedelmandoh.github.io/
 </p>
 <p>
-    Every repository, grouped by kind: https://github.com/elsayedelmandoh/elsayedelmandoh/tree/main/repos
+    Every repository, grouped by kind: https://github.com/elsayedelmandoh/elsayedelmandoh/tree/main/workspace
 </p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
