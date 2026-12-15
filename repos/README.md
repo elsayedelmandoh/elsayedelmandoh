@@ -1,16 +1,16 @@
 # Repositories
 
-Every repository on this account, 111 in total, 107 public and 4 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private.
-## Contents (111 repositories in total)
+Every repository on this account, 110 in total, 106 public and 4 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private.
+## Contents (110 repositories in total)
 
-- [Projects (68)](#projects-68)
+- [Projects (67)](#projects-67)
 - [Coursework (14)](#coursework-14)
 - [Bachelor's deliverables (12)](#bachelors-deliverables-12)
 - [Master's deliverables (7)](#masters-deliverables-7)
 - [Forks (6)](#forks-6)
 - [Workspace (4)](#workspace-4)
 
-## Projects (68)
+## Projects (67)
 
 | Repo | Description |
 | --- | --- |
@@ -25,7 +25,6 @@ Every repository on this account, 111 in total, 107 public and 4 private, groupe
 | **[egyptian-tts-tiny-voca](https://github.com/elsayedelmandoh/egyptian-tts-tiny-voca)** | Egyptian Arabic and MSA text to speech on the CPU through ONNX Runtime, with samples and measured speed. |
 | **[egyptian-dialect-agent](https://github.com/elsayedelmandoh/egyptian-dialect-agent)** | Voice agent on a CPU: faster-whisper hears the question, Jais-3-7B or Karnak-6B answers, tiny-voca speaks it back. |
 | **[arabic-meeting-interpreter](https://github.com/elsayedelmandoh/arabic-meeting-interpreter)** | Live interpreter in both directions: Arabic speech to English voice in the meeting, and the meeting's English audio back to Arabic text and speech. |
-| **[whatsapp-bot-templates](https://github.com/elsayedelmandoh/whatsapp-bot-templates)** | Arabic WhatsApp clinic bot: instant replies, appointment booking and reminders on the free WhatsApp Cloud API, n8n and Sheets. |
 | **[arabic-hybrid-rag](https://github.com/elsayedelmandoh/arabic-hybrid-rag)** | Hybrid retrieval over Arabic text: BM25 + bge-m3 + reranker feeding ALLaM-7B, with a Langfuse/LangSmith observability guide. |
 | **[orchestrate-hackerrank](https://github.com/elsayedelmandoh/orchestrate-hackerrank)** | HackerRank Orchestrate December 2026 entry: a campaign budget agent that splits each client's remaining ad budget across 30 campaigns, with its evaluator, reports and the three submission files, plus the five archived practice editions. |
 | **[planetx-nasa26](https://github.com/elsayedelmandoh/planetx-nasa26)** | Web tool that blinks SPHEREx sky images over time, built for the 2026 NASA Space Apps Challenge. |
