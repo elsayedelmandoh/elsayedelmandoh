@@ -127,10 +127,10 @@ Every repository on this account, 111 in total, 106 public and 5 private, groupe
 | **[cisc839-assignment-1](https://github.com/elsayedelmandoh/cisc839-assignment-1)** | Whether AI-authored pull requests need more review effort: EDA, hypothesis tests and OLS on 27,640 PRs. |
 | **[ensemble-learning-for-predicting-bike-availability-risk-in-toronto](https://github.com/elsayedelmandoh/ensemble-learning-for-predicting-bike-availability-risk-in-toronto)** | CSAI-801 course project: predicting, one hour ahead, whether a Toronto bike-share station will be usable: available, at risk, or empty. |
 | **[sentiment-sleuth](https://github.com/elsayedelmandoh/sentiment-sleuth)** | CSAI-801 course project: whether classical ML still holds up for sentiment, an SGD pipeline at 0.89 accuracy, built to run cheap. |
-| **[russ-rag-based-tutor-for-specific-subjects-genai-queens](https://github.com/elsayedelmandoh/russ-rag-based-tutor-for-specific-subjects-genai-queens)** | Course graduation project: offline RAG tutor that ingests course PDFs and answers with citations, scoped to the student's own material. |
-| **[web-search](https://github.com/elsayedelmandoh/web-search)** | Gradio app that combines Google Search with Gemini for grounded, contextual answers. |
-| **[multimodal-chatbot](https://github.com/elsayedelmandoh/multimodal-chatbot)** | Chatbot that takes text and images together and reasons over the visual content. |
-| **[instructor-for-agentic-ai](https://github.com/elsayedelmandoh/instructor-for-agentic-ai)** | AI instructor for agentic AI, built with the Groq API and Gradio. |
+| **[russ-rag-based-tutor-for-specific-subjects-genai-queens](https://github.com/elsayedelmandoh/russ-rag-based-tutor-for-specific-subjects-genai-queens)** | CSAI-810 course graduation project: offline RAG tutor that ingests course PDFs and answers with citations, scoped to the student's own material. |
+| **[web-search](https://github.com/elsayedelmandoh/web-search)** | CSAI-810 course project: a Gradio app that combines Google Search with Gemini for grounded, contextual answers. |
+| **[multimodal-chatbot](https://github.com/elsayedelmandoh/multimodal-chatbot)** | CSAI-810 course project: a chatbot that takes text and images together and reasons over the visual content. |
+| **[instructor-for-agentic-ai](https://github.com/elsayedelmandoh/instructor-for-agentic-ai)** | CSAI-810 course project: an AI instructor for agentic AI, built with the Groq API and Gradio. |
 
 ## Forks (6)
 
