@@ -3,14 +3,14 @@
 Every repository on this account, 111 in total, 106 public and 5 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private. One row in Master's deliverables, the CISC-898 project, links a private repository in the MinimalLM organisation; it is not part of this account's 111 and is marked `private`.
 ## Contents (111 repositories in total)
 
-- [Projects (66)](#projects-66)
+- [Projects (63)](#projects-63)
 - [Coursework (14)](#coursework-14)
 - [Bachelor's deliverables (12)](#bachelors-deliverables-12)
-- [Master's deliverables (10)](#masters-deliverables-10)
+- [Master's deliverables (13)](#masters-deliverables-13)
 - [Forks (6)](#forks-6)
 - [Workspace (4)](#workspace-4)
 
-## Projects (66)
+## Projects (63)
 
 | Repo | Description |
 | --- | --- |
@@ -30,10 +30,7 @@ Every repository on this account, 111 in total, 106 public and 5 private, groupe
 | **[orchestrate-hackerrank](https://github.com/elsayedelmandoh/orchestrate-hackerrank)** | HackerRank Orchestrate December 2026 entry: a campaign budget agent that splits each client's remaining ad budget across 30 campaigns, with its evaluator, reports and the three submission files, plus the five archived practice editions. |
 | **[planetx-nasa26](https://github.com/elsayedelmandoh/planetx-nasa26)** | Web tool that blinks SPHEREx sky images over time, built for the 2026 NASA Space Apps Challenge. |
 | **[spaceeye-geoai](https://github.com/elsayedelmandoh/spaceeye-geoai)** | Ranks 12 coded R7 compounds for an inspection committee from free satellite data, with a Streamlit dashboard and a hybrid RAG chatbot. |
-| **[atari-rl-benchmarking](https://github.com/elsayedelmandoh/atari-rl-benchmarking)** | Reproducible DQN, PPO and DiscreteSAC benchmarks on Atari 2600, with playback, diagnostics and TensorBoard logs. |
 | **[passive-recon-orchestrator](https://github.com/elsayedelmandoh/passive-recon-orchestrator)** | The orchestration slice of a multi-agent reconnaissance system, built and run: scope validator, DNS, certificate transparency and RDAP agents, and the cross-check between sources. Two public targets in 2.39 s. |
-| **[ensemble-learning-for-predicting-bike-availability-risk-in-toronto](https://github.com/elsayedelmandoh/ensemble-learning-for-predicting-bike-availability-risk-in-toronto)** | Predicting, one hour ahead, whether a Toronto bike-share station will be usable: available, at risk, or empty. |
-| **[sentiment-sleuth](https://github.com/elsayedelmandoh/sentiment-sleuth)** | Tests whether classical ML still holds up for sentiment: an SGD pipeline at 0.89 accuracy, built to run cheap. |
 | **[russ-rag-based-tutor-for-specific-subjects-genai-queens](https://github.com/elsayedelmandoh/russ-rag-based-tutor-for-specific-subjects-genai-queens)** | Offline RAG tutor that ingests course PDFs and answers with citations, scoped to the student's own material. |
 | **[rag-in-production-from-prototype-to-deployment](https://github.com/elsayedelmandoh/rag-in-production-from-prototype-to-deployment)** | Six research notebooks that build a RAG pipeline piece by piece, then the package they feed. |
 | **[web-search](https://github.com/elsayedelmandoh/web-search)** | Gradio app that combines Google Search with Gemini for grounded, contextual answers. |
@@ -117,20 +114,23 @@ Every repository on this account, 111 in total, 106 public and 5 private, groupe
 | **[rio-game](https://github.com/elsayedelmandoh/rio-game)** | Small Python game with a bot opponent. |
 | **[arduino-menu](https://github.com/elsayedelmandoh/arduino-menu)** | Arduino menu on a screen, scrolled and set with a rotary encoder. |
 
-## Master's deliverables (10)
+## Master's deliverables (13)
 
 | Repo | Description |
 | --- | --- |
 | **[minimal-lm](https://github.com/MinimalLM/minimal-lm)** `private` | CISC-898 master's project: verbosity-aware decoding for token-efficient language model inference, generating fewer tokens without retraining while the answers stay complete. |
 | **[cisc-856-assignment-3](https://github.com/elsayedelmandoh/cisc-856-assignment-3)** | SARSA and Q-learning on a 10x9 gridworld. |
+| **[atari-rl-benchmarking](https://github.com/elsayedelmandoh/atari-rl-benchmarking)** | CISC 856 course project: reproducible DQN, PPO and DiscreteSAC benchmarks on Atari 2600, with a proposal and a final report. |
 | **[cisc-856-assignment-2](https://github.com/elsayedelmandoh/cisc-856-assignment-2)** | Four Monte Carlo RL algorithms on a 3x4 gridworld: exploring starts, epsilon-greedy and off-policy weighted importance sampling. |
 | **[cisc-856-assignment-1](https://github.com/elsayedelmandoh/cisc-856-assignment-1)** | Gridworld MDP solved with a linear system, value iteration and policy iteration. |
 | **[lightweight-speech-emotion-recognition-on-open-datasets](https://github.com/elsayedelmandoh/lightweight-speech-emotion-recognition-on-open-datasets)** | CISC 867 project: six-class speech emotion recognition on RAVDESS, a 150k-parameter 1D CNN against an MFCC and SVM baseline. |
 | **[cisc839-assignment-3](https://github.com/elsayedelmandoh/cisc839-assignment-3)** | PR review-effort analysis with k-means and TF-IDF on the MSR 2026 mining-challenge dataset. |
-| **[cloud-conversational-chatbot](https://github.com/elsayedelmandoh/cloud-conversational-chatbot)** | Cloud-based conversational chatbot on AWS (EC2, EMR, S3): QLoRA fine-tuning with PySpark, served with Ollama and Open WebUI. |
+| **[cloud-conversational-chatbot](https://github.com/elsayedelmandoh/cloud-conversational-chatbot)** | CISC 886 course project: cloud-based conversational chatbot on AWS (EC2, EMR, S3), QLoRA fine-tuning with PySpark, served with Ollama and Open WebUI. |
 | **[cisc839-assignment-2](https://github.com/elsayedelmandoh/cisc839-assignment-2)** | Regression and survival analysis of AI- versus human-authored pull requests; AI PRs merge 79.5% faster. |
-| **[lab8-cicd](https://github.com/elsayedelmandoh/lab8-cicd)** | A small tasks API built to practise CI/CD: Node and Express in front of PostgreSQL, containerised with Docker, with a GitHub Actions pipeline. |
+| **[lab8-cicd](https://github.com/elsayedelmandoh/lab8-cicd)** | CISC 886 course lab: a small tasks API built to practise CI/CD, Node and Express in front of PostgreSQL, containerised with Docker, with a GitHub Actions pipeline. |
 | **[cisc839-assignment-1](https://github.com/elsayedelmandoh/cisc839-assignment-1)** | Whether AI-authored pull requests need more review effort: EDA, hypothesis tests and OLS on 27,640 PRs. |
+| **[ensemble-learning-for-predicting-bike-availability-risk-in-toronto](https://github.com/elsayedelmandoh/ensemble-learning-for-predicting-bike-availability-risk-in-toronto)** | CSAI-801 course project: predicting, one hour ahead, whether a Toronto bike-share station will be usable: available, at risk, or empty. |
+| **[sentiment-sleuth](https://github.com/elsayedelmandoh/sentiment-sleuth)** | CSAI-801 course project: whether classical ML still holds up for sentiment, an SGD pipeline at 0.89 accuracy, built to run cheap. |
 
 ## Forks (6)
 
