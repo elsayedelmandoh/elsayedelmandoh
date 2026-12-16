@@ -3,14 +3,14 @@
 Every repository on this account, 111 in total, 106 public and 5 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private.
 ## Contents (111 repositories in total)
 
-- [Projects (68)](#projects-68)
+- [Projects (67)](#projects-67)
 - [Coursework (14)](#coursework-14)
 - [Bachelor's deliverables (12)](#bachelors-deliverables-12)
-- [Master's deliverables (7)](#masters-deliverables-7)
+- [Master's deliverables (8)](#masters-deliverables-8)
 - [Forks (6)](#forks-6)
 - [Workspace (4)](#workspace-4)
 
-## Projects (68)
+## Projects (67)
 
 | Repo | Description |
 | --- | --- |
@@ -33,7 +33,6 @@ Every repository on this account, 111 in total, 106 public and 5 private, groupe
 | **[atari-rl-benchmarking](https://github.com/elsayedelmandoh/atari-rl-benchmarking)** | Reproducible DQN, PPO and DiscreteSAC benchmarks on Atari 2600, with playback, diagnostics and TensorBoard logs. |
 | **[passive-recon-orchestrator](https://github.com/elsayedelmandoh/passive-recon-orchestrator)** | The orchestration slice of a multi-agent reconnaissance system, built and run: scope validator, DNS, certificate transparency and RDAP agents, and the cross-check between sources. Two public targets in 2.39 s. |
 | **[lightweight-speech-emotion-recognition-on-open-datasets](https://github.com/elsayedelmandoh/lightweight-speech-emotion-recognition-on-open-datasets)** | CISC 867 project: six-class speech emotion recognition on RAVDESS, a 150k-parameter 1D CNN against an MFCC and SVM baseline. |
-| **[cloud-conversational-chatbot](https://github.com/elsayedelmandoh/cloud-conversational-chatbot)** | Cloud-based conversational chatbot on AWS (EC2, EMR, S3): QLoRA fine-tuning with PySpark, served with Ollama and Open WebUI. |
 | **[ensemble-learning-for-predicting-bike-availability-risk-in-toronto](https://github.com/elsayedelmandoh/ensemble-learning-for-predicting-bike-availability-risk-in-toronto)** | Predicting, one hour ahead, whether a Toronto bike-share station will be usable: available, at risk, or empty. |
 | **[sentiment-sleuth](https://github.com/elsayedelmandoh/sentiment-sleuth)** | Tests whether classical ML still holds up for sentiment: an SGD pipeline at 0.89 accuracy, built to run cheap. |
 | **[russ-rag-based-tutor-for-specific-subjects-genai-queens](https://github.com/elsayedelmandoh/russ-rag-based-tutor-for-specific-subjects-genai-queens)** | Offline RAG tutor that ingests course PDFs and answers with citations, scoped to the student's own material. |
@@ -119,7 +118,7 @@ Every repository on this account, 111 in total, 106 public and 5 private, groupe
 | **[rio-game](https://github.com/elsayedelmandoh/rio-game)** | Small Python game with a bot opponent. |
 | **[arduino-menu](https://github.com/elsayedelmandoh/arduino-menu)** | Arduino menu on a screen, scrolled and set with a rotary encoder. |
 
-## Master's deliverables (7)
+## Master's deliverables (8)
 
 | Repo | Description |
 | --- | --- |
@@ -127,6 +126,7 @@ Every repository on this account, 111 in total, 106 public and 5 private, groupe
 | **[cisc-856-assignment-2](https://github.com/elsayedelmandoh/cisc-856-assignment-2)** | Four Monte Carlo RL algorithms on a 3x4 gridworld: exploring starts, epsilon-greedy and off-policy weighted importance sampling. |
 | **[cisc-856-assignment-1](https://github.com/elsayedelmandoh/cisc-856-assignment-1)** | Gridworld MDP solved with a linear system, value iteration and policy iteration. |
 | **[cisc839-assignment-3](https://github.com/elsayedelmandoh/cisc839-assignment-3)** | PR review-effort analysis with k-means and TF-IDF on the MSR 2026 mining-challenge dataset. |
+| **[cloud-conversational-chatbot](https://github.com/elsayedelmandoh/cloud-conversational-chatbot)** | Cloud-based conversational chatbot on AWS (EC2, EMR, S3): QLoRA fine-tuning with PySpark, served with Ollama and Open WebUI. |
 | **[cisc839-assignment-2](https://github.com/elsayedelmandoh/cisc839-assignment-2)** | Regression and survival analysis of AI- versus human-authored pull requests; AI PRs merge 79.5% faster. |
 | **[lab8-cicd](https://github.com/elsayedelmandoh/lab8-cicd)** | A small tasks API built to practise CI/CD: Node and Express in front of PostgreSQL, containerised with Docker, with a GitHub Actions pipeline. |
 | **[cisc839-assignment-1](https://github.com/elsayedelmandoh/cisc839-assignment-1)** | Whether AI-authored pull requests need more review effort: EDA, hypothesis tests and OLS on 27,640 PRs. |
