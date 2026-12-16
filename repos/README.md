@@ -1,6 +1,6 @@
 # Repositories
 
-Every repository on this account, 111 in total, 107 public and 4 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private.
+Every repository on this account, 111 in total, 106 public and 5 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private.
 ## Contents (111 repositories in total)
 
 - [Projects (68)](#projects-68)
@@ -15,7 +15,7 @@ Every repository on this account, 111 in total, 107 public and 4 private, groupe
 | Repo | Description |
 | --- | --- |
 | **[elsayedelmandoh.github.io](https://github.com/elsayedelmandoh/elsayedelmandoh.github.io)** | Portfolio site, served on GitHub Pages. |
-| **[small-business-whatsapp-bot](https://github.com/elsayedelmandoh/small-business-whatsapp-bot)** | Arabic WhatsApp bot for small businesses — an education centre, a beauty centre, a gym and a clinic on one config-driven engine, with a browser demo. |
+| **[small-business-whatsapp-bot](https://github.com/elsayedelmandoh/small-business-whatsapp-bot)** | Arabic WhatsApp bot for small businesses — an education centre, a beauty centre, a gym and a clinic on one config-driven engine, with a browser demo. Private repository. |
 | **[laser-targeting-robot](https://github.com/elsayedelmandoh/laser-targeting-robot)** | Record of entry R07, AI-Laser Weapon, for Change Makers 2023 from Egyptian Russian University: what the entry was for and the competition it was submitted to. No design material in the repository. |
 | **[home-visit-whatsapp-bot](https://github.com/elsayedelmandoh/home-visit-whatsapp-bot)** | Arabic WhatsApp home-visit bot for a nurse - pilot. |
 | **[lord-fit](https://github.com/elsayedelmandoh/lord-fit)** | lord.fit, a subscription coaching platform for fitness trainers with three levels (platform owner, coach, client): workout plans, nutrition programs, a video library and subscription management, each coach's workspace isolated. No signup and no server. |
