@@ -472,10 +472,11 @@ def build_stats(s):
     n = lambda x: f"{x:,}"
     idx = s.get("index") or {}
     svg = Svg(1200, 290, "github stats")
+    active_days = sum(1 for d in s["all_days"] if d["count"] > 0)
     tiles = [("Repositories", n(s["repos"]), f'+ {n(s["contributed"])} contributed to'),
              ("Stars", n(s["stars"]), None), ("Commits", n(s["commits"]), None),
              ("Followers", n(s["followers"]), None),
-             ("Contributions", n(s["contrib_total"]), "All time")]
+             ("Active days", n(active_days), "Days with a contribution")]
     for i, (lab, val, sub) in enumerate(tiles):
         tile(svg, TILE_X + i * (TILE_W + TILE_GAP), 20, TILE_W, 100, lab, val, sub)
 
