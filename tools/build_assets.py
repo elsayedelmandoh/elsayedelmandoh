@@ -185,7 +185,7 @@ CARDS = {
     ),
     "cloud-chatbot": (
         "cloud chatbot",
-        "cisc886-cloud-based-conversational-chatbot",
+        "cloud-conversational-chatbot",
         "tinyllama 1.1b fine-tuned with qlora (4-bit) on aws. spark on emr, served with ollama on ec2, "
         "openwebui coding assistant.",
         ["aws", "qlora", "spark", "ollama"],

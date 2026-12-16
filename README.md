@@ -41,7 +41,7 @@ Off-keyboard: chess, gym, 5GW/6GW warfare."/>
 <a href="https://github.com/elsayedelmandoh/russ-rag-based-tutor-for-specific-subjects-genai-queens"><img src="assets/card-russ.svg" width="32%" alt="RUSS: private offline RAG tutor over course PDFs with citation-backed answers. LangChain, ChromaDB, HF embeddings."/></a>
 <a href="https://github.com/elsayedelmandoh/atari-rl-benchmarking"><img src="assets/card-atari.svg" width="32%" alt="Atari-RL-Benchmarking: DQN, PPO and a custom DiscreteSAC on Pong, Breakout, Space Invaders. PyTorch, Gymnasium, SB3."/></a>
 <br/>
-<a href="https://github.com/elsayedelmandoh/cisc886-cloud-based-conversational-chatbot"><img src="assets/card-cloud-chatbot.svg" width="32%" alt="Cloud Chatbot: TinyLlama 1.1B fine-tuned with QLoRA on AWS, served with Ollama on EC2. AWS, QLoRA, Spark, Ollama."/></a>
+<a href="https://github.com/elsayedelmandoh/cloud-conversational-chatbot"><img src="assets/card-cloud-chatbot.svg" width="32%" alt="Cloud Chatbot: TinyLlama 1.1B fine-tuned with QLoRA on AWS, served with Ollama on EC2. AWS, QLoRA, Spark, Ollama."/></a>
 <a href="https://github.com/elsayedelmandoh/instructor-for-agentic-ai"><img src="assets/card-instructor.svg" width="32%" alt="Instructor-for-Agentic-AI: AI-powered instructor for agentic AI. Groq API backend, Gradio interface, live on Hugging Face Spaces. Groq, Gradio, HF Spaces."/></a>
 <a href="https://github.com/elsayedelmandoh/sentiment-sleuth"><img src="assets/card-sentiment.svg" width="32%" alt="Sentiment-Sleuth: traditional ML sentiment pipeline, SGD champion acc 0.8903 / F1 0.8902. SGD, TF-IDF, NLTK."/></a>
 
