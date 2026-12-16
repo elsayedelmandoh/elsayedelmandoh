@@ -3,14 +3,14 @@
 Every repository on this account, 111 in total, 106 public and 5 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private. One row in Master's deliverables, the CISC-898 project, links a private repository in the MinimalLM organisation; it is not part of this account's 111 and is marked `private`.
 ## Contents (111 repositories in total)
 
-- [Projects (63)](#projects-63)
+- [Projects (59)](#projects-59)
 - [Coursework (14)](#coursework-14)
 - [Bachelor's deliverables (12)](#bachelors-deliverables-12)
-- [Master's deliverables (13)](#masters-deliverables-13)
+- [Master's deliverables (17)](#masters-deliverables-17)
 - [Forks (6)](#forks-6)
 - [Workspace (4)](#workspace-4)
 
-## Projects (63)
+## Projects (59)
 
 | Repo | Description |
 | --- | --- |
@@ -31,11 +31,7 @@ Every repository on this account, 111 in total, 106 public and 5 private, groupe
 | **[planetx-nasa26](https://github.com/elsayedelmandoh/planetx-nasa26)** | Web tool that blinks SPHEREx sky images over time, built for the 2026 NASA Space Apps Challenge. |
 | **[spaceeye-geoai](https://github.com/elsayedelmandoh/spaceeye-geoai)** | Ranks 12 coded R7 compounds for an inspection committee from free satellite data, with a Streamlit dashboard and a hybrid RAG chatbot. |
 | **[passive-recon-orchestrator](https://github.com/elsayedelmandoh/passive-recon-orchestrator)** | The orchestration slice of a multi-agent reconnaissance system, built and run: scope validator, DNS, certificate transparency and RDAP agents, and the cross-check between sources. Two public targets in 2.39 s. |
-| **[russ-rag-based-tutor-for-specific-subjects-genai-queens](https://github.com/elsayedelmandoh/russ-rag-based-tutor-for-specific-subjects-genai-queens)** | Offline RAG tutor that ingests course PDFs and answers with citations, scoped to the student's own material. |
 | **[rag-in-production-from-prototype-to-deployment](https://github.com/elsayedelmandoh/rag-in-production-from-prototype-to-deployment)** | Six research notebooks that build a RAG pipeline piece by piece, then the package they feed. |
-| **[web-search](https://github.com/elsayedelmandoh/web-search)** | Gradio app that combines Google Search with Gemini for grounded, contextual answers. |
-| **[multimodal-chatbot](https://github.com/elsayedelmandoh/multimodal-chatbot)** | Chatbot that takes text and images together and reasons over the visual content. |
-| **[instructor-for-agentic-ai](https://github.com/elsayedelmandoh/instructor-for-agentic-ai)** | AI instructor for agentic AI, built with the Groq API and Gradio. |
 | **[red-blue-campaign-sim](https://github.com/elsayedelmandoh/red-blue-campaign-sim)** `private` | Horus implementation: a red team that runs a watermarked campaign in four phases from a few controlled accounts, and a blue team that scores coordination from text similarity, posting timing and the interaction graph, with account profiling and DFIR forensics, on Arabic and English text. `loop` runs both sides round after round, each adapting to the other. |
 | **[ammit-agent-sentinel](https://github.com/elsayedelmandoh/ammit-agent-sentinel)** | The written design of an ITC 2026 entry, plus the sentinel protocol built and measured: 5 of 5 injections caught at the first reasoning step, 3 killed automatically, 0 of the 5 clean documents flagged. |
 | **[evaluating-language-models-for-harmful-prompt-detection](https://github.com/elsayedelmandoh/evaluating-language-models-for-harmful-prompt-detection)** | Compares Gemini 1.5 Flash and Claude 3 Sonnet on detecting harmful prompts, with LangChain and prompt engineering. |
@@ -114,7 +110,7 @@ Every repository on this account, 111 in total, 106 public and 5 private, groupe
 | **[rio-game](https://github.com/elsayedelmandoh/rio-game)** | Small Python game with a bot opponent. |
 | **[arduino-menu](https://github.com/elsayedelmandoh/arduino-menu)** | Arduino menu on a screen, scrolled and set with a rotary encoder. |
 
-## Master's deliverables (13)
+## Master's deliverables (17)
 
 | Repo | Description |
 | --- | --- |
@@ -131,6 +127,10 @@ Every repository on this account, 111 in total, 106 public and 5 private, groupe
 | **[cisc839-assignment-1](https://github.com/elsayedelmandoh/cisc839-assignment-1)** | Whether AI-authored pull requests need more review effort: EDA, hypothesis tests and OLS on 27,640 PRs. |
 | **[ensemble-learning-for-predicting-bike-availability-risk-in-toronto](https://github.com/elsayedelmandoh/ensemble-learning-for-predicting-bike-availability-risk-in-toronto)** | CSAI-801 course project: predicting, one hour ahead, whether a Toronto bike-share station will be usable: available, at risk, or empty. |
 | **[sentiment-sleuth](https://github.com/elsayedelmandoh/sentiment-sleuth)** | CSAI-801 course project: whether classical ML still holds up for sentiment, an SGD pipeline at 0.89 accuracy, built to run cheap. |
+| **[russ-rag-based-tutor-for-specific-subjects-genai-queens](https://github.com/elsayedelmandoh/russ-rag-based-tutor-for-specific-subjects-genai-queens)** | Course graduation project: offline RAG tutor that ingests course PDFs and answers with citations, scoped to the student's own material. |
+| **[web-search](https://github.com/elsayedelmandoh/web-search)** | Gradio app that combines Google Search with Gemini for grounded, contextual answers. |
+| **[multimodal-chatbot](https://github.com/elsayedelmandoh/multimodal-chatbot)** | Chatbot that takes text and images together and reasons over the visual content. |
+| **[instructor-for-agentic-ai](https://github.com/elsayedelmandoh/instructor-for-agentic-ai)** | AI instructor for agentic AI, built with the Groq API and Gradio. |
 
 ## Forks (6)
 
