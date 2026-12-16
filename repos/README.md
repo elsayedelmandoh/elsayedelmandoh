@@ -1,12 +1,12 @@
 # Repositories
 
-Every repository on this account, 111 in total, 106 public and 5 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private.
+Every repository on this account, 111 in total, 106 public and 5 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private. One row in Master's deliverables, the CISC-898 project, links a private repository in the MinimalLM organisation; it is not part of this account's 111 and is marked `private`.
 ## Contents (111 repositories in total)
 
 - [Projects (66)](#projects-66)
 - [Coursework (14)](#coursework-14)
 - [Bachelor's deliverables (12)](#bachelors-deliverables-12)
-- [Master's deliverables (9)](#masters-deliverables-9)
+- [Master's deliverables (10)](#masters-deliverables-10)
 - [Forks (6)](#forks-6)
 - [Workspace (4)](#workspace-4)
 
@@ -117,10 +117,11 @@ Every repository on this account, 111 in total, 106 public and 5 private, groupe
 | **[rio-game](https://github.com/elsayedelmandoh/rio-game)** | Small Python game with a bot opponent. |
 | **[arduino-menu](https://github.com/elsayedelmandoh/arduino-menu)** | Arduino menu on a screen, scrolled and set with a rotary encoder. |
 
-## Master's deliverables (9)
+## Master's deliverables (10)
 
 | Repo | Description |
 | --- | --- |
+| **[minimal-lm](https://github.com/MinimalLM/minimal-lm)** `private` | CISC-898 master's project: verbosity-aware decoding for token-efficient language model inference, generating fewer tokens without retraining while the answers stay complete. |
 | **[cisc-856-assignment-3](https://github.com/elsayedelmandoh/cisc-856-assignment-3)** | SARSA and Q-learning on a 10x9 gridworld. |
 | **[cisc-856-assignment-2](https://github.com/elsayedelmandoh/cisc-856-assignment-2)** | Four Monte Carlo RL algorithms on a 3x4 gridworld: exploring starts, epsilon-greedy and off-policy weighted importance sampling. |
 | **[cisc-856-assignment-1](https://github.com/elsayedelmandoh/cisc-856-assignment-1)** | Gridworld MDP solved with a linear system, value iteration and policy iteration. |
