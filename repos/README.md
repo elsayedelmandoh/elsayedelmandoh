@@ -1,11 +1,11 @@
 # Repositories
 
-Every repository on this account, 111 in total, 106 public and 5 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private. One row in Master's deliverables, the CISC-898 project, links a private repository in the MinimalLM organisation; it is not part of this account's 111 and is marked `private`.
-## Contents (111 repositories in total)
+Every repository on this account, 112 in total, 107 public and 5 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private. One row in Master's deliverables, the CISC-898 project, links a private repository in the MinimalLM organisation; it is not part of this account's 112 and is marked `private`.
+## Contents (112 repositories in total)
 
 - [Projects (59)](#projects-59)
 - [Coursework (14)](#coursework-14)
-- [Bachelor's deliverables (12)](#bachelors-deliverables-12)
+- [Bachelor's deliverables (13)](#bachelors-deliverables-13)
 - [Master's deliverables (17)](#masters-deliverables-17)
 - [Forks (6)](#forks-6)
 - [Workspace (4)](#workspace-4)
@@ -93,10 +93,11 @@ Every repository on this account, 111 in total, 106 public and 5 private, groupe
 | **[explority-data-analysis](https://github.com/elsayedelmandoh/explority-data-analysis)** | Exploratory data analysis notebooks: techniques for finding structure in a dataset. |
 | **[python](https://github.com/elsayedelmandoh/python)** | Python scripts and examples, from beginner exercises upward. |
 
-## Bachelor's deliverables (12)
+## Bachelor's deliverables (13)
 
 | Repo | Description |
 | --- | --- |
+| **[academic-linkedup](https://github.com/elsayedelmandoh/academic-linkedup)** | Academic recruitment platform for Egyptian higher education: Django REST API, skill profiles, and cosine-similarity matching with an explained score for every match. Graduation project, 2024. |
 | **[hospital-management-system](https://github.com/elsayedelmandoh/hospital-management-system)** | Hospital database schema with a Tkinter desktop front end. |
 | **[mindmate](https://github.com/elsayedelmandoh/mindmate)** | App that gives people somewhere private to talk a problem through with an AI chatbot. |
 | **[car-system-java](https://github.com/elsayedelmandoh/car-system-java)** | Java exercise in classes and inheritance: a car agency that rents and sells. |
