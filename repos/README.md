@@ -1,5 +1,7 @@
 # Repositories
 
+Newest first, in every section: every table and list in this file runs from the newest item at the top to the oldest at the bottom.
+
 Every repository on this account, 112 in total, 107 public and 5 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private. One row in Master's deliverables, the CISC-898 project, links a private repository in the MinimalLM organisation; it is not part of this account's 112 and is marked `private`. The seven forks he contributed from are on the account but are not rows here: the Open-source contributions section records the pull requests themselves, one row per contribution, naming the repository, the number, what it did, and whether it is merged or open.
 ## Contents (112 repositories in total)
 
@@ -14,7 +16,6 @@ Every repository on this account, 112 in total, 107 public and 5 private, groupe
 
 | Repo | Description |
 | --- | --- |
-| **[elsayedelmandoh.github.io](https://github.com/elsayedelmandoh/elsayedelmandoh.github.io)** | Portfolio site, served on GitHub Pages. |
 | **[small-business-whatsapp-bot](https://github.com/elsayedelmandoh/small-business-whatsapp-bot)** `private` | Arabic WhatsApp bot for small businesses — an education centre, a beauty centre, a gym and a clinic on one config-driven engine, with a browser demo. |
 | **[laser-targeting-robot](https://github.com/elsayedelmandoh/laser-targeting-robot)** | Record of entry R07, AI-Laser Weapon, for Change Makers 2023 from Egyptian Russian University: what the entry was for and the competition it was submitted to. No design material in the repository. |
 | **[service-provider-assistant](https://github.com/elsayedelmandoh/service-provider-assistant)** | Arabic WhatsApp assistant for service providers who visit clients at home: bookings, voice notes and a real calendar. Pilot. |
@@ -23,6 +24,7 @@ Every repository on this account, 112 in total, 107 public and 5 private, groupe
 | **[viewing-desk](https://github.com/elsayedelmandoh/viewing-desk)** | Photo-aware Arabic enquiry desk for estate agencies: a buyer sends a question with a photo, the desk says in one line what the photo shows, matches the question to the agency's listings with sources, and books a viewing when one fits. Sample inventory of 25 listings. |
 | **[rate-limiter](https://github.com/elsayedelmandoh/rate-limiter)** | Thread-safe API rate limiting in Python: a sliding window per client and endpoint, and a token bucket with time-based refill, behind one interface, with a measured offered-load benchmark. |
 | **[medgenius-diagnosis-assistant](https://github.com/elsayedelmandoh/medgenius-diagnosis-assistant)** | AI healthcare platform for faster diagnosis and remote consultation. 16th UGRF Competition. |
+| **[elsayedelmandoh.github.io](https://github.com/elsayedelmandoh/elsayedelmandoh.github.io)** | Portfolio site, served on GitHub Pages. |
 | **[egyptian-tts-tiny-voca](https://github.com/elsayedelmandoh/egyptian-tts-tiny-voca)** | Egyptian Arabic and MSA text to speech on the CPU through ONNX Runtime, with samples and measured speed. |
 | **[egyptian-dialect-agent](https://github.com/elsayedelmandoh/egyptian-dialect-agent)** | Voice agent on a CPU: faster-whisper hears the question, Jais-3-7B or Karnak-6B answers, tiny-voca speaks it back. |
 | **[arabic-meeting-interpreter](https://github.com/elsayedelmandoh/arabic-meeting-interpreter)** | Live interpreter in both directions: Arabic speech to English voice in the meeting, and the meeting's English audio back to Arabic text and speech. |
@@ -137,6 +139,7 @@ Every repository on this account, 112 in total, 107 public and 5 private, groupe
 
 | Repo | Description |
 | --- | --- |
+| **[mishkal #75](https://github.com/linuxscout/mishkal/pull/75)** | Document the Flask web interface so the README's run instructions work, and log inside the web directory when the configured path is missing (issue #66). Open. |
 | **[openhalal #107](https://github.com/sTUNTOW/openhalal/pull/107)** | Arabic: find E471 written noun first and transliterated (issue #104). Merged 2026-12-16. |
 | **[ofinTech-Desk #140](https://github.com/OfinTech/ofinTech-Desk/pull/140)** | Arabic is folded once, so a word is found however it was written (#105). Merged 2026-12-13. |
 | **[openhalal #64](https://github.com/sTUNTOW/openhalal/pull/64)** | Arabic: stop false alarms on "contains no pork" and "alcohol-free" (#46). Merged 2026-12-13. |
@@ -146,7 +149,6 @@ Every repository on this account, 112 in total, 107 public and 5 private, groupe
 | **[Maha #111](https://github.com/TRoboto/Maha/pull/111)** | Bump retired action pins so CI can run again. Open. |
 | **[camel_tools #179](https://github.com/CAMeL-Lab/camel_tools/pull/179)** | Document Analyzer backoff modes (fixes #49). Open. |
 | **[Maha #110](https://github.com/TRoboto/Maha/pull/110)** | Raise typing-extensions constraint to ^4.0.0 (fixes #108). Open. |
-| **[mishkal #75](https://github.com/linuxscout/mishkal/pull/75)** | Document the Flask web interface so the README's run instructions work, and log inside the web directory when the configured path is missing (issue #66). Open. |
 
 ### Open-source todo (not counted)
 
@@ -154,17 +156,17 @@ Work against other people's repositories that has not started yet, so it is not 
 
 | Repo | Description |
 | --- | --- |
-| **[python-arabic-reshaper #97](https://github.com/mpcabd/python-arabic-reshaper/issues/97)** | The README image links are broken. |
-| **[kitab-metadata-automation #2](https://github.com/OpenITI/kitab-metadata-automation/issues/2)** | Metadata population uses conflicting text versions. |
 | **[kitab-metadata-automation #3](https://github.com/OpenITI/kitab-metadata-automation/issues/3)** | The metadata script needs validation checks. |
+| **[kitab-metadata-automation #2](https://github.com/OpenITI/kitab-metadata-automation/issues/2)** | Metadata population uses conflicting text versions. |
+| **[python-arabic-reshaper #97](https://github.com/mpcabd/python-arabic-reshaper/issues/97)** | The README image links are broken. |
 
 ## Workspace (4)
 
 | Repo | Description |
 | --- | --- |
+| **[blueprint](https://github.com/elsayedelmandoh/blueprint)** `private` | Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own. |
 | **[elevenone](https://github.com/elsayedelmandoh/elevenone)** `private` | Working record for the Eleven One brand as it stood on 12 December 2026: the decisions and the checks behind them, the questions still open, and the logo and palette artwork the identity was chosen from. Not a finished brand book. |
 | **[horus](https://github.com/elsayedelmandoh/horus)** `private` | Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation. |
-| **[blueprint](https://github.com/elsayedelmandoh/blueprint)** `private` | Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own. |
 | **[elsayedelmandoh](https://github.com/elsayedelmandoh/elsayedelmandoh)** | Profile README. |
 
 ---
