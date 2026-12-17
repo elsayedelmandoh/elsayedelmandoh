@@ -149,18 +149,14 @@ Every repository on this account, 112 in total, 107 public and 5 private, groupe
 
 ### Open-source todo (not counted)
 
-Work opened against other people's repositories that is not merged yet, so it is not counted in the nine above.
+Work against other people's repositories that has not started yet, so it is not counted in the nine above. A pull request belongs in the contributions table from the moment it is opened; an item leaves this table the moment it becomes one.
 
 | Repo | Description |
 | --- | --- |
-| **[Maha #111](https://github.com/TRoboto/Maha/pull/111)** | In progress: bump the retired CI action pins. |
-| **[camel_tools #179](https://github.com/CAMeL-Lab/camel_tools/pull/179)** | In progress: document the Analyzer backoff modes (issue #49). |
-| **[Maha #110](https://github.com/TRoboto/Maha/pull/110)** | In progress: raise typing-extensions to ^4.0.0 (issue #108). |
-| **[mishkal #66](https://github.com/linuxscout/mishkal/issues/66)** | Not started: the README instructions to run the web app do not work. |
-| **[python-arabic-reshaper #97](https://github.com/mpcabd/python-arabic-reshaper/issues/97)** | Not started: the README image links are broken. |
-| **[kitab-metadata-automation #2](https://github.com/OpenITI/kitab-metadata-automation/issues/2)** | Not started: metadata population uses conflicting text versions. |
-| **[kitab-metadata-automation #3](https://github.com/OpenITI/kitab-metadata-automation/issues/3)** | Not started: the metadata script needs validation checks. |
-
+| **[mishkal #66](https://github.com/linuxscout/mishkal/issues/66)** | The README instructions to run the web app do not work. |
+| **[python-arabic-reshaper #97](https://github.com/mpcabd/python-arabic-reshaper/issues/97)** | The README image links are broken. |
+| **[kitab-metadata-automation #2](https://github.com/OpenITI/kitab-metadata-automation/issues/2)** | Metadata population uses conflicting text versions. |
+| **[kitab-metadata-automation #3](https://github.com/OpenITI/kitab-metadata-automation/issues/3)** | The metadata script needs validation checks. |
 
 ## Workspace (4)
 
