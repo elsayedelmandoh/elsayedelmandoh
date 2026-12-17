@@ -2,8 +2,8 @@
 
 Newest first, in every section: every table and list in this file runs from the newest item at the top to the oldest at the bottom.
 
-Every repository on this account, 112 in total, 107 public and 5 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private. One row in Master's deliverables, the CISC-898 project, links a private repository in the MinimalLM organisation; it is not part of this account's 112 and is marked `private`. The eight forks on the account are not rows here: the Open-source contributions section records the pull requests themselves, one row per contribution, naming the repository, the number, what it did, and whether it is merged or open.
-## Contents (112 repositories in total)
+Every repository on this account that is not a fork: 106 in total, 101 public and 5 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private. The eight forks on the account are not rows here and are not counted in the 106, so a new fork never changes these numbers: the Open-source contributions section records the pull requests themselves, one row per contribution, naming the repository, the number, what it did, and whether it is merged or open. One row in Master's deliverables, the CISC-898 project, links a private repository in the MinimalLM organisation; it is not one of this account's 106, so the repository tables hold 107 rows.
+## Contents
 
 - [Projects (59)](#projects-59)
 - [Coursework (14)](#coursework-14)
