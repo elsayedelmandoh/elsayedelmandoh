@@ -1,13 +1,13 @@
 # Repositories
 
-Every repository on this account, 112 in total, 107 public and 5 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private. One row in Master's deliverables, the CISC-898 project, links a private repository in the MinimalLM organisation; it is not part of this account's 112 and is marked `private`. The six forks he contributed from are on the account but are not rows here: the Open-source contributions section records the pull requests themselves, one row per contribution, naming the repository, the number, what it did, and whether it is merged or open.
+Every repository on this account, 112 in total, 107 public and 5 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private. One row in Master's deliverables, the CISC-898 project, links a private repository in the MinimalLM organisation; it is not part of this account's 112 and is marked `private`. The seven forks he contributed from are on the account but are not rows here: the Open-source contributions section records the pull requests themselves, one row per contribution, naming the repository, the number, what it did, and whether it is merged or open.
 ## Contents (112 repositories in total)
 
 - [Projects (59)](#projects-59)
 - [Coursework (14)](#coursework-14)
 - [Bachelor's deliverables (13)](#bachelors-deliverables-13)
 - [Master's deliverables (17)](#masters-deliverables-17)
-- [Open-source contributions (9)](#open-source-contributions-9)
+- [Open-source contributions (10)](#open-source-contributions-10)
 - [Workspace (4)](#workspace-4)
 
 ## Projects (59)
@@ -133,7 +133,7 @@ Every repository on this account, 112 in total, 107 public and 5 private, groupe
 | **[multimodal-chatbot](https://github.com/elsayedelmandoh/multimodal-chatbot)** | CSAI-810 course project: a chatbot that takes text and images together and reasons over the visual content. |
 | **[instructor-for-agentic-ai](https://github.com/elsayedelmandoh/instructor-for-agentic-ai)** | CSAI-810 course project: an AI instructor for agentic AI, built with the Groq API and Gradio. |
 
-## Open-source contributions (9)
+## Open-source contributions (10)
 
 | Repo | Description |
 | --- | --- |
@@ -146,14 +146,14 @@ Every repository on this account, 112 in total, 107 public and 5 private, groupe
 | **[Maha #111](https://github.com/TRoboto/Maha/pull/111)** | Bump retired action pins so CI can run again. Open. |
 | **[camel_tools #179](https://github.com/CAMeL-Lab/camel_tools/pull/179)** | Document Analyzer backoff modes (fixes #49). Open. |
 | **[Maha #110](https://github.com/TRoboto/Maha/pull/110)** | Raise typing-extensions constraint to ^4.0.0 (fixes #108). Open. |
+| **[mishkal #75](https://github.com/linuxscout/mishkal/pull/75)** | Document the Flask web interface so the README's run instructions work, and log inside the web directory when the configured path is missing (issue #66). Open. |
 
 ### Open-source todo (not counted)
 
-Work against other people's repositories that has not started yet, so it is not counted in the nine above. A pull request belongs in the contributions table from the moment it is opened; an item leaves this table the moment it becomes one.
+Work against other people's repositories that has not started yet, so it is not counted in the ten above. A pull request belongs in the contributions table from the moment it is opened; an item leaves this table the moment it becomes one.
 
 | Repo | Description |
 | --- | --- |
-| **[mishkal #66](https://github.com/linuxscout/mishkal/issues/66)** | The README instructions to run the web app do not work. |
 | **[python-arabic-reshaper #97](https://github.com/mpcabd/python-arabic-reshaper/issues/97)** | The README image links are broken. |
 | **[kitab-metadata-automation #2](https://github.com/OpenITI/kitab-metadata-automation/issues/2)** | Metadata population uses conflicting text versions. |
 | **[kitab-metadata-automation #3](https://github.com/OpenITI/kitab-metadata-automation/issues/3)** | The metadata script needs validation checks. |
