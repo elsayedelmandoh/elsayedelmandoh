@@ -71,7 +71,7 @@ Every repository on this account, 112 in total, 107 public and 5 private, groupe
 | **[ocr-cnn](https://github.com/elsayedelmandoh/ocr-cnn)** | Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets. |
 | **[face-recognition-attendance-system](https://github.com/elsayedelmandoh/face-recognition-attendance-system)** | Webcam face-recognition attendance, in a single notebook. |
 | **[attendance-management-system](https://github.com/elsayedelmandoh/attendance-management-system)** | Face-recognition attendance: faces are encoded, matched against a known set and logged to a sheet. |
-| **[self-driving-car](https://github.com/elsayedelmandoh/self-driving-car)** | Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack. |
+| **[esp8266-wifi-rover](https://github.com/elsayedelmandoh/esp8266-wifi-rover)** | Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack. |
 | **[space-food-3d-printing](https://github.com/elsayedelmandoh/space-food-3d-printing)** | "Power of 3D": a Global Sustainability Space Challenge application proposing 3D-printed food for astronauts, with a slicing and material estimate of what one printed portion would cost. |
 
 ## Coursework (14)
@@ -138,7 +138,7 @@ Every repository on this account, 112 in total, 107 public and 5 private, groupe
 | Repo | Description |
 | --- | --- |
 | **[ofinTech-Desk](https://github.com/elsayedelmandoh/ofinTech-Desk)** | Fork of OfinTech/ofinTech-Desk, OfinTech's desk project. His pull request folding Arabic once, so a word is found however it was written, is merged (#140). |
-| **[openhalal](https://github.com/elsayedelmandoh/openhalal)** | Fork of sTUNTOW/openhalal: explainable halal screening of food ingredient lists in 9 languages, open rules in Python and JavaScript, which never says halal without a stated rule. His pull request on Arabic false alarms, "contains no pork" and "alcohol-free", is merged (#64). |
+| **[openhalal](https://github.com/elsayedelmandoh/openhalal)** | Fork of sTUNTOW/openhalal: explainable halal screening of food ingredient lists in 9 languages, open rules in Python and JavaScript, which never says halal without a stated rule. His merged Arabic-rule PRs address false positives for "contains no pork" and "alcohol-free" (#64), and E471 labels written with the noun first or transliterated (#107). |
 | **[shamy-arqam](https://github.com/elsayedelmandoh/shamy-arqam)** | Fork of omarelshamy25x/shamy-arqam: Arabic digits and separators, number parsing, and numbers written out in Egyptian Arabic, in pure Python. His pull request adding `find_digits()` and building `digit_style()` on it is merged (#8). |
 | **[shamy-arabic-nlp](https://github.com/elsayedelmandoh/shamy-arabic-nlp)** | Fork of omarelshamy25x/shamy-arabic-nlp: Arabic text normalization, Arabizi (Latin chat Arabic) to Arabic script, and a dialect-classifier baseline, in pure Python. Two of his lexicon pull requests are merged: six everyday Egyptian words (#474) and six everyday words (#476). |
 | **[camel_tools](https://github.com/elsayedelmandoh/camel_tools)** | Fork of CAMeL-Lab/camel_tools, the CAMeL Lab's suite of Arabic NLP tools. His pull request documenting the Analyzer backoff modes is open (#179). |
@@ -148,7 +148,7 @@ Every repository on this account, 112 in total, 107 public and 5 private, groupe
 
 | Repo | Description |
 | --- | --- |
-| **[eleven-one](https://github.com/elsayedelmandoh/eleven-one)** `private` | Working record for the Eleven One brand as it stood on 12 December 2026: the decisions and the checks behind them, the questions still open, and the logo and palette artwork the identity was chosen from. Not a finished brand book. |
+| **[elevenone](https://github.com/elsayedelmandoh/elevenone)** `private` | Working record for the Eleven One brand as it stood on 12 December 2026: the decisions and the checks behind them, the questions still open, and the logo and palette artwork the identity was chosen from. Not a finished brand book. |
 | **[horus](https://github.com/elsayedelmandoh/horus)** `private` | Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation. |
 | **[blueprint](https://github.com/elsayedelmandoh/blueprint)** `private` | Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own. |
 | **[elsayedelmandoh](https://github.com/elsayedelmandoh/elsayedelmandoh)** | Profile README. |
