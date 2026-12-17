@@ -2,7 +2,7 @@
 
 Newest first, in every section: every table and list in this file runs from the newest item at the top to the oldest at the bottom.
 
-Every repository on this account, 112 in total, 107 public and 5 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private. One row in Master's deliverables, the CISC-898 project, links a private repository in the MinimalLM organisation; it is not part of this account's 112 and is marked `private`. The seven forks he contributed from are on the account but are not rows here: the Open-source contributions section records the pull requests themselves, one row per contribution, naming the repository, the number, what it did, and whether it is merged or open.
+Every repository on this account, 112 in total, 107 public and 5 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private. One row in Master's deliverables, the CISC-898 project, links a private repository in the MinimalLM organisation; it is not part of this account's 112 and is marked `private`. The eight forks on the account are not rows here: the Open-source contributions section records the pull requests themselves, one row per contribution, naming the repository, the number, what it did, and whether it is merged or open.
 ## Contents (112 repositories in total)
 
 - [Projects (59)](#projects-59)
@@ -152,10 +152,11 @@ Every repository on this account, 112 in total, 107 public and 5 private, groupe
 
 ### Open-source todo (not counted)
 
-Work against other people's repositories that has not started yet, so it is not counted in the ten above. A pull request belongs in the contributions table from the moment it is opened; an item leaves this table the moment it becomes one.
+Work against other people's repositories that has not reached a pull request yet, so it is not counted in the ten above. A pull request belongs in the contributions table from the moment it is opened; an item leaves this table the moment it becomes one.
 
 | Repo | Description |
 | --- | --- |
+| **[markitdown #2336](https://github.com/microsoft/markitdown/issues/2336)** | Arabic and RTL PDF text is extracted in visual order. Scoping comment posted on the issue; the fork is ready, no pull request yet. |
 | **[kitab-metadata-automation #3](https://github.com/OpenITI/kitab-metadata-automation/issues/3)** | The metadata script needs validation checks. |
 | **[kitab-metadata-automation #2](https://github.com/OpenITI/kitab-metadata-automation/issues/2)** | Metadata population uses conflicting text versions. |
 | **[python-arabic-reshaper #97](https://github.com/mpcabd/python-arabic-reshaper/issues/97)** | The README image links are broken. |
