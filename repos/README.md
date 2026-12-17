@@ -1,13 +1,13 @@
 # Repositories
 
-Every repository on this account, 112 in total, 107 public and 5 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private. One row in Master's deliverables, the CISC-898 project, links a private repository in the MinimalLM organisation; it is not part of this account's 112 and is marked `private`.
+Every repository on this account, 112 in total, 107 public and 5 private, grouped by kind, newest first in each group. Code lives in each repository's own README. Repositories marked `private` are private. One row in Master's deliverables, the CISC-898 project, links a private repository in the MinimalLM organisation; it is not part of this account's 112 and is marked `private`. The six forks he contributed from are on the account but are not rows here: the Open-source contributions section records the pull requests themselves, one row per contribution, naming the repository, the number, what it did, and whether it is merged or open.
 ## Contents (112 repositories in total)
 
 - [Projects (59)](#projects-59)
 - [Coursework (14)](#coursework-14)
 - [Bachelor's deliverables (13)](#bachelors-deliverables-13)
 - [Master's deliverables (17)](#masters-deliverables-17)
-- [Forks (6)](#forks-6)
+- [Open-source contributions (9)](#open-source-contributions-9)
 - [Workspace (4)](#workspace-4)
 
 ## Projects (59)
@@ -133,16 +133,19 @@ Every repository on this account, 112 in total, 107 public and 5 private, groupe
 | **[multimodal-chatbot](https://github.com/elsayedelmandoh/multimodal-chatbot)** | CSAI-810 course project: a chatbot that takes text and images together and reasons over the visual content. |
 | **[instructor-for-agentic-ai](https://github.com/elsayedelmandoh/instructor-for-agentic-ai)** | CSAI-810 course project: an AI instructor for agentic AI, built with the Groq API and Gradio. |
 
-## Forks (6)
+## Open-source contributions (9)
 
 | Repo | Description |
 | --- | --- |
-| **[ofinTech-Desk](https://github.com/elsayedelmandoh/ofinTech-Desk)** | Fork of OfinTech/ofinTech-Desk, OfinTech's desk project. His pull request folding Arabic once, so a word is found however it was written, is merged (#140). |
-| **[openhalal](https://github.com/elsayedelmandoh/openhalal)** | Fork of sTUNTOW/openhalal: explainable halal screening of food ingredient lists in 9 languages, open rules in Python and JavaScript, which never says halal without a stated rule. His merged Arabic-rule PRs address false positives for "contains no pork" and "alcohol-free" (#64), and E471 labels written with the noun first or transliterated (#107). |
-| **[shamy-arqam](https://github.com/elsayedelmandoh/shamy-arqam)** | Fork of omarelshamy25x/shamy-arqam: Arabic digits and separators, number parsing, and numbers written out in Egyptian Arabic, in pure Python. His pull request adding `find_digits()` and building `digit_style()` on it is merged (#8). |
-| **[shamy-arabic-nlp](https://github.com/elsayedelmandoh/shamy-arabic-nlp)** | Fork of omarelshamy25x/shamy-arabic-nlp: Arabic text normalization, Arabizi (Latin chat Arabic) to Arabic script, and a dialect-classifier baseline, in pure Python. Two of his lexicon pull requests are merged: six everyday Egyptian words (#474) and six everyday words (#476). |
-| **[camel_tools](https://github.com/elsayedelmandoh/camel_tools)** | Fork of CAMeL-Lab/camel_tools, the CAMeL Lab's suite of Arabic NLP tools. His pull request documenting the Analyzer backoff modes is open (#179). |
-| **[Maha](https://github.com/elsayedelmandoh/Maha)** | Fork of TRoboto/Maha, an Arabic text-processing library. Two pull requests of his are open: raising the typing-extensions constraint (#110) and bumping retired action pins so CI runs again (#111). |
+| **[openhalal #107](https://github.com/sTUNTOW/openhalal/pull/107)** | Arabic: find E471 written noun first and transliterated (issue #104). Merged 2026-12-16. |
+| **[ofinTech-Desk #140](https://github.com/OfinTech/ofinTech-Desk/pull/140)** | Arabic is folded once, so a word is found however it was written (#105). Merged 2026-12-13. |
+| **[openhalal #64](https://github.com/sTUNTOW/openhalal/pull/64)** | Arabic: stop false alarms on "contains no pork" and "alcohol-free" (#46). Merged 2026-12-13. |
+| **[shamy-arabic-nlp #476](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/476)** | Spell six everyday words with lexicon entries (#353). Merged 2026-12-13. |
+| **[shamy-arqam #8](https://github.com/omarelshamy25x/shamy-arqam/pull/8)** | Add find_digits() and build digit_style() on it (#3). Merged 2026-12-13. |
+| **[shamy-arabic-nlp #474](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/474)** | Spell six everyday Egyptian words with lexicon entries (#404). Merged 2026-12-13. |
+| **[Maha #111](https://github.com/TRoboto/Maha/pull/111)** | Bump retired action pins so CI can run again. Open. |
+| **[camel_tools #179](https://github.com/CAMeL-Lab/camel_tools/pull/179)** | Document Analyzer backoff modes (fixes #49). Open. |
+| **[Maha #110](https://github.com/TRoboto/Maha/pull/110)** | Raise typing-extensions constraint to ^4.0.0 (fixes #108). Open. |
 
 ## Workspace (4)
 
