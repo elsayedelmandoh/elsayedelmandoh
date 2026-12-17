@@ -147,6 +147,21 @@ Every repository on this account, 112 in total, 107 public and 5 private, groupe
 | **[camel_tools #179](https://github.com/CAMeL-Lab/camel_tools/pull/179)** | Document Analyzer backoff modes (fixes #49). Open. |
 | **[Maha #110](https://github.com/TRoboto/Maha/pull/110)** | Raise typing-extensions constraint to ^4.0.0 (fixes #108). Open. |
 
+### Open-source todo (not counted)
+
+Work opened against other people's repositories that is not merged yet, so it is not counted in the nine above.
+
+| Repo | Description |
+| --- | --- |
+| **[Maha #111](https://github.com/TRoboto/Maha/pull/111)** | In progress: bump the retired CI action pins. |
+| **[camel_tools #179](https://github.com/CAMeL-Lab/camel_tools/pull/179)** | In progress: document the Analyzer backoff modes (issue #49). |
+| **[Maha #110](https://github.com/TRoboto/Maha/pull/110)** | In progress: raise typing-extensions to ^4.0.0 (issue #108). |
+| **[mishkal #66](https://github.com/linuxscout/mishkal/issues/66)** | Not started: the README instructions to run the web app do not work. |
+| **[python-arabic-reshaper #97](https://github.com/mpcabd/python-arabic-reshaper/issues/97)** | Not started: the README image links are broken. |
+| **[kitab-metadata-automation #2](https://github.com/OpenITI/kitab-metadata-automation/issues/2)** | Not started: metadata population uses conflicting text versions. |
+| **[kitab-metadata-automation #3](https://github.com/OpenITI/kitab-metadata-automation/issues/3)** | Not started: the metadata script needs validation checks. |
+
+
 ## Workspace (4)
 
 | Repo | Description |
