@@ -51,7 +51,7 @@ Live demo:
 
 Samples: [six recorded Egyptian turns](https://github.com/elsayedelmandoh/egyptian-dialect-agent/tree/main/samples)
 
-Practice: [problem-solving-python](https://github.com/elsayedelmandoh/problem-solving-python) (LeetCode solutions)
+Practice: [deep-ml](https://github.com/elsayedelmandoh/deep-ml) (LeetCode and Deep-ML solutions)
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
