@@ -85,7 +85,7 @@ Every repository on this account that is not a fork: 106 in total, 101 public an
 | **[python-for-data-science-ai-development](https://github.com/elsayedelmandoh/python-for-data-science-ai-development)** | Python for Data Science, AI & Development on Coursera. |
 | **[aws-ml-coding](https://github.com/elsayedelmandoh/aws-ml-coding)** | Course work from an AWS machine-learning program, kept as notebooks: three modules, the module labs, a linear-regression lab, and a Python-for-AI set. |
 | **[imssg-head-of-artificial-intelligence](https://github.com/elsayedelmandoh/imssg-head-of-artificial-intelligence)** | Classroom material from the AI programme I ran as Head of AI at International Modern School Sayed Galal, 2024-2025. |
-| **[deep-ml](https://github.com/elsayedelmandoh/deep-ml)** | Python problem solving: LeetCode, HackerRank and Deep-ML solutions, with a full index in PROBLEMS.md. |
+| **[deep-ml](https://github.com/elsayedelmandoh/deep-ml)** | Python problem solving: LeetCode, HackerRank and Deep-ML solutions, with a full index in INDEX.md. |
 | **[natural-language-processing](https://github.com/elsayedelmandoh/natural-language-processing)** | NLP notebooks in Python, from the basics to advanced text processing. |
 | **[unsupervised-machine-learning](https://github.com/elsayedelmandoh/unsupervised-machine-learning)** | Unsupervised-learning notebooks: k-means, PCA and t-SNE. |
 | **[artificial-neural-networks](https://github.com/elsayedelmandoh/artificial-neural-networks)** | Neural networks built three ways: from scratch in NumPy, in TensorFlow and in PyTorch. |
