@@ -9,13 +9,13 @@ The sections are named for the plates they mirror; the first one, The Engineer, 
 ## Contents
 
 - [The Engineer (1)](#the-engineer-1)
-- [Work (20)](#work-20)
+- [Work (21)](#work-21)
 - [Projects (21)](#projects-21)
 - [Services (5)](#services-5)
 - [Education (30)](#education-30)
   - [Master's deliverables (17)](#masters-deliverables-17)
   - [Bachelor's deliverables (16)](#bachelors-deliverables-16)
-- [Certificates (12)](#certificates-12)
+- [Certificates (11)](#certificates-11)
 - [Awards (12)](#awards-12)
 - [Contact (4)](#contact-4)
 
@@ -26,7 +26,7 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 | Repo | Description |
 | --- | --- |
 | **[deep-ml](https://github.com/elsayedelmandoh/deep-ml)** | Python problem solving: LeetCode, HackerRank and Deep-ML solutions, with a full index in INDEX.md. |
-## Work (20)
+## Work (21)
 
 | Repo | Description |
 | --- | --- |
@@ -50,6 +50,7 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 | **[automated-eda](https://github.com/elsayedelmandoh/automated-eda)** | AutoEDA platform that runs the full exploratory analysis lifecycle, from data acquisition to visualisation. |
 | **[tic-tac-toc](https://github.com/elsayedelmandoh/tic-tac-toc)** | Tic-tac-toe on a 3x3 board, three in a row to win. |
 | **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** | Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023. |
+| **[ocr-cnn](https://github.com/elsayedelmandoh/ocr-cnn)** | Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets. |
 
 ## Projects (21)
 
@@ -160,11 +161,10 @@ Work against other people's repositories that has not reached a pull request yet
 | **[rio-game](https://github.com/elsayedelmandoh/rio-game)** | Small Python game with a bot opponent. |
 | **[arduino-menu](https://github.com/elsayedelmandoh/arduino-menu)** | Arduino menu on a screen, scrolled and set with a rotary encoder. |
 | **[esp8266-wifi-rover](https://github.com/elsayedelmandoh/esp8266-wifi-rover)** | Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack. |
-## Certificates (12)
+## Certificates (11)
 
 | Repo | Description |
 | --- | --- |
-| **[ocr-cnn](https://github.com/elsayedelmandoh/ocr-cnn)** | Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets. |
 | **[python-crash-course](https://github.com/elsayedelmandoh/python-crash-course)** | Hands-On, Project-Based Introduction to Programming by Eric Matthes. |
 | **[python-for-data-science-ai-development](https://github.com/elsayedelmandoh/python-for-data-science-ai-development)** | Python for Data Science, AI & Development on Coursera. |
 | **[aws-ml-coding](https://github.com/elsayedelmandoh/aws-ml-coding)** | Course work from an AWS machine-learning program, kept as notebooks: three modules, the module labs, a linear-regression lab, and a Python-for-AI set. |
