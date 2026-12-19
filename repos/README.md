@@ -9,7 +9,7 @@ Every repository on this account that is not a fork: 106 in total, 101 public an
 - [Coursework (14)](#coursework-14)
 - [Bachelor's deliverables (13)](#bachelors-deliverables-13)
 - [Master's deliverables (17)](#masters-deliverables-17)
-- [Open-source contributions (10)](#open-source-contributions-10)
+- [Open-source contributions (11)](#open-source-contributions-11)
 - [Workspace (4)](#workspace-4)
 
 ## Projects (59)
@@ -135,7 +135,7 @@ Every repository on this account that is not a fork: 106 in total, 101 public an
 | **[multimodal-chatbot](https://github.com/elsayedelmandoh/multimodal-chatbot)** | CSAI-810 course project: a chatbot that takes text and images together and reasons over the visual content. |
 | **[instructor-for-agentic-ai](https://github.com/elsayedelmandoh/instructor-for-agentic-ai)** | CSAI-810 course project: an AI instructor for agentic AI, built with the Groq API and Gradio. |
 
-## Open-source contributions (10)
+## Open-source contributions (11)
 
 | Repo | Description |
 | --- | --- |
@@ -148,11 +148,12 @@ Every repository on this account that is not a fork: 106 in total, 101 public an
 | **[shamy-arabic-nlp #474](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/474)** | Spell six everyday Egyptian words with lexicon entries (#404). Merged 2026-12-13. |
 | **[Maha #111](https://github.com/TRoboto/Maha/pull/111)** | Bump retired action pins so CI can run again. Open. |
 | **[camel_tools #179](https://github.com/CAMeL-Lab/camel_tools/pull/179)** | Document Analyzer backoff modes (fixes #49). Open. |
+| **[camel_tools #189](https://github.com/CAMeL-Lab/camel_tools/pull/189)** | Move the deep learning dependencies into a `dl` extra, so installing camel-tools for the character utilities no longer pulls torch and its CUDA wheels (#173). Open. |
 | **[Maha #110](https://github.com/TRoboto/Maha/pull/110)** | Raise typing-extensions constraint to ^4.0.0 (fixes #108). Open. |
 
 ### Open-source todo (not counted)
 
-Work against other people's repositories that has not reached a pull request yet, so it is not counted in the ten above. A pull request belongs in the contributions table from the moment it is opened; an item leaves this table the moment it becomes one.
+Work against other people's repositories that has not reached a pull request yet, so it is not counted in the eleven above. A pull request belongs in the contributions table from the moment it is opened; an item leaves this table the moment it becomes one.
 
 | Repo | Description |
 | --- | --- |
