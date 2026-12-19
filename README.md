@@ -74,7 +74,32 @@ Practice: [deep-ml](https://github.com/elsayedelmandoh/deep-ml) (LeetCode and De
 <img src="assets/divider.svg" width="100%" alt=""/>
 
 <img src="assets/h-stack.svg" width="100%" alt="Toolbox"/>
-<img src="assets/stack.svg" width="100%" alt="Toolbox. Languages: Python, SQL. ML/DL: PyTorch, TensorFlow, Keras, scikit-learn. NLP & LLM: Hugging Face, LangChain, LangGraph, spaCy, NLTK, Gensim, RAG, ALLaM-7B, Arabic NLP, Prompt Engineering. CV & RL: YOLOv8, OpenCV, Stable-Baselines3. Apps & Infra: Gemini, Groq, Ollama, QLoRA, FastAPI, Streamlit, Gradio, Docker, Git, Linux, AWS. Data: MySQL, SQLite, DuckDB, ChromaDB."/>
+<table width="100%">
+  <tr>
+    <td align="right" width="92"><sub><b>Languages</b></sub></td>
+    <td align="left"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="24" alt="Python"/> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" height="24" alt="SQL"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" height="24" alt="TypeScript"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" height="24" alt="JavaScript"/></td>
+  </tr>
+  <tr>
+    <td align="right" width="92"><sub><b>ML &amp; DL</b></sub></td>
+    <td align="left"><img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" height="24" alt="PyTorch"/> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" height="24" alt="TensorFlow"/> <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" height="24" alt="Keras"/> <img src="https://img.shields.io/badge/scikit-learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" height="24" alt="scikit-learn"/> <img src="https://img.shields.io/badge/XGBoost-006ACC?style=flat-square&logo=xgboost&logoColor=white" height="24" alt="XGBoost"/></td>
+  </tr>
+  <tr>
+    <td align="right" width="92"><sub><b>NLP &amp; LLM</b></sub></td>
+    <td align="left"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" height="24" alt="Hugging Face"/> <img src="https://img.shields.io/badge/LangChain-2E5E5B?style=flat-square&logo=langchain&logoColor=white" height="24" alt="LangChain"/> <img src="https://img.shields.io/badge/LangGraph-2E5E5B?style=flat-square&logo=langgraph&logoColor=white" height="24" alt="LangGraph"/> <img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white" height="24" alt="spaCy"/> <img src="https://img.shields.io/badge/NLTK-154F5B?style=flat-square" height="24" alt="NLTK"/> <img src="https://img.shields.io/badge/Ollama-4A4A4A?style=flat-square&logo=ollama&logoColor=white" height="24" alt="Ollama"/> <img src="https://img.shields.io/badge/llama.cpp-5C5C5C?style=flat-square" height="24" alt="llama.cpp"/> <img src="https://img.shields.io/badge/sentence-transformers-7C3AED?style=flat-square" height="24" alt="sentence-transformers"/> <img src="https://img.shields.io/badge/QLoRA-6E4AFF?style=flat-square" height="24" alt="QLoRA"/> <img src="https://img.shields.io/badge/RAG-0B7285?style=flat-square" height="24" alt="RAG"/></td>
+  </tr>
+  <tr>
+    <td align="right" width="92"><sub><b>CV &amp; RL</b></sub></td>
+    <td align="left"><img src="https://img.shields.io/badge/YOLOv8-111F68?style=flat-square&logo=ultralytics&logoColor=white" height="24" alt="YOLOv8"/> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" height="24" alt="OpenCV"/> <img src="https://img.shields.io/badge/Stable-Baselines3-FF9E0F?style=flat-square" height="24" alt="Stable-Baselines3"/> <img src="https://img.shields.io/badge/Gymnasium-0081A5?style=flat-square" height="24" alt="Gymnasium"/> <img src="https://img.shields.io/badge/Tesseract-5E5E5E?style=flat-square" height="24" alt="Tesseract"/></td>
+  </tr>
+  <tr>
+    <td align="right" width="92"><sub><b>Apps &amp; Infra</b></sub></td>
+    <td align="left"><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" height="24" alt="FastAPI"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" height="24" alt="Streamlit"/> <img src="https://img.shields.io/badge/Gradio-F97316?style=flat-square&logo=gradio&logoColor=white" height="24" alt="Gradio"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" height="24" alt="Docker"/> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" height="24" alt="GitHub Actions"/> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" height="24" alt="AWS"/> <img src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white" height="24" alt="Cloudflare Workers"/> <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" height="24" alt="Node.js"/></td>
+  </tr>
+  <tr>
+    <td align="right" width="92"><sub><b>Data</b></sub></td>
+    <td align="left"><img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" height="24" alt="pandas"/> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" height="24" alt="NumPy"/> <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" height="24" alt="DuckDB"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" height="24" alt="SQLite"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" height="24" alt="MySQL"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" height="24" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/ChromaDB-FF6B35?style=flat-square" height="24" alt="ChromaDB"/></td>
+  </tr>
+</table>
 
 <img src="assets/h-experience.svg" width="100%" alt="Experience"/>
 <img src="assets/experience.svg" width="100%" alt="Experience: data science training at Administrative Capital for Urban Development (Oct - Nov 2026); DigiLians Program (Sep 2025 - Dec 2026); Head of Artificial Intelligence at International Modern School Sayed Galal (Oct 2024 - Jun 2025); Machine Learning Engineer at Electro Pi (Aug 2023 - Aug 2025, part-time); AI intern then AI instructor at Huawei ICT Academy (Oct 2022 - Feb 2023, part-time)."/>
