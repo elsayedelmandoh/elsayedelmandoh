@@ -10,13 +10,13 @@ The sections are named for the plates they mirror; the first one, The Engineer, 
 
 - [The Engineer (1)](#the-engineer-1)
 - [Work (21)](#work-21)
-- [Projects (16)](#projects-16)
+- [Projects (15)](#projects-15)
 - [Services (5)](#services-5)
 - [Education (30)](#education-30)
   - [Master's deliverables (17)](#masters-deliverables-17)
   - [Bachelor's deliverables (20)](#bachelors-deliverables-20)
 - [Certificates (11)](#certificates-11)
-- [Awards (13)](#awards-13)
+- [Awards (14)](#awards-14)
 - [Contact (4)](#contact-4)
 
 ## The Engineer (1)
@@ -52,11 +52,10 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 | **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** | Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023. |
 | **[ocr-cnn](https://github.com/elsayedelmandoh/ocr-cnn)** | Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets. |
 
-## Projects (16)
+## Projects (15)
 
 | Repo | Description |
 | --- | --- |
-| **[rate-limiter](https://github.com/elsayedelmandoh/rate-limiter)** | Thread-safe API rate limiting in Python: a sliding window per client and endpoint, and a token bucket with time-based refill, behind one interface, with a measured offered-load benchmark. |
 | **[egyptian-tts-tiny-voca](https://github.com/elsayedelmandoh/egyptian-tts-tiny-voca)** | Egyptian Arabic and MSA text to speech on the CPU through ONNX Runtime, with samples and measured speed. |
 | **[egyptian-dialect-agent](https://github.com/elsayedelmandoh/egyptian-dialect-agent)** | Voice agent on a CPU: faster-whisper hears the question, Jais-3-7B or Karnak-6B answers, tiny-voca speaks it back. |
 | **[arabic-meeting-interpreter](https://github.com/elsayedelmandoh/arabic-meeting-interpreter)** | Live interpreter in both directions: Arabic speech to English voice in the meeting, and the meeting's English audio back to Arabic text and speech. |
@@ -176,10 +175,11 @@ Work against other people's repositories that has not reached a pull request yet
 | **[explority-data-analysis](https://github.com/elsayedelmandoh/explority-data-analysis)** | Exploratory data analysis notebooks: techniques for finding structure in a dataset. |
 | **[python](https://github.com/elsayedelmandoh/python)** | Python scripts and examples, from beginner exercises upward. |
 
-## Awards (13)
+## Awards (14)
 
 | Repo | Description |
 | --- | --- |
+| **[rate-limiter](https://github.com/elsayedelmandoh/rate-limiter)** | Thread-safe API rate limiting in Python: a sliding window per client and endpoint, and a token bucket with time-based refill, behind one interface, with a measured offered-load benchmark. |
 | **[kaggle-disaster-tweets-distilbert](https://github.com/elsayedelmandoh/kaggle-disaster-tweets-distilbert)** | Kaggle Disaster Tweets (nlp-getting-started): TF-IDF baseline and a fine-tuned DistilBERT, public leaderboard 0.83634, rank 203 of about 818 teams. |
 | **[laser-targeting-robot](https://github.com/elsayedelmandoh/laser-targeting-robot)** | Record of entry R07, AI-Laser Weapon, for Change Makers 2023 from Egyptian Russian University: what the entry was for and the competition it was submitted to. No design material in the repository. |
 | **[medgenius-diagnosis-assistant](https://github.com/elsayedelmandoh/medgenius-diagnosis-assistant)** | AI healthcare platform for faster diagnosis and remote consultation. 16th UGRF Competition. |
