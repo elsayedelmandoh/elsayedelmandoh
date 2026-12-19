@@ -10,11 +10,11 @@ The sections are named for the plates they mirror; the first one, The Engineer, 
 
 - [The Engineer (1)](#the-engineer-1)
 - [Work (20)](#work-20)
-- [Projects (24)](#projects-24)
+- [Projects (21)](#projects-21)
 - [Services (5)](#services-5)
 - [Education (30)](#education-30)
   - [Master's deliverables (17)](#masters-deliverables-17)
-  - [Bachelor's deliverables (13)](#bachelors-deliverables-13)
+  - [Bachelor's deliverables (16)](#bachelors-deliverables-16)
 - [Certificates (12)](#certificates-12)
 - [Awards (12)](#awards-12)
 - [Contact (4)](#contact-4)
@@ -51,7 +51,7 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 | **[tic-tac-toc](https://github.com/elsayedelmandoh/tic-tac-toc)** | Tic-tac-toe on a 3x3 board, three in a row to win. |
 | **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** | Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023. |
 
-## Projects (24)
+## Projects (21)
 
 | Repo | Description |
 | --- | --- |
@@ -75,9 +75,6 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 | **[brazilian-e-commerce](https://github.com/elsayedelmandoh/brazilian-e-commerce)** | Predicts whether a Brazilian marketplace order ends with a satisfied customer, from the order's own numbers, with a Streamlit app on top. |
 | **[card-match-game](https://github.com/elsayedelmandoh/card-match-game)** | Card game in two builds with the same rules: the original Tkinter window and a Gradio version that runs in a browser. 36-card deck, four cards a side, Play swaps a random card from each row, three passes end it. |
 | **[personal-assistant-speech-text](https://github.com/elsayedelmandoh/personal-assistant-speech-text)** | Streamlit assistant that answers with Gemini (gemini-flash-latest, through its OpenAI-compatible endpoint), takes a spoken or typed question, and reads the reply back with pyttsx3. |
-| **[face-recognition-attendance-system](https://github.com/elsayedelmandoh/face-recognition-attendance-system)** | Webcam face-recognition attendance, in a single notebook. |
-| **[attendance-management-system](https://github.com/elsayedelmandoh/attendance-management-system)** | Face-recognition attendance: faces are encoded, matched against a known set and logged to a sheet. |
-| **[esp8266-wifi-rover](https://github.com/elsayedelmandoh/esp8266-wifi-rover)** | Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack. |
 | **[horus](https://github.com/elsayedelmandoh/horus)** `private` | Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation. |
 
 ### Open-source contributions (11 pull requests, not repositories)
@@ -143,11 +140,11 @@ Work against other people's repositories that has not reached a pull request yet
 | **[csai810-multimodal-chatbot](https://github.com/elsayedelmandoh/csai810-multimodal-chatbot)** | CSAI-810 course project: a chatbot that takes text and images together and reasons over the visual content. |
 | **[csai810-instructor-for-agentic-ai](https://github.com/elsayedelmandoh/csai810-instructor-for-agentic-ai)** | CSAI-810 course project: an AI instructor for agentic AI, built with the Groq API and Gradio. |
 
-### Bachelor's deliverables (13)
+### Bachelor's deliverables (16)
 
 | Repo | Description |
 | --- | --- |
-| **[academic-linkedup](https://github.com/elsayedelmandoh/academic-linkedup)** | Academic recruitment platform for Egyptian higher education: Django REST API, skill profiles, and cosine-similarity matching with an explained score for every match. Graduation project, 2024. |
+| **[academic-linkedup](https://github.com/elsayedelmandoh/academic-linkedup)** | An academic networking platform for the Egyptian education sector: Django REST API, skill profiles, and cosine-similarity matching with an explained score for every match. Graduation project, 2024. |
 | **[hospital-management-system](https://github.com/elsayedelmandoh/hospital-management-system)** | Hospital database schema with a Tkinter desktop front end. |
 | **[mindmate](https://github.com/elsayedelmandoh/mindmate)** | App that gives people somewhere private to talk a problem through with an AI chatbot. |
 | **[car-system-java](https://github.com/elsayedelmandoh/car-system-java)** | Java exercise in classes and inheritance: a car agency that rents and sells. |
@@ -155,11 +152,14 @@ Work against other people's repositories that has not reached a pull request yet
 | **[text-emotion-classifier](https://github.com/elsayedelmandoh/text-emotion-classifier)** | Three-way classification of short social posts into negative, neutral or positive: TF-IDF and Naive Bayes at 94% validation and 91% test, against an LSTM at 92% and 93%. |
 | **[traffic-lights](https://github.com/elsayedelmandoh/traffic-lights)** | Four-way traffic-light controller with pedestrian crossing, written in Assembly. |
 | **[pharmacy](https://github.com/elsayedelmandoh/pharmacy)** | Semester 3 coursework. |
+| **[attendance-management-system](https://github.com/elsayedelmandoh/attendance-management-system)** | Face-recognition attendance: faces are encoded, matched against a known set and logged to a sheet. |
+| **[face-recognition-attendance-system](https://github.com/elsayedelmandoh/face-recognition-attendance-system)** | Webcam face-recognition attendance, in a single notebook. |
 | **[dany-walker](https://github.com/elsayedelmandoh/dany-walker)** | Written reports on Dandy-Walker malformation and its image processing. |
 | **[course-registration-system](https://github.com/elsayedelmandoh/course-registration-system)** | Course-enrolment website: HTML and CSS front end with a C# back end. |
 | **[chatbot](https://github.com/elsayedelmandoh/chatbot)** | Semester 6 NLP coursework. |
 | **[rio-game](https://github.com/elsayedelmandoh/rio-game)** | Small Python game with a bot opponent. |
 | **[arduino-menu](https://github.com/elsayedelmandoh/arduino-menu)** | Arduino menu on a screen, scrolled and set with a rotary encoder. |
+| **[esp8266-wifi-rover](https://github.com/elsayedelmandoh/esp8266-wifi-rover)** | Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack. |
 ## Certificates (12)
 
 | Repo | Description |
