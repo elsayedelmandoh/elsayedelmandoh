@@ -6,7 +6,7 @@ Every repository on this account that is not a fork: 106 in total, 101 public an
 ## Contents
 
 - [Projects (59)](#projects-59)
-- [Coursework (14)](#coursework-14)
+- [Coursework and practice (14)](#coursework-and-practice-14)
 - [Bachelor's deliverables (13)](#bachelors-deliverables-13)
 - [Master's deliverables (17)](#masters-deliverables-17)
 - [Open-source contributions (11)](#open-source-contributions-11)
@@ -76,7 +76,7 @@ Every repository on this account that is not a fork: 106 in total, 101 public an
 | **[esp8266-wifi-rover](https://github.com/elsayedelmandoh/esp8266-wifi-rover)** | Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack. |
 | **[space-food-3d-printing](https://github.com/elsayedelmandoh/space-food-3d-printing)** | "Power of 3D": a Global Sustainability Space Challenge application proposing 3D-printed food for astronauts, with a slicing and material estimate of what one printed portion would cost. |
 
-## Coursework (14)
+## Coursework and practice (14)
 
 | Repo | Description |
 | --- | --- |
