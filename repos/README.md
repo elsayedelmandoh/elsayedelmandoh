@@ -11,8 +11,9 @@ Two sections mirror plates that hold no repository of their own: Coursework and 
 - [Work (20)](#work-20)
 - [Projects (24)](#projects-24)
 - [Client work (5)](#client-work-5)
-- [Master's deliverables (17)](#masters-deliverables-17)
-- [Bachelor's deliverables (13)](#bachelors-deliverables-13)
+- [Education (30)](#education-30)
+  - [Master's deliverables (17)](#masters-deliverables-17)
+  - [Bachelor's deliverables (13)](#bachelors-deliverables-13)
 - [Coursework and practice (13)](#coursework-and-practice-13)
 - [Competition entries (12)](#competition-entries-12)
 - [Workspace and profile (4)](#workspace-and-profile-4)
@@ -116,9 +117,11 @@ Mirrors Plate 04, Services on the site.
 | **[storefront-concierge](https://github.com/elsayedelmandoh/storefront-concierge)** | Arabic product-enquiry assistant for an online beauty store: answers from the shop's own catalog and policies, shows the source under every reply, and abstains instead of guessing. Ships twice: PyTorch with multilingual-e5-small on Gradio, and the same retrieval in the browser through Pyodide. |
 | **[viewing-desk](https://github.com/elsayedelmandoh/viewing-desk)** | Photo-aware Arabic enquiry desk for estate agencies: a buyer sends a question with a photo, the desk says in one line what the photo shows, matches the question to the agency's listings with sources, and books a viewing when one fits. Sample inventory of 25 listings. |
 
-## Master's deliverables (17)
+## Education (30)
 
-Mirrors Plate 05, Education, the master's entries on the site.
+Mirrors Plate 05, Education on the site, which holds the master's and the bachelor's entries.
+
+### Master's deliverables (17)
 
 | Repo | Description |
 | --- | --- |
@@ -140,9 +143,7 @@ Mirrors Plate 05, Education, the master's entries on the site.
 | **[csai810-multimodal-chatbot](https://github.com/elsayedelmandoh/csai810-multimodal-chatbot)** | CSAI-810 course project: a chatbot that takes text and images together and reasons over the visual content. |
 | **[csai810-instructor-for-agentic-ai](https://github.com/elsayedelmandoh/csai810-instructor-for-agentic-ai)** | CSAI-810 course project: an AI instructor for agentic AI, built with the Groq API and Gradio. |
 
-## Bachelor's deliverables (13)
-
-Mirrors Plate 05, Education, the bachelor's entries on the site.
+### Bachelor's deliverables (13)
 
 | Repo | Description |
 | --- | --- |
@@ -159,7 +160,6 @@ Mirrors Plate 05, Education, the bachelor's entries on the site.
 | **[chatbot](https://github.com/elsayedelmandoh/chatbot)** | Semester 6 NLP coursework. |
 | **[rio-game](https://github.com/elsayedelmandoh/rio-game)** | Small Python game with a bot opponent. |
 | **[arduino-menu](https://github.com/elsayedelmandoh/arduino-menu)** | Arduino menu on a screen, scrolled and set with a rotary encoder. |
-
 ## Coursework and practice (13)
 
 Mirrors Plate 06, Certificates on the site.
