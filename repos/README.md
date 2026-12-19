@@ -2,25 +2,23 @@
 
 Newest first, in every section: every table and list in this file runs from the newest item at the top to the oldest at the bottom.
 
-Every repository on this account that is not a fork: 107 in total, 102 public and 5 private, grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. Each section names the plate it mirrors. Repositories marked `private` are private. The eight forks on the account are not rows here and are not counted in the 107, so a new fork never changes these numbers.
+Every repository on this account that is not a fork: 107 in total, 102 public and 5 private, grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. Repositories marked `private` are private. The eight forks on the account are not rows here and are not counted in the 107, so a new fork never changes these numbers.
 
-Two sections mirror plates that hold no repository of their own: Coursework and practice sits under the Certificates plate, and Workspace and profile under Contact. Open-source contributions has no plate of its own; it sits inside Projects as its own block, and its rows are pull requests rather than repositories, so they are not counted in the 107: one row per contribution, naming the repository, the number, what it did, and whether it is merged or open. One row in Master's deliverables, the CISC-898 project, links a private repository in the MinimalLM organisation; it is not one of this account's 107, so the repository tables hold 108 rows.
+The sections are named for the plates they mirror. Open-source contributions has no plate of its own; it sits inside Projects as its own block, and its rows are pull requests rather than repositories, so they are not counted in the 107: one row per contribution, naming the repository, the number, what it did, and whether it is merged or open. One row in Master's deliverables, the CISC-898 project, links a private repository in the MinimalLM organisation; it is not one of this account's 107, so the repository tables hold 108 rows.
 
 ## Contents
 
 - [Work (20)](#work-20)
 - [Projects (24)](#projects-24)
-- [Client work (5)](#client-work-5)
+- [Services (5)](#services-5)
 - [Education (30)](#education-30)
   - [Master's deliverables (17)](#masters-deliverables-17)
   - [Bachelor's deliverables (13)](#bachelors-deliverables-13)
-- [Coursework and practice (13)](#coursework-and-practice-13)
-- [Competition entries (12)](#competition-entries-12)
-- [Workspace and profile (4)](#workspace-and-profile-4)
+- [Certificates (13)](#certificates-13)
+- [Awards (12)](#awards-12)
+- [Contact (4)](#contact-4)
 
 ## Work (20)
-
-Mirrors Plate 02, Work on the site.
 
 | Repo | Description |
 | --- | --- |
@@ -46,8 +44,6 @@ Mirrors Plate 02, Work on the site.
 | **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** | Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023. |
 
 ## Projects (24)
-
-Mirrors Plate 03, Projects on the site.
 
 | Repo | Description |
 | --- | --- |
@@ -105,9 +101,7 @@ Work against other people's repositories that has not reached a pull request yet
 | **[kitab-metadata-automation #2](https://github.com/OpenITI/kitab-metadata-automation/issues/2)** | Metadata population uses conflicting text versions. |
 | **[python-arabic-reshaper #97](https://github.com/mpcabd/python-arabic-reshaper/issues/97)** | The README image links are broken. |
 
-## Client work (5)
-
-Mirrors Plate 04, Services on the site.
+## Services (5)
 
 | Repo | Description |
 | --- | --- |
@@ -118,8 +112,6 @@ Mirrors Plate 04, Services on the site.
 | **[viewing-desk](https://github.com/elsayedelmandoh/viewing-desk)** | Photo-aware Arabic enquiry desk for estate agencies: a buyer sends a question with a photo, the desk says in one line what the photo shows, matches the question to the agency's listings with sources, and books a viewing when one fits. Sample inventory of 25 listings. |
 
 ## Education (30)
-
-Mirrors Plate 05, Education on the site, which holds the master's and the bachelor's entries.
 
 ### Master's deliverables (17)
 
@@ -160,9 +152,7 @@ Mirrors Plate 05, Education on the site, which holds the master's and the bachel
 | **[chatbot](https://github.com/elsayedelmandoh/chatbot)** | Semester 6 NLP coursework. |
 | **[rio-game](https://github.com/elsayedelmandoh/rio-game)** | Small Python game with a bot opponent. |
 | **[arduino-menu](https://github.com/elsayedelmandoh/arduino-menu)** | Arduino menu on a screen, scrolled and set with a rotary encoder. |
-## Coursework and practice (13)
-
-Mirrors Plate 06, Certificates on the site.
+## Certificates (13)
 
 | Repo | Description |
 | --- | --- |
@@ -180,9 +170,7 @@ Mirrors Plate 06, Certificates on the site.
 | **[explority-data-analysis](https://github.com/elsayedelmandoh/explority-data-analysis)** | Exploratory data analysis notebooks: techniques for finding structure in a dataset. |
 | **[python](https://github.com/elsayedelmandoh/python)** | Python scripts and examples, from beginner exercises upward. |
 
-## Competition entries (12)
-
-Mirrors Plate 07, Awards on the site.
+## Awards (12)
 
 | Repo | Description |
 | --- | --- |
@@ -199,9 +187,7 @@ Mirrors Plate 07, Awards on the site.
 | **[military-news-sentiment](https://github.com/elsayedelmandoh/military-news-sentiment)** | The ITC 2023 proposal, plus a pipeline over public news: 126 headlines sorted into politics-only and military, scored with VADER, with a hand-labelled precision and recall check. |
 | **[space-food-3d-printing](https://github.com/elsayedelmandoh/space-food-3d-printing)** | "Power of 3D": a Global Sustainability Space Challenge application proposing 3D-printed food for astronauts, with a slicing and material estimate of what one printed portion would cost. |
 
-## Workspace and profile (4)
-
-Mirrors Plate 10, Contact on the site.
+## Contact (4)
 
 | Repo | Description |
 | --- | --- |
