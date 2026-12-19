@@ -10,8 +10,8 @@ The sections are named for the plates they mirror; the first one, The Engineer, 
 
 - [The Engineer (1)](#the-engineer-1)
 - [Work (21)](#work-21)
-- [Projects (15)](#projects-15)
-- [Services (5)](#services-5)
+- [Projects (14)](#projects-14)
+- [Services (6)](#services-6)
 - [Education (30)](#education-30)
   - [Master's deliverables (17)](#masters-deliverables-17)
   - [Bachelor's deliverables (20)](#bachelors-deliverables-20)
@@ -52,7 +52,7 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 | **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** | Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023. |
 | **[ocr-cnn](https://github.com/elsayedelmandoh/ocr-cnn)** | Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets. |
 
-## Projects (15)
+## Projects (14)
 
 | Repo | Description |
 | --- | --- |
@@ -64,7 +64,6 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 | **[rag-in-production-from-prototype-to-deployment](https://github.com/elsayedelmandoh/rag-in-production-from-prototype-to-deployment)** | Six research notebooks that build a RAG pipeline piece by piece, then the package they feed. |
 | **[red-blue-campaign-sim](https://github.com/elsayedelmandoh/red-blue-campaign-sim)** `private` | Horus implementation: a red team that runs a watermarked campaign in four phases from a few controlled accounts, and a blue team that scores coordination from text similarity, posting timing and the interaction graph, with account profiling and DFIR forensics, on Arabic and English text. `loop` runs both sides round after round, each adapting to the other. |
 | **[friend-recommender](https://github.com/elsayedelmandoh/friend-recommender)** | Seven recommender models on the public Last.fm Asia graph, evaluated against each other, with the figures and the sources in the repository. |
-| **[bilingual-intent-chatbot](https://github.com/elsayedelmandoh/bilingual-intent-chatbot)** | Intent chatbot over a small set of service and repair questions, in the browser or the terminal with no API keys: the bundled Keras model was trained on English only, and Arabic messages are matched against the Arabic intent patterns and return the paired reply. Keeps the original review-sentiment notebooks, including a bidirectional LSTM. |
 | **[instagram-media-scraper](https://github.com/elsayedelmandoh/instagram-media-scraper)** | Scripts that pull media off Instagram: a single-reel downloader that takes a session id, and a Selenium flow that searches a handle or keyword and collects each post's images and videos. Needs your own logged-in session. |
 | **[childcare-vision-notebooks](https://github.com/elsayedelmandoh/childcare-vision-notebooks)** | Four computer-vision tasks around watching over a child: activity recognition, facial expression, clothing segmentation with a similarity pass, and child and caregiver detection with YOLOv8. The notebooks are the record; `src/childcare_vision` is the part that runs, one entry point per task. |
 | **[detection-of-denial-of-service](https://github.com/elsayedelmandoh/detection-of-denial-of-service)** | Paper on denial-of-service attacks. |
@@ -101,7 +100,7 @@ Work against other people's repositories that has not reached a pull request yet
 | **[kitab-metadata-automation #2](https://github.com/OpenITI/kitab-metadata-automation/issues/2)** | Metadata population uses conflicting text versions. |
 | **[python-arabic-reshaper #97](https://github.com/mpcabd/python-arabic-reshaper/issues/97)** | The README image links are broken. |
 
-## Services (5)
+## Services (6)
 
 | Repo | Description |
 | --- | --- |
@@ -110,6 +109,7 @@ Work against other people's repositories that has not reached a pull request yet
 | **[lord-fit](https://github.com/elsayedelmandoh/lord-fit)** | lord.fit, a subscription coaching platform for fitness trainers with three levels (platform owner, coach, client): workout plans, nutrition programs, a video library and subscription management, each coach's workspace isolated. No signup and no server. |
 | **[storefront-concierge](https://github.com/elsayedelmandoh/storefront-concierge)** | Arabic product-enquiry assistant for an online beauty store: answers from the shop's own catalog and policies, shows the source under every reply, and abstains instead of guessing. Ships twice: PyTorch with multilingual-e5-small on Gradio, and the same retrieval in the browser through Pyodide. |
 | **[viewing-desk](https://github.com/elsayedelmandoh/viewing-desk)** | Photo-aware Arabic enquiry desk for estate agencies: a buyer sends a question with a photo, the desk says in one line what the photo shows, matches the question to the agency's listings with sources, and books a viewing when one fits. Sample inventory of 25 listings. |
+| **[bilingual-intent-chatbot](https://github.com/elsayedelmandoh/bilingual-intent-chatbot)** | Intent chatbot over a small set of service and repair questions, in the browser or the terminal with no API keys: the bundled Keras model was trained on English only, and Arabic messages are matched against the Arabic intent patterns and return the paired reply. Keeps the original review-sentiment notebooks, including a bidirectional LSTM. |
 
 ## Education (30)
 
