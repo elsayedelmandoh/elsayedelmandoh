@@ -10,13 +10,13 @@ The sections are named for the plates they mirror; the first one, The Engineer, 
 
 - [The Engineer (1)](#the-engineer-1)
 - [Work (21)](#work-21)
-- [Projects (21)](#projects-21)
+- [Projects (16)](#projects-16)
 - [Services (5)](#services-5)
 - [Education (30)](#education-30)
   - [Master's deliverables (17)](#masters-deliverables-17)
-  - [Bachelor's deliverables (16)](#bachelors-deliverables-16)
+  - [Bachelor's deliverables (20)](#bachelors-deliverables-20)
 - [Certificates (11)](#certificates-11)
-- [Awards (12)](#awards-12)
+- [Awards (13)](#awards-13)
 - [Contact (4)](#contact-4)
 
 ## The Engineer (1)
@@ -52,7 +52,7 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 | **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** | Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023. |
 | **[ocr-cnn](https://github.com/elsayedelmandoh/ocr-cnn)** | Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets. |
 
-## Projects (21)
+## Projects (16)
 
 | Repo | Description |
 | --- | --- |
@@ -70,12 +70,7 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 | **[childcare-vision-notebooks](https://github.com/elsayedelmandoh/childcare-vision-notebooks)** | Four computer-vision tasks around watching over a child: activity recognition, facial expression, clothing segmentation with a similarity pass, and child and caregiver detection with YOLOv8. The notebooks are the record; `src/childcare_vision` is the part that runs, one entry point per task. |
 | **[detection-of-denial-of-service](https://github.com/elsayedelmandoh/detection-of-denial-of-service)** | Paper on denial-of-service attacks. |
 | **[qatar-events-scraper](https://github.com/elsayedelmandoh/qatar-events-scraper)** | Scraper for the Visit Qatar events calendar: 20 cards parsed into 10 unique events with venue, coordinates and dates, written to JSON and SQLite, plus a report on the four other sites. |
-| **[gemilla](https://github.com/elsayedelmandoh/gemilla)** | GemiLla is a Streamlit-based project that allows two conversational agents, Gemini and LLaMA, to engage in interactive discussions. It demonstrates the... |
 | **[medical-intent-chatbot](https://github.com/elsayedelmandoh/medical-intent-chatbot)** | Medical Q&A bot over 19 intents: a bag-of-words sentence, a three-layer PyTorch classifier, a reply from the matched intent's list, and a 0.75 confidence gate that says it does not understand instead of guessing. |
-| **[arabic-summarization-mt5](https://github.com/elsayedelmandoh/arabic-summarization-mt5)** | Fine-tuned mT5-base for Arabic abstractive summarization, run from the command line on a CPU with no GPU and no API key: a paragraph in, a short summary out, scored with ROUGE on the competition validation set (R-1 0.10, R-2 0.02, R-L 0.08). |
-| **[brazilian-e-commerce](https://github.com/elsayedelmandoh/brazilian-e-commerce)** | Predicts whether a Brazilian marketplace order ends with a satisfied customer, from the order's own numbers, with a Streamlit app on top. |
-| **[card-match-game](https://github.com/elsayedelmandoh/card-match-game)** | Card game in two builds with the same rules: the original Tkinter window and a Gradio version that runs in a browser. 36-card deck, four cards a side, Play swaps a random card from each row, three passes end it. |
-| **[personal-assistant-speech-text](https://github.com/elsayedelmandoh/personal-assistant-speech-text)** | Streamlit assistant that answers with Gemini (gemini-flash-latest, through its OpenAI-compatible endpoint), takes a spoken or typed question, and reads the reply back with pyttsx3. |
 | **[horus](https://github.com/elsayedelmandoh/horus)** `private` | Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation. |
 
 ### Open-source contributions (11 pull requests, not repositories)
@@ -141,7 +136,7 @@ Work against other people's repositories that has not reached a pull request yet
 | **[csai810-multimodal-chatbot](https://github.com/elsayedelmandoh/csai810-multimodal-chatbot)** | CSAI-810 course project: a chatbot that takes text and images together and reasons over the visual content. |
 | **[csai810-instructor-for-agentic-ai](https://github.com/elsayedelmandoh/csai810-instructor-for-agentic-ai)** | CSAI-810 course project: an AI instructor for agentic AI, built with the Groq API and Gradio. |
 
-### Bachelor's deliverables (16)
+### Bachelor's deliverables (20)
 
 | Repo | Description |
 | --- | --- |
@@ -150,7 +145,11 @@ Work against other people's repositories that has not reached a pull request yet
 | **[mindmate](https://github.com/elsayedelmandoh/mindmate)** | App that gives people somewhere private to talk a problem through with an AI chatbot. |
 | **[car-system-java](https://github.com/elsayedelmandoh/car-system-java)** | Java exercise in classes and inheritance: a car agency that rents and sells. |
 | **[library-db-system](https://github.com/elsayedelmandoh/library-db-system)** | Library database design: logical ERD, physical schema, class diagram and the SQL. |
+| **[gemilla](https://github.com/elsayedelmandoh/gemilla)** | GemiLla is a Streamlit-based project that allows two conversational agents, Gemini and LLaMA, to engage in interactive discussions. It demonstrates the... |
 | **[text-emotion-classifier](https://github.com/elsayedelmandoh/text-emotion-classifier)** | Three-way classification of short social posts into negative, neutral or positive: TF-IDF and Naive Bayes at 94% validation and 91% test, against an LSTM at 92% and 93%. |
+| **[brazilian-e-commerce](https://github.com/elsayedelmandoh/brazilian-e-commerce)** | Predicts whether a Brazilian marketplace order ends with a satisfied customer, from the order's own numbers, with a Streamlit app on top. |
+| **[card-match-game](https://github.com/elsayedelmandoh/card-match-game)** | Card game in two builds with the same rules: the original Tkinter window and a Gradio version that runs in a browser. 36-card deck, four cards a side, Play swaps a random card from each row, three passes end it. |
+| **[personal-assistant-speech-text](https://github.com/elsayedelmandoh/personal-assistant-speech-text)** | Streamlit assistant that answers with Gemini (gemini-flash-latest, through its OpenAI-compatible endpoint), takes a spoken or typed question, and reads the reply back with pyttsx3. |
 | **[traffic-lights](https://github.com/elsayedelmandoh/traffic-lights)** | Four-way traffic-light controller with pedestrian crossing, written in Assembly. |
 | **[pharmacy](https://github.com/elsayedelmandoh/pharmacy)** | Semester 3 coursework. |
 | **[attendance-management-system](https://github.com/elsayedelmandoh/attendance-management-system)** | Face-recognition attendance: faces are encoded, matched against a known set and logged to a sheet. |
@@ -177,7 +176,7 @@ Work against other people's repositories that has not reached a pull request yet
 | **[explority-data-analysis](https://github.com/elsayedelmandoh/explority-data-analysis)** | Exploratory data analysis notebooks: techniques for finding structure in a dataset. |
 | **[python](https://github.com/elsayedelmandoh/python)** | Python scripts and examples, from beginner exercises upward. |
 
-## Awards (12)
+## Awards (13)
 
 | Repo | Description |
 | --- | --- |
@@ -192,6 +191,7 @@ Work against other people's repositories that has not reached a pull request yet
 | **[smart-farming](https://github.com/elsayedelmandoh/smart-farming)** | ADC 2023 entry (project 359): zero-pesticide farming with free electricity. The repository holds the 2023 entry's proposal and README; the implementation is being built. |
 | **[detect-terrorists](https://github.com/elsayedelmandoh/detect-terrorists)** | YOLOv8x model that separates civilians from armed individuals and detects weapons. Air Defense College competition. |
 | **[military-news-sentiment](https://github.com/elsayedelmandoh/military-news-sentiment)** | The ITC 2023 proposal, plus a pipeline over public news: 126 headlines sorted into politics-only and military, scored with VADER, with a hand-labelled precision and recall check. |
+| **[arabic-summarization-mt5](https://github.com/elsayedelmandoh/arabic-summarization-mt5)** | Fine-tuned mT5-base for Arabic abstractive summarization, run from the command line on a CPU with no GPU and no API key: a paragraph in, a short summary out, scored with ROUGE on the competition validation set (R-1 0.10, R-2 0.02, R-L 0.08). |
 | **[space-food-3d-printing](https://github.com/elsayedelmandoh/space-food-3d-printing)** | "Power of 3D": a Global Sustainability Space Challenge application proposing 3D-printed food for astronauts, with a slicing and material estimate of what one printed portion would cost. |
 
 ## Contact (4)
