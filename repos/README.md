@@ -4,20 +4,28 @@ Newest first, in every section: every table and list in this file runs from the 
 
 Every repository on this account that is not a fork: 107 in total, 102 public and 5 private, grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. Repositories marked `private` are private. The eight forks on the account are not rows here and are not counted in the 107, so a new fork never changes these numbers.
 
-The sections are named for the plates they mirror. Open-source contributions has no plate of its own; it sits inside Projects as its own block, and its rows are pull requests rather than repositories, so they are not counted in the 107: one row per contribution, naming the repository, the number, what it did, and whether it is merged or open. One row in Master's deliverables, the CISC-898 project, links a private repository in the MinimalLM organisation; it is not one of this account's 107, so the repository tables hold 108 rows.
+The sections are named for the plates they mirror; the first one, The Engineer, holds the evidence behind the hero's figures, which is the site's Plate 00. Open-source contributions has no plate of its own; it sits inside Projects as its own block, and its rows are pull requests rather than repositories, so they are not counted in the 107: one row per contribution, naming the repository, the number, what it did, and whether it is merged or open. One row in Master's deliverables, the CISC-898 project, links a private repository in the MinimalLM organisation; it is not one of this account's 107, so the repository tables hold 108 rows.
 
 ## Contents
 
+- [The Engineer (1)](#the-engineer-1)
 - [Work (20)](#work-20)
 - [Projects (24)](#projects-24)
 - [Services (5)](#services-5)
 - [Education (30)](#education-30)
   - [Master's deliverables (17)](#masters-deliverables-17)
   - [Bachelor's deliverables (13)](#bachelors-deliverables-13)
-- [Certificates (13)](#certificates-13)
+- [Certificates (12)](#certificates-12)
 - [Awards (12)](#awards-12)
 - [Contact (4)](#contact-4)
 
+## The Engineer (1)
+
+The evidence behind the hero on the site: 2+ years in production, 60+ projects, 200+ students, 100+ problems solved, 50+ certificates.
+
+| Repo | Description |
+| --- | --- |
+| **[deep-ml](https://github.com/elsayedelmandoh/deep-ml)** | Python problem solving: LeetCode, HackerRank and Deep-ML solutions, with a full index in INDEX.md. |
 ## Work (20)
 
 | Repo | Description |
@@ -152,7 +160,7 @@ Work against other people's repositories that has not reached a pull request yet
 | **[chatbot](https://github.com/elsayedelmandoh/chatbot)** | Semester 6 NLP coursework. |
 | **[rio-game](https://github.com/elsayedelmandoh/rio-game)** | Small Python game with a bot opponent. |
 | **[arduino-menu](https://github.com/elsayedelmandoh/arduino-menu)** | Arduino menu on a screen, scrolled and set with a rotary encoder. |
-## Certificates (13)
+## Certificates (12)
 
 | Repo | Description |
 | --- | --- |
@@ -160,7 +168,6 @@ Work against other people's repositories that has not reached a pull request yet
 | **[python-crash-course](https://github.com/elsayedelmandoh/python-crash-course)** | Hands-On, Project-Based Introduction to Programming by Eric Matthes. |
 | **[python-for-data-science-ai-development](https://github.com/elsayedelmandoh/python-for-data-science-ai-development)** | Python for Data Science, AI & Development on Coursera. |
 | **[aws-ml-coding](https://github.com/elsayedelmandoh/aws-ml-coding)** | Course work from an AWS machine-learning program, kept as notebooks: three modules, the module labs, a linear-regression lab, and a Python-for-AI set. |
-| **[deep-ml](https://github.com/elsayedelmandoh/deep-ml)** | Python problem solving: LeetCode, HackerRank and Deep-ML solutions, with a full index in INDEX.md. |
 | **[natural-language-processing](https://github.com/elsayedelmandoh/natural-language-processing)** | NLP notebooks in Python, from the basics to advanced text processing. |
 | **[unsupervised-machine-learning](https://github.com/elsayedelmandoh/unsupervised-machine-learning)** | Unsupervised-learning notebooks: k-means, PCA and t-SNE. |
 | **[artificial-neural-networks](https://github.com/elsayedelmandoh/artificial-neural-networks)** | Neural networks built three ways: from scratch in NumPy, in TensorFlow and in PyTorch. |
