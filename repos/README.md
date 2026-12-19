@@ -8,14 +8,41 @@ Two sections mirror plates that hold no repository of their own: Coursework and 
 
 ## Contents
 
+- [Work (20)](#work-20)
 - [Projects (24)](#projects-24)
 - [Client work (5)](#client-work-5)
-- [Work (20)](#work-20)
-- [Competition entries (12)](#competition-entries-12)
 - [Master's deliverables (17)](#masters-deliverables-17)
 - [Bachelor's deliverables (13)](#bachelors-deliverables-13)
 - [Coursework and practice (13)](#coursework-and-practice-13)
+- [Competition entries (12)](#competition-entries-12)
 - [Workspace and profile (4)](#workspace-and-profile-4)
+
+## Work (20)
+
+Mirrors Plate 02, Work on the site.
+
+| Repo | Description |
+| --- | --- |
+| **[imssg-head-of-artificial-intelligence](https://github.com/elsayedelmandoh/imssg-head-of-artificial-intelligence)** | Classroom material from the AI programme I ran as Head of AI at International Modern School Sayed Galal, 2024-2025. |
+| **[evaluating-language-models-for-harmful-prompt-detection](https://github.com/elsayedelmandoh/evaluating-language-models-for-harmful-prompt-detection)** | Compares Gemini 1.5 Flash and Claude 3 Sonnet on detecting harmful prompts, with LangChain and prompt engineering. |
+| **[skin-cancer-mnist](https://github.com/elsayedelmandoh/skin-cancer-mnist)** | Developed a skin cancer detection model using the VGG16 architecture and the MNIST dataset of skin cancer images. The project involved data preparation,... |
+| **[semantic-search-lsi-labse](https://github.com/elsayedelmandoh/semantic-search-lsi-labse)** | Semantic search over movie plots with LSI and LaBSE, 87% MAP. Built during a Widebot NLP programme. |
+| **[ubuntu-automated-customer-service](https://github.com/elsayedelmandoh/ubuntu-automated-customer-service)** | Developed a Transformer-based model and fine-tuned GPT-2 for building an automated customer service chatbot using the Ubuntu Dialogue Corpus. The... |
+| **[devices-price-classification-system-using-python](https://github.com/elsayedelmandoh/devices-price-classification-system-using-python)** | Developed a Devices Price Classification System utilizing a pipeline that incorporates StandardScaler, SelectFromModel, and RandomForestClassifier,... |
+| **[sentiment-analysis-amazon-reviews-lstm](https://github.com/elsayedelmandoh/sentiment-analysis-amazon-reviews-lstm)** | Developed sentiment analysis to classify Amazon reviews into positive or negative. Utilized NLTK for text preprocessing, TF-IDF for feature extraction,... |
+| **[medical-image-analysis-with-vgg16-resnet-cnn](https://github.com/elsayedelmandoh/medical-image-analysis-with-vgg16-resnet-cnn)** | Developed multi-models to analyze X-ray images for detecting diseases or abnormalities. Utilized VGG16 with a training accuracy of 74% and a test accuracy... |
+| **[code-evaluator](https://github.com/elsayedelmandoh/code-evaluator)** | Streamlit app that reviews submitted code for task alignment, modularity and efficiency, and flags AI-generated solutions. |
+| **[ai-generated-blog-generator](https://github.com/elsayedelmandoh/ai-generated-blog-generator)** | Streamlit app that writes a blog post from a title using a text model and a matching image model. |
+| **[recognition-id-eru](https://github.com/elsayedelmandoh/recognition-id-eru)** | Streamlit app that reads a university ID card with Tesseract OCR and returns the student's details as a table. |
+| **[dashboard-electropi](https://github.com/elsayedelmandoh/dashboard-electropi)** | Streamlit dashboards over an organisation's platform data: activity, subscriptions, course completion, capstone evaluation and grants. |
+| **[market-segmentation-with-a-dense-neural-network](https://github.com/elsayedelmandoh/market-segmentation-with-a-dense-neural-network)** | Developed a neural network with 4 Dense layers for market segmentation using customer data. The model achieved a mean absolute error of 2.8181 on training... |
+| **[twitter-disaster-classifier](https://github.com/elsayedelmandoh/twitter-disaster-classifier)** | Developed a sentiment analysis pipeline to classify disaster tweets. Utilized NLTK for preprocessing, and fine-tuned the TF-IDF vectorizer and Naive Bayes... |
+| **[customer-segmentation](https://github.com/elsayedelmandoh/customer-segmentation)** | Developed a K-means clustering model for customer segmentation and personalization in an e-commerce context. Utilized PCA for dimensionality reduction and... |
+| **[automated-ml](https://github.com/elsayedelmandoh/automated-ml)** | AutoML platform covering the whole model lifecycle for classification and regression, no code required. |
+| **[airbnb-listing-eda](https://github.com/elsayedelmandoh/airbnb-listing-eda)** | Performed an exploratory data analysis on the Airbnb listings dataset for Amsterdam, revealing that the highest average prices were recorded in 2023, while... |
+| **[automated-eda](https://github.com/elsayedelmandoh/automated-eda)** | AutoEDA platform that runs the full exploratory analysis lifecycle, from data acquisition to visualisation. |
+| **[tic-tac-toc](https://github.com/elsayedelmandoh/tic-tac-toc)** | Tic-tac-toe on a 3x3 board, three in a row to win. |
+| **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** | Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023. |
 
 ## Projects (24)
 
@@ -89,52 +116,6 @@ Mirrors Plate 04, Services on the site.
 | **[storefront-concierge](https://github.com/elsayedelmandoh/storefront-concierge)** | Arabic product-enquiry assistant for an online beauty store: answers from the shop's own catalog and policies, shows the source under every reply, and abstains instead of guessing. Ships twice: PyTorch with multilingual-e5-small on Gradio, and the same retrieval in the browser through Pyodide. |
 | **[viewing-desk](https://github.com/elsayedelmandoh/viewing-desk)** | Photo-aware Arabic enquiry desk for estate agencies: a buyer sends a question with a photo, the desk says in one line what the photo shows, matches the question to the agency's listings with sources, and books a viewing when one fits. Sample inventory of 25 listings. |
 
-## Work (20)
-
-Mirrors Plate 02, Work on the site.
-
-| Repo | Description |
-| --- | --- |
-| **[imssg-head-of-artificial-intelligence](https://github.com/elsayedelmandoh/imssg-head-of-artificial-intelligence)** | Classroom material from the AI programme I ran as Head of AI at International Modern School Sayed Galal, 2024-2025. |
-| **[evaluating-language-models-for-harmful-prompt-detection](https://github.com/elsayedelmandoh/evaluating-language-models-for-harmful-prompt-detection)** | Compares Gemini 1.5 Flash and Claude 3 Sonnet on detecting harmful prompts, with LangChain and prompt engineering. |
-| **[skin-cancer-mnist](https://github.com/elsayedelmandoh/skin-cancer-mnist)** | Developed a skin cancer detection model using the VGG16 architecture and the MNIST dataset of skin cancer images. The project involved data preparation,... |
-| **[semantic-search-lsi-labse](https://github.com/elsayedelmandoh/semantic-search-lsi-labse)** | Semantic search over movie plots with LSI and LaBSE, 87% MAP. Built during a Widebot NLP programme. |
-| **[ubuntu-automated-customer-service](https://github.com/elsayedelmandoh/ubuntu-automated-customer-service)** | Developed a Transformer-based model and fine-tuned GPT-2 for building an automated customer service chatbot using the Ubuntu Dialogue Corpus. The... |
-| **[devices-price-classification-system-using-python](https://github.com/elsayedelmandoh/devices-price-classification-system-using-python)** | Developed a Devices Price Classification System utilizing a pipeline that incorporates StandardScaler, SelectFromModel, and RandomForestClassifier,... |
-| **[sentiment-analysis-amazon-reviews-lstm](https://github.com/elsayedelmandoh/sentiment-analysis-amazon-reviews-lstm)** | Developed sentiment analysis to classify Amazon reviews into positive or negative. Utilized NLTK for text preprocessing, TF-IDF for feature extraction,... |
-| **[medical-image-analysis-with-vgg16-resnet-cnn](https://github.com/elsayedelmandoh/medical-image-analysis-with-vgg16-resnet-cnn)** | Developed multi-models to analyze X-ray images for detecting diseases or abnormalities. Utilized VGG16 with a training accuracy of 74% and a test accuracy... |
-| **[code-evaluator](https://github.com/elsayedelmandoh/code-evaluator)** | Streamlit app that reviews submitted code for task alignment, modularity and efficiency, and flags AI-generated solutions. |
-| **[ai-generated-blog-generator](https://github.com/elsayedelmandoh/ai-generated-blog-generator)** | Streamlit app that writes a blog post from a title using a text model and a matching image model. |
-| **[recognition-id-eru](https://github.com/elsayedelmandoh/recognition-id-eru)** | Streamlit app that reads a university ID card with Tesseract OCR and returns the student's details as a table. |
-| **[dashboard-electropi](https://github.com/elsayedelmandoh/dashboard-electropi)** | Streamlit dashboards over an organisation's platform data: activity, subscriptions, course completion, capstone evaluation and grants. |
-| **[market-segmentation-with-a-dense-neural-network](https://github.com/elsayedelmandoh/market-segmentation-with-a-dense-neural-network)** | Developed a neural network with 4 Dense layers for market segmentation using customer data. The model achieved a mean absolute error of 2.8181 on training... |
-| **[twitter-disaster-classifier](https://github.com/elsayedelmandoh/twitter-disaster-classifier)** | Developed a sentiment analysis pipeline to classify disaster tweets. Utilized NLTK for preprocessing, and fine-tuned the TF-IDF vectorizer and Naive Bayes... |
-| **[customer-segmentation](https://github.com/elsayedelmandoh/customer-segmentation)** | Developed a K-means clustering model for customer segmentation and personalization in an e-commerce context. Utilized PCA for dimensionality reduction and... |
-| **[automated-ml](https://github.com/elsayedelmandoh/automated-ml)** | AutoML platform covering the whole model lifecycle for classification and regression, no code required. |
-| **[airbnb-listing-eda](https://github.com/elsayedelmandoh/airbnb-listing-eda)** | Performed an exploratory data analysis on the Airbnb listings dataset for Amsterdam, revealing that the highest average prices were recorded in 2023, while... |
-| **[automated-eda](https://github.com/elsayedelmandoh/automated-eda)** | AutoEDA platform that runs the full exploratory analysis lifecycle, from data acquisition to visualisation. |
-| **[tic-tac-toc](https://github.com/elsayedelmandoh/tic-tac-toc)** | Tic-tac-toe on a 3x3 board, three in a row to win. |
-| **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** | Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023. |
-
-## Competition entries (12)
-
-Mirrors Plate 07, Awards on the site.
-
-| Repo | Description |
-| --- | --- |
-| **[kaggle-disaster-tweets-distilbert](https://github.com/elsayedelmandoh/kaggle-disaster-tweets-distilbert)** | Kaggle Disaster Tweets (nlp-getting-started): TF-IDF baseline and a fine-tuned DistilBERT, public leaderboard 0.83634, rank 203 of about 818 teams. |
-| **[laser-targeting-robot](https://github.com/elsayedelmandoh/laser-targeting-robot)** | Record of entry R07, AI-Laser Weapon, for Change Makers 2023 from Egyptian Russian University: what the entry was for and the competition it was submitted to. No design material in the repository. |
-| **[medgenius-diagnosis-assistant](https://github.com/elsayedelmandoh/medgenius-diagnosis-assistant)** | AI healthcare platform for faster diagnosis and remote consultation. 16th UGRF Competition. |
-| **[orchestrate-hackerrank](https://github.com/elsayedelmandoh/orchestrate-hackerrank)** | HackerRank Orchestrate December 2026 entry: a campaign budget agent that splits each client's remaining ad budget across 30 campaigns, with its evaluator, reports and the three submission files, plus the five archived practice editions. |
-| **[planetx-nasa26](https://github.com/elsayedelmandoh/planetx-nasa26)** | Web tool that blinks SPHEREx sky images over time, built for the 2026 NASA Space Apps Challenge. |
-| **[spaceeye-geoai](https://github.com/elsayedelmandoh/spaceeye-geoai)** | Ranks 12 coded R7 compounds for an inspection committee from free satellite data, with a Streamlit dashboard and a hybrid RAG chatbot. |
-| **[ammit-agent-sentinel](https://github.com/elsayedelmandoh/ammit-agent-sentinel)** | The written design of an ITC 2026 entry, plus the sentinel protocol built and measured: 5 of 5 injections caught at the first reasoning step, 3 killed automatically, 0 of the 5 clean documents flagged. |
-| **[egyptian-dialect-asr-paper](https://github.com/elsayedelmandoh/egyptian-dialect-asr-paper)** | Entry abstract for the 8th Military Technical College competition (AIC-2) on Arabic speech recognition for the Egyptian dialect in noisy, overlapping audio. The abstract and the competition's own forms are kept, beside a separate implementation: Whisper tiny adapted on the MGB-3 Egyptian Arabic mirror, scored on clean, noise and overlap conditions. |
-| **[smart-farming](https://github.com/elsayedelmandoh/smart-farming)** | ADC 2023 entry (project 359): zero-pesticide farming with free electricity. The repository holds the 2023 entry's proposal and README; the implementation is being built. |
-| **[detect-terrorists](https://github.com/elsayedelmandoh/detect-terrorists)** | YOLOv8x model that separates civilians from armed individuals and detects weapons. Air Defense College competition. |
-| **[military-news-sentiment](https://github.com/elsayedelmandoh/military-news-sentiment)** | The ITC 2023 proposal, plus a pipeline over public news: 126 headlines sorted into politics-only and military, scored with VADER, with a hand-labelled precision and recall check. |
-| **[space-food-3d-printing](https://github.com/elsayedelmandoh/space-food-3d-printing)** | "Power of 3D": a Global Sustainability Space Challenge application proposing 3D-printed food for astronauts, with a slicing and material estimate of what one printed portion would cost. |
-
 ## Master's deliverables (17)
 
 Mirrors Plate 05, Education, the master's entries on the site.
@@ -198,6 +179,25 @@ Mirrors Plate 06, Certificates on the site.
 | **[supervised-machine-learning](https://github.com/elsayedelmandoh/supervised-machine-learning)** | Supervised-learning notebooks, classification and regression, with PyCaret examples. |
 | **[explority-data-analysis](https://github.com/elsayedelmandoh/explority-data-analysis)** | Exploratory data analysis notebooks: techniques for finding structure in a dataset. |
 | **[python](https://github.com/elsayedelmandoh/python)** | Python scripts and examples, from beginner exercises upward. |
+
+## Competition entries (12)
+
+Mirrors Plate 07, Awards on the site.
+
+| Repo | Description |
+| --- | --- |
+| **[kaggle-disaster-tweets-distilbert](https://github.com/elsayedelmandoh/kaggle-disaster-tweets-distilbert)** | Kaggle Disaster Tweets (nlp-getting-started): TF-IDF baseline and a fine-tuned DistilBERT, public leaderboard 0.83634, rank 203 of about 818 teams. |
+| **[laser-targeting-robot](https://github.com/elsayedelmandoh/laser-targeting-robot)** | Record of entry R07, AI-Laser Weapon, for Change Makers 2023 from Egyptian Russian University: what the entry was for and the competition it was submitted to. No design material in the repository. |
+| **[medgenius-diagnosis-assistant](https://github.com/elsayedelmandoh/medgenius-diagnosis-assistant)** | AI healthcare platform for faster diagnosis and remote consultation. 16th UGRF Competition. |
+| **[orchestrate-hackerrank](https://github.com/elsayedelmandoh/orchestrate-hackerrank)** | HackerRank Orchestrate December 2026 entry: a campaign budget agent that splits each client's remaining ad budget across 30 campaigns, with its evaluator, reports and the three submission files, plus the five archived practice editions. |
+| **[planetx-nasa26](https://github.com/elsayedelmandoh/planetx-nasa26)** | Web tool that blinks SPHEREx sky images over time, built for the 2026 NASA Space Apps Challenge. |
+| **[spaceeye-geoai](https://github.com/elsayedelmandoh/spaceeye-geoai)** | Ranks 12 coded R7 compounds for an inspection committee from free satellite data, with a Streamlit dashboard and a hybrid RAG chatbot. |
+| **[ammit-agent-sentinel](https://github.com/elsayedelmandoh/ammit-agent-sentinel)** | The written design of an ITC 2026 entry, plus the sentinel protocol built and measured: 5 of 5 injections caught at the first reasoning step, 3 killed automatically, 0 of the 5 clean documents flagged. |
+| **[egyptian-dialect-asr-paper](https://github.com/elsayedelmandoh/egyptian-dialect-asr-paper)** | Entry abstract for the 8th Military Technical College competition (AIC-2) on Arabic speech recognition for the Egyptian dialect in noisy, overlapping audio. The abstract and the competition's own forms are kept, beside a separate implementation: Whisper tiny adapted on the MGB-3 Egyptian Arabic mirror, scored on clean, noise and overlap conditions. |
+| **[smart-farming](https://github.com/elsayedelmandoh/smart-farming)** | ADC 2023 entry (project 359): zero-pesticide farming with free electricity. The repository holds the 2023 entry's proposal and README; the implementation is being built. |
+| **[detect-terrorists](https://github.com/elsayedelmandoh/detect-terrorists)** | YOLOv8x model that separates civilians from armed individuals and detects weapons. Air Defense College competition. |
+| **[military-news-sentiment](https://github.com/elsayedelmandoh/military-news-sentiment)** | The ITC 2023 proposal, plus a pipeline over public news: 126 headlines sorted into politics-only and military, scored with VADER, with a hand-labelled precision and recall check. |
+| **[space-food-3d-printing](https://github.com/elsayedelmandoh/space-food-3d-printing)** | "Power of 3D": a Global Sustainability Space Challenge application proposing 3D-printed food for astronauts, with a slicing and material estimate of what one printed portion would cost. |
 
 ## Workspace and profile (4)
 
