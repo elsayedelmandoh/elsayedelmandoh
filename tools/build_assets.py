@@ -171,35 +171,35 @@ CARDS = {
     ),
     "russ": (
         "russ",
-        "russ-rag-based-tutor-for-specific-subjects-genai-queens",
+        "csai810-russ-rag-tutor",
         "private offline rag tutor over course pdfs. citation-backed answers, zero cloud leakage. built for "
         "queen's.",
         ["langchain", "chromadb", "hf embeddings"],
     ),
     "atari": (
-        "atari-rl-benchmarking",
-        "atari-rl-benchmarking",
+        "Atari-RL-Benchmarking",
+        "cisc856-atari-rl-benchmarking",
         "dqn, ppo and a custom discretesac on pong, breakout, space invaders. reproducible pipeline, "
         "tensorboard, mp4 playback.",
         ["pytorch", "gymnasium", "sb3"],
     ),
     "cloud-chatbot": (
         "cloud chatbot",
-        "cloud-conversational-chatbot",
+        "cisc886-cloud-conversational-chatbot",
         "tinyllama 1.1b fine-tuned with qlora (4-bit) on aws. spark on emr, served with ollama on ec2, "
         "openwebui coding assistant.",
         ["aws", "qlora", "spark", "ollama"],
     ),
     "speech": (
         "speech emotion",
-        "lightweight-speech-emotion-recognition-on-open-datasets",
+        "cisc867-lightweight-speech-emotion-recognition",
         "6-class ser on ravdess. 1d cnn on log-mel (~150k params, <1ms cpu inference) vs mfcc+svm, "
         "speaker-disjoint evaluation.",
         ["pytorch", "librosa", "scikit-learn"],
     ),
     "sentiment": (
-        "sentiment-sleuth",
-        "sentiment-sleuth",
+        "Sentiment-Sleuth",
+        "csai801-sentiment-sleuth",
         "traditional ml sentiment pipeline. sgd champion: acc 0.8903, f1 0.8902. live hugging face demo.",
         ["sgd", "tf-idf", "nltk"],
     ),
