@@ -11,11 +11,11 @@ The sections are named for the plates they mirror; the first one, The Engineer, 
 - [The Engineer (1)](#the-engineer-1)
 - [Work (21)](#work-21)
 - [Projects (14)](#projects-14)
-- [Services (6)](#services-6)
+- [Services (7)](#services-7)
 - [Education (30)](#education-30)
   - [Master's deliverables (17)](#masters-deliverables-17)
   - [Bachelor's deliverables (20)](#bachelors-deliverables-20)
-- [Certificates (11)](#certificates-11)
+- [Certificates (10)](#certificates-10)
 - [Awards (14)](#awards-14)
 - [Contact (4)](#contact-4)
 
@@ -100,7 +100,7 @@ Work against other people's repositories that has not reached a pull request yet
 | **[kitab-metadata-automation #2](https://github.com/OpenITI/kitab-metadata-automation/issues/2)** | Metadata population uses conflicting text versions. |
 | **[python-arabic-reshaper #97](https://github.com/mpcabd/python-arabic-reshaper/issues/97)** | The README image links are broken. |
 
-## Services (6)
+## Services (7)
 
 | Repo | Description |
 | --- | --- |
@@ -109,6 +109,7 @@ Work against other people's repositories that has not reached a pull request yet
 | **[lord-fit](https://github.com/elsayedelmandoh/lord-fit)** | lord.fit, a subscription coaching platform for fitness trainers with three levels (platform owner, coach, client): workout plans, nutrition programs, a video library and subscription management, each coach's workspace isolated. No signup and no server. |
 | **[storefront-concierge](https://github.com/elsayedelmandoh/storefront-concierge)** | Arabic product-enquiry assistant for an online beauty store: answers from the shop's own catalog and policies, shows the source under every reply, and abstains instead of guessing. Ships twice: PyTorch with multilingual-e5-small on Gradio, and the same retrieval in the browser through Pyodide. |
 | **[viewing-desk](https://github.com/elsayedelmandoh/viewing-desk)** | Photo-aware Arabic enquiry desk for estate agencies: a buyer sends a question with a photo, the desk says in one line what the photo shows, matches the question to the agency's listings with sources, and books a viewing when one fits. Sample inventory of 25 listings. |
+| **[python-crash-course](https://github.com/elsayedelmandoh/python-crash-course)** | Hands-On, Project-Based Introduction to Programming by Eric Matthes. |
 | **[bilingual-intent-chatbot](https://github.com/elsayedelmandoh/bilingual-intent-chatbot)** | Intent chatbot over a small set of service and repair questions, in the browser or the terminal with no API keys: the bundled Keras model was trained on English only, and Arabic messages are matched against the Arabic intent patterns and return the paired reply. Keeps the original review-sentiment notebooks, including a bidirectional LSTM. |
 
 ## Education (30)
@@ -159,11 +160,10 @@ Work against other people's repositories that has not reached a pull request yet
 | **[rio-game](https://github.com/elsayedelmandoh/rio-game)** | Small Python game with a bot opponent. |
 | **[arduino-menu](https://github.com/elsayedelmandoh/arduino-menu)** | Arduino menu on a screen, scrolled and set with a rotary encoder. |
 | **[esp8266-wifi-rover](https://github.com/elsayedelmandoh/esp8266-wifi-rover)** | Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack. |
-## Certificates (11)
+## Certificates (10)
 
 | Repo | Description |
 | --- | --- |
-| **[python-crash-course](https://github.com/elsayedelmandoh/python-crash-course)** | Hands-On, Project-Based Introduction to Programming by Eric Matthes. |
 | **[python-for-data-science-ai-development](https://github.com/elsayedelmandoh/python-for-data-science-ai-development)** | Python for Data Science, AI & Development on Coursera. |
 | **[aws-ml-coding](https://github.com/elsayedelmandoh/aws-ml-coding)** | Course work from an AWS machine-learning program, kept as notebooks: three modules, the module labs, a linear-regression lab, and a Python-for-AI set. |
 | **[natural-language-processing](https://github.com/elsayedelmandoh/natural-language-processing)** | NLP notebooks in Python, from the basics to advanced text processing. |
