@@ -25,7 +25,7 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 
 | Repo | Description |
 | --- | --- |
-| **[deep-ml](https://github.com/elsayedelmandoh/deep-ml)** | Python problem solving: LeetCode, HackerRank and Deep-ML solutions, with a full index in INDEX.md. |
+| **[deep-ml](https://github.com/elsayedelmandoh/deep-ml)** | Python problem solving: 189 solutions across LeetCode (93), HackerRank (81) and Deep-ML (15), with a full index in INDEX.md. |
 ## Work (21)
 
 | Repo | Description |
