@@ -16,12 +16,12 @@ text{font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif}
 <rect x=".5" y=".5" width="1199" height="145" rx="12" class="card"/>
 <text x="28" y="34" font-size="14" class="mu m">Top languages</text>
 <clipPath id="bc"><rect x="28" y="48" width="1144" height="14" rx="7"/></clipPath><g clip-path="url(#bc)">
-<rect x="28.00" y="48" width="683.63" height="14" fill="#3572A5"/>
-<rect x="711.63" y="48" width="317.12" height="14" fill="#e34c26"/>
-<rect x="1028.75" y="48" width="52.29" height="14" fill="#3178c6"/>
-<rect x="1081.05" y="48" width="51.64" height="14" fill="#f1e05a"/>
-<rect x="1132.68" y="48" width="29.50" height="14" fill="#663399"/>
-<rect x="1162.18" y="48" width="9.82" height="14" fill="#8b949e"/>
+<rect x="28.00" y="48" width="684.14" height="14" fill="#3572A5"/>
+<rect x="712.14" y="48" width="316.77" height="14" fill="#e34c26"/>
+<rect x="1028.91" y="48" width="52.24" height="14" fill="#3178c6"/>
+<rect x="1081.15" y="48" width="51.58" height="14" fill="#f1e05a"/>
+<rect x="1132.73" y="48" width="29.47" height="14" fill="#663399"/>
+<rect x="1162.20" y="48" width="9.80" height="14" fill="#8b949e"/>
 </g>
 <circle cx="33" cy="92" r="5" fill="#3572A5"/>
 <text x="46" y="96" font-size="14" class="tx">Python 59.8%</text>
