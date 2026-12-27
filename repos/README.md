@@ -6,16 +6,6 @@ Every repository on this account that is not a fork: 108 in total, 102 public an
 
 Every row carries a Type with five values: Project, Coursework, Fork, Profile or Idea. Notes and learning rows are Coursework, client deliveries are Project, forks and open pull requests are Fork, and merged pull requests are Project. By Type: 97 Project, 14 Coursework, 9 Fork, 3 Idea and 1 Profile. The hero figure of 97 projects is the 91 repository rows typed Project plus the 6 merged pull requests.
 
-## Numbers on the site
-
-Every figure in the hero strip on the site, and the line it is counted from, so anyone can check it against the tables below:
-
-- **97 projects** = the 91 repository rows typed Project plus the 6 merged pull requests. It is every Project row in this file, and it is not the 108 repositories.
-- **230 students taught AI** = 200 at IMSSG as Head of AI, 2024-2025, plus 30 at Huawei ICT Academy, Dec 2022 - Feb 2023.
-- **259 problems solved** = 117 LeetCode + 102 HackerRank + 40 Deep-ML, the three accounts summed.
-- **52 certificates** = the 52 certificate entries in Plate 06 of index.html, counted from its 52 `edu__row` rows. The plate holds 56 image files, because a few certificates run to more than one page.
-- **2+ years** = his own figure for time in production, not counted from this file.
-
 ## Contents
 
 - [The Engineer · 1](#the-engineer-1-coursework)
@@ -34,6 +24,14 @@ Every figure in the hero strip on the site, and the line it is counted from, so 
 - [Contact · 4](#contact-1-project--2-ideas--1-profile)
 
 ## The Engineer (1 coursework)
+
+**Numbers on the site.** Every figure in the hero strip, with the line it is counted from:
+
+- **97 projects** = the 91 repository rows typed Project in this file plus the 6 rows under [Open-source contributions, merged](#open-source-contributions-merged-6-projects). That is every Project row here, and it is not the 108 repositories.
+- **230 students taught AI** = 200 at IMSSG as Head of AI, 2024-2025, plus 30 at Huawei ICT Academy, Dec 2022 - Feb 2023; both numbers sit on that line of the strip.
+- **259 problems solved** = 117 on [LeetCode](https://leetcode.com/u/elsayedelmandoh7/) plus 102 on [HackerRank](https://www.hackerrank.com/profile/elsayedelmandoh7) plus 40 on [Deep-ML](https://github.com/elsayedelmandoh/deep-ml).
+- **52 certificates** = the 52 certificate rows in Plate 06 of index.html: 52 entries and 56 image files, because a few certificates run to more than one page.
+- **2+ years** = his own figure for time in production, not counted from this file.
 
 The evidence behind the hero on the site: 2+ years in production, 97 projects, 230 students, 259 problems solved, 52 certificates.
 
