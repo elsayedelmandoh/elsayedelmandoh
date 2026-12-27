@@ -4,7 +4,17 @@ Newest first, in every section: every table and list in this file runs from the 
 
 Every repository on this account that is not a fork: 108 in total, 102 public and 6 private, grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. The eight forks on the account are not rows here and are not counted. One row, minimal-lm, links a private repository in the MinimalLM organisation; it carries the badge `private organisation` and is outside the repository count, so the tables hold 124 rows: 108 repositories, 11 pull requests, 4 open-source todos and that one organisation repository.
 
-Every row carries a Type with five values: Project, Coursework, Fork, Profile or Idea. Notes and learning rows are Coursework, client deliveries are Project, forks and open pull requests are Fork, and merged pull requests are Project. By Type: 97 Project, 14 Coursework, 9 Fork, 3 Idea and 1 Profile. The hero figure of 91 projects is the repository rows typed Project; the 6 merged pull requests are typed Project but are not repositories.
+Every row carries a Type with five values: Project, Coursework, Fork, Profile or Idea. Notes and learning rows are Coursework, client deliveries are Project, forks and open pull requests are Fork, and merged pull requests are Project. By Type: 97 Project, 14 Coursework, 9 Fork, 3 Idea and 1 Profile. The hero figure of 97 projects is the 91 repository rows typed Project plus the 6 merged pull requests.
+
+## Numbers on the site
+
+Every figure in the hero strip on the site, and the line it is counted from, so anyone can check it against the tables below:
+
+- **97 projects** = the 91 repository rows typed Project plus the 6 merged pull requests. It is every Project row in this file, and it is not the 108 repositories.
+- **230 students taught AI** = 200 at IMSSG as Head of AI, 2024-2025, plus 30 at Huawei ICT Academy, Dec 2022 - Feb 2023.
+- **259 problems solved** = 117 LeetCode + 102 HackerRank + 40 Deep-ML, the three accounts summed.
+- **52 certificates** = the 52 certificate entries in Plate 06 of index.html, counted from its 52 `edu__row` rows. The plate holds 56 image files, because a few certificates run to more than one page.
+- **2+ years** = his own figure for time in production, not counted from this file.
 
 ## Contents
 
@@ -25,7 +35,7 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
 
 ## The Engineer (1 coursework)
 
-The evidence behind the hero on the site: 2+ years in production, 91 projects, 230+ students, 259 problems solved, 50+ certificates.
+The evidence behind the hero on the site: 2+ years in production, 97 projects, 230 students, 259 problems solved, 52 certificates.
 
 | Repo | Type | Description |
 | --- | --- | --- |
