@@ -6,9 +6,9 @@ Every repository on this account that is not a fork: 107 in total, 102 public an
 
 The sections are named for the plates they mirror; the first one, The Engineer, holds the evidence behind the hero's figures, which is the site's Plate 00. Open-source contributions has no plate of its own; it sits inside Projects as its own block, and its rows are pull requests rather than repositories, so they are not counted in the 107: one row per contribution, naming the repository, the number, what it did, and whether it is merged or open. One row in Master's deliverables, the CISC-898 project, links a private repository in the MinimalLM organisation; it is not one of this account's 107, so the repository tables hold 107 rows.
 
-Every row carries a Type: Project, Coursework, Fork, Profile, or Idea. The hero figure of 60+ projects counts the rows typed Project across all sections of this file, not only the cards shown on the Projects plate.
+Every row carries a Type: Project, Coursework, Fork, Profile, or Idea. The hero figure of 60+ projects counts the repository rows typed Project across all sections of this file, not only the cards shown on the Projects plate; a merged pull request is typed Project in the contributions block but is not a repository, so it is not part of that figure.
 
-By Type, counted from the tables in this file: **89 Project**, 14 Coursework, 15 Fork, 3 Idea, 1 Profile, which is 122 rows in all (107 repository rows, 11 pull-request rows and 4 open-source todo rows). The 89 is the figure the site's Activity card shows for projects.
+By Type, counted from the tables in this file: **95 Project**, 14 Coursework, 9 Fork, 3 Idea, 1 Profile, which is 122 rows in all (107 repository rows, 11 pull-request rows and 4 open-source todo rows). Of the 95 Project rows, 6 are merged pull requests against other people's repositories; the 89 repository rows typed Project are the ones the site's Activity card counts.
 
 ## Contents
 
@@ -81,27 +81,34 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 | **[smart-farming](https://github.com/elsayedelmandoh/smart-farming)** | Project | ADC 2023 entry (project 359): pest detection and laser aiming for the smart-farming entry, a nine-class insect classifier and camera-to-head geometry with measured results (0.678 accuracy and 0.661 macro-F1 on 230 held-out photos, 0.926 pest-versus-non-target AUC, 2.82 mm rms aim error at 0.62 m, 236 targets per minute). Stack: Python, PyTorch (frozen ResNet-18), scikit-learn, numpy, Gradio. |
 | **[elevenone](https://github.com/elsayedelmandoh/elevenone)** `private` | Idea | Working record for the Eleven One brand as it stood on 12 December 2026: the decisions and the checks behind them, the questions still open, and the logo and palette artwork the identity was chosen from. Not a finished brand book. |
 
-### Open-source contributions (11 pull requests, not repositories)
+### Open-source contributions (17 rows: 6 merged, 5 open, 4 todo, not repositories)
 
-Mirrors the contribution cards on Plate 03, Projects. Pull requests against other people's repositories: one row per contribution, not repositories, so they are not counted in the 107.
+Mirrors the contribution cards on Plate 03, Projects. Pull requests and issues against other people's repositories: one row per contribution, not repositories, so they are not counted in the 107. They are grouped by where each one stands.
+
+#### Merged (6)
+
+| Repo | Type | Description |
+| --- | --- | --- |
+| **[openhalal #107](https://github.com/sTUNTOW/openhalal/pull/107)** | Project | Arabic: find E471 written noun first and transliterated (issue #104). Merged 2026-12-16. |
+| **[ofinTech-Desk #140](https://github.com/OfinTech/ofinTech-Desk/pull/140)** | Project | Arabic is folded once, so a word is found however it was written (#105). Merged 2026-12-13. |
+| **[openhalal #64](https://github.com/sTUNTOW/openhalal/pull/64)** | Project | Arabic: stop false alarms on "contains no pork" and "alcohol-free" (#46). Merged 2026-12-13. |
+| **[shamy-arabic-nlp #476](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/476)** | Project | Spell six everyday words with lexicon entries (#353). Merged 2026-12-13. |
+| **[shamy-arqam #8](https://github.com/omarelshamy25x/shamy-arqam/pull/8)** | Project | Add find_digits() and build digit_style() on it (#3). Merged 2026-12-13. |
+| **[shamy-arabic-nlp #474](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/474)** | Project | Spell six everyday Egyptian words with lexicon entries (#404). Merged 2026-12-13. |
+
+#### Open (5)
 
 | Repo | Type | Description |
 | --- | --- | --- |
 | **[mishkal #75](https://github.com/linuxscout/mishkal/pull/75)** | Fork | Document the Flask web interface so the README's run instructions work, and log inside the web directory when the configured path is missing (issue #66). Open. |
-| **[openhalal #107](https://github.com/sTUNTOW/openhalal/pull/107)** | Fork | Arabic: find E471 written noun first and transliterated (issue #104). Merged 2026-12-16. |
-| **[ofinTech-Desk #140](https://github.com/OfinTech/ofinTech-Desk/pull/140)** | Fork | Arabic is folded once, so a word is found however it was written (#105). Merged 2026-12-13. |
-| **[openhalal #64](https://github.com/sTUNTOW/openhalal/pull/64)** | Fork | Arabic: stop false alarms on "contains no pork" and "alcohol-free" (#46). Merged 2026-12-13. |
-| **[shamy-arabic-nlp #476](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/476)** | Fork | Spell six everyday words with lexicon entries (#353). Merged 2026-12-13. |
-| **[shamy-arqam #8](https://github.com/omarelshamy25x/shamy-arqam/pull/8)** | Fork | Add find_digits() and build digit_style() on it (#3). Merged 2026-12-13. |
-| **[shamy-arabic-nlp #474](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/474)** | Fork | Spell six everyday Egyptian words with lexicon entries (#404). Merged 2026-12-13. |
 | **[Maha #111](https://github.com/TRoboto/Maha/pull/111)** | Fork | Bump retired action pins so CI can run again. Open. |
 | **[camel_tools #179](https://github.com/CAMeL-Lab/camel_tools/pull/179)** | Fork | Document Analyzer backoff modes (fixes #49). Open. |
 | **[camel_tools #189](https://github.com/CAMeL-Lab/camel_tools/pull/189)** | Fork | Move the deep learning dependencies into a `dl` extra, so installing camel-tools for the character utilities no longer pulls torch and its CUDA wheels (#173). Open. |
 | **[Maha #110](https://github.com/TRoboto/Maha/pull/110)** | Fork | Raise typing-extensions constraint to ^4.0.0 (fixes #108). Open. |
 
-### Open-source todo (not counted)
+#### Todo (4)
 
-Work against other people's repositories that has not reached a pull request yet, so it is not counted in the eleven above. A pull request belongs in the contributions table from the moment it is opened; an item leaves this table the moment it becomes one.
+Work against other people's repositories that has not reached a pull request yet. A pull request belongs in the Open table from the moment it is opened; an item leaves this table the moment it becomes one.
 
 | Repo | Type | Description |
 | --- | --- | --- |
