@@ -308,7 +308,12 @@ def repo_index():
             # The contributions block holds pull requests and issues, not
             # repositories: its rows are typed Project or Fork but they are
             # not repositories, so they never count towards the project figure.
-            in_contributions = "open-source contributions" in line.lower()
+            # Its own sub-headings (Merged, Open, Todo) keep the flag set; only
+            # the next top-level section clears it.
+            if "open-source contributions" in line.lower():
+                in_contributions = True
+            elif line.startswith("## "):
+                in_contributions = False
             m = re.match(r"#{2,4}\s+(.+?)\s*\((\d+)[^)]*\)\s*$", line)
             if m:
                 counts[m.group(1).strip()] = int(m.group(2))

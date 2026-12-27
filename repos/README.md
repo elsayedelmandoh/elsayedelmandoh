@@ -2,23 +2,23 @@
 
 Newest first, in every section: every table and list in this file runs from the newest item at the top to the oldest at the bottom.
 
-Every repository on this account that is not a fork: 106 in total, 101 public and 5 private, grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. Repositories marked `private` are private. The eight forks on the account are not rows here and are not counted in the 106, so a new fork never changes these numbers.
+Every repository on this account that is not a fork: 108 in total, 102 public and 6 private, grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. Repositories marked `private` are private. The eight forks on the account are not rows here and are not counted in the 108, so a new fork never changes these numbers.
 
-The sections are named for the plates they mirror; the first one, The Engineer, holds the evidence behind the hero's figures, which is the site's Plate 00. Open-source contributions has no plate of its own; it sits inside Projects as its own block, and its rows are pull requests rather than repositories, so they are not counted in the 106: one row per contribution, naming the repository, the number, what it did, and whether it is merged or open. One row in Master's deliverables, the CISC-898 project, links a private repository in the MinimalLM organisation; it is not one of this account's 106, so the repository tables hold 106 rows.
+The sections are named for the plates they mirror; the first one, The Engineer, holds the evidence behind the hero's figures, which is the site's Plate 00. Open-source contributions has no plate of its own; it sits inside Projects as its own block, and its rows are pull requests rather than repositories, so they are not counted in the 106: one row per contribution, naming the repository, the number, what it did, and whether it is merged or open. One row in Master's deliverables, the CISC-898 project, links a private repository in the MinimalLM organisation; it is not one of this account's 108, so the repository tables hold 109 rows.
 
 Every row carries a Type: Project, Coursework, Fork, Profile, or Idea. The hero figure of 60+ projects counts the repository rows typed Project across all sections of this file, not only the cards shown on the Projects plate; a merged pull request is typed Project in the contributions block but is not a repository, so it is not part of that figure.
 
-By Type, counted from the tables in this file: **94 Project**, 14 Coursework, 9 Fork, 3 Idea, 1 Profile, which is 121 rows in all (106 repository rows, 11 pull-request rows and 4 open-source todo rows). Of the 94 Project rows, 6 are merged pull requests against other people's repositories; the 88 repository rows typed Project are the ones the site's Activity card counts.
+By Type, counted from the tables in this file: **97 Project**, 14 Coursework, 9 Fork, 3 Idea, 1 Profile, which is 124 rows in all (109 repository rows, 11 pull-request rows and 4 open-source todo rows). Of the 97 Project rows, 6 are merged pull requests against other people's repositories; the 91 repository rows typed Project are the ones the site's Activity card counts.
 
 ## Contents
 
 - [The Engineer (1)](#the-engineer-1)
 - [Work (21)](#work-21)
-- [Projects (20)](#projects-20)
+- [Projects (22)](#projects-22)
 - [Services (7)](#services-7)
-- [Education (32)](#education-32)
+- [Education (33)](#education-33)
   - [Master's deliverables (17)](#masters-deliverables-17)
-  - [Bachelor's deliverables (15)](#bachelors-deliverables-15)
+  - [Bachelor's deliverables (16)](#bachelors-deliverables-16)
 - [Certificates (10)](#certificates-10)
 - [Awards (12)](#awards-12)
 - [Contact (3)](#contact-3)
@@ -56,10 +56,12 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 | **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** | Coursework | Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023. |
 | **[ocr-cnn](https://github.com/elsayedelmandoh/ocr-cnn)** | Project | Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets. |
 
-## Projects (20)
+## Projects (22)
 
 | Repo | Type | Description |
 | --- | --- | --- |
+| **[scenario-to-production-pipeline](https://github.com/elsayedelmandoh/scenario-to-production-pipeline)** | Project | Delivery repository for an Arabic scenario-to-production pipeline: a written Arabic scenario becomes structured production instructions, Arabic text stays correct through image and video rendering, and multi-dialect speech output is measured rather than described. |
+| **[arabic-multidialect-tts](https://github.com/elsayedelmandoh/arabic-multidialect-tts)** | Project | An open evaluation of Arabic text-to-speech: which models exist, which dialects they actually speak, what their licences allow, how they score on one fixed test set, and what happened when one was fine-tuned on Egyptian Cairene speech. |
 | **[egyptian-tts-tiny-voca](https://github.com/elsayedelmandoh/egyptian-tts-tiny-voca)** | Project | Egyptian Arabic and MSA text to speech on the CPU through ONNX Runtime, with samples and measured speed. |
 | **[egyptian-dialect-agent](https://github.com/elsayedelmandoh/egyptian-dialect-agent)** | Project | Voice agent on a CPU: faster-whisper hears the question, Jais-3-7B or Karnak-6B answers, tiny-voca speaks it back. |
 | **[arabic-meeting-interpreter](https://github.com/elsayedelmandoh/arabic-meeting-interpreter)** | Project | Live interpreter in both directions: Arabic speech to English voice in the meeting, and the meeting's English audio back to Arabic text and speech. |
@@ -83,7 +85,7 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 
 ### Open-source contributions (17 rows: 6 merged, 5 open, 4 todo, not repositories)
 
-Mirrors the contribution cards on Plate 03, Projects. Pull requests and issues against other people's repositories: one row per contribution, not repositories, so they are not counted in the 106. They are grouped by where each one stands.
+Mirrors the contribution cards on Plate 03, Projects. Pull requests and issues against other people's repositories: one row per contribution, not repositories, so they are not counted in the 108. They are grouped by where each one stands.
 
 #### Merged (6)
 
@@ -133,7 +135,7 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 | **[python-crash-course](https://github.com/elsayedelmandoh/python-crash-course)** | Coursework | Hands-On, Project-Based Introduction to Programming by Eric Matthes. |
 | **[bilingual-intent-chatbot](https://github.com/elsayedelmandoh/bilingual-intent-chatbot)** | Project | Intent chatbot over a small set of service and repair questions, in the browser or the terminal with no API keys: the bundled Keras model was trained on English only, and Arabic messages are matched against the Arabic intent patterns and return the paired reply. Keeps the original review-sentiment notebooks, including a bidirectional LSTM. |
 
-## Education (32)
+## Education (33)
 
 ### Master's deliverables (17)
 
@@ -157,7 +159,7 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 | **[csai810-multimodal-chatbot](https://github.com/elsayedelmandoh/csai810-multimodal-chatbot)** | Project | CSAI-810 course project: a chatbot that takes text and images together and reasons over the visual content. |
 | **[csai810-instructor-for-agentic-ai](https://github.com/elsayedelmandoh/csai810-instructor-for-agentic-ai)** | Project | CSAI-810 course project: an AI instructor for agentic AI, built with the Groq API and Gradio. |
 
-### Bachelor's deliverables (15)
+### Bachelor's deliverables (16)
 
 | Repo | Type | Description |
 | --- | --- | --- |
@@ -175,6 +177,7 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 | **[course-registration-system](https://github.com/elsayedelmandoh/course-registration-system)** | Project | Course-enrolment website: HTML and CSS front end with a C# back end. |
 | **[rio-game](https://github.com/elsayedelmandoh/rio-game)** | Project | Small Python game with a bot opponent. |
 | **[arduino-menu](https://github.com/elsayedelmandoh/arduino-menu)** | Project | Arduino menu on a screen, scrolled and set with a rotary encoder. |
+| **[personal-assistant-chatbot](https://github.com/elsayedelmandoh/personal-assistant-chatbot)** | Project | A Siri-style personal assistant that runs offline: a 24-intent classifier, rule-based date parsing, a dialogue manager with slot filling and confirmations, and skills that write reminders, calendar events, drafts and notes. |
 | **[esp8266-wifi-rover](https://github.com/elsayedelmandoh/esp8266-wifi-rover)** | Project | Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack. |
 ## Certificates (10)
 
