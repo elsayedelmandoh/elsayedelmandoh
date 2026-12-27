@@ -85,8 +85,6 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
 | **[medical-intent-chatbot](https://github.com/elsayedelmandoh/medical-intent-chatbot)** | Project | Medical Q&A bot over 19 intents: a bag-of-words sentence, a three-layer PyTorch classifier, a reply from the matched intent's list, and a 0.75 confidence gate that says it does not understand instead of guessing. |
 | **[horus](https://github.com/elsayedelmandoh/horus)** `private` | Project | Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation. |
 
-Mirrors the contribution cards on Plate 03, Projects. Pull requests against other people's repositories: one row per contribution, not repositories, so they are not counted in the 108.
-
 ### Open-source contributions, merged (6 projects)
 
 Pull requests to other people's repositories that were reviewed and merged upstream. Counted as Project.
