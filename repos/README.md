@@ -6,7 +6,7 @@ Every repository on this account that is not a fork: 107 in total, 102 public an
 
 The sections are named for the plates they mirror; the first one, The Engineer, holds the evidence behind the hero's figures, which is the site's Plate 00. Open-source contributions has no plate of its own; it sits inside Projects as its own block, and its rows are pull requests rather than repositories, so they are not counted in the 107: one row per contribution, naming the repository, the number, what it did, and whether it is merged or open. One row in Master's deliverables, the CISC-898 project, links a private repository in the MinimalLM organisation; it is not one of this account's 107, so the repository tables hold 108 rows.
 
-Every row carries a Type: Project, Course, Open-source contribution (PR), or Other. The hero figure of 60+ projects counts the rows typed Project across all sections of this file, not only the cards shown on the Projects plate.
+Every row carries a Type: Project, Coursework, Open-source contribution (PR), or Other. The hero figure of 60+ projects counts the rows typed Project across all sections of this file, not only the cards shown on the Projects plate.
 
 ## Contents
 
@@ -32,7 +32,7 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 
 | Repo | Type | Description |
 | --- | --- | --- |
-| **[imssg-head-of-artificial-intelligence](https://github.com/elsayedelmandoh/imssg-head-of-artificial-intelligence)** | Course | Classroom material from the AI programme I ran as Head of AI at International Modern School Sayed Galal, 2024-2025. |
+| **[imssg-head-of-artificial-intelligence](https://github.com/elsayedelmandoh/imssg-head-of-artificial-intelligence)** | Coursework | Classroom material from the AI programme I ran as Head of AI at International Modern School Sayed Galal, 2024-2025. |
 | **[evaluating-language-models-for-harmful-prompt-detection](https://github.com/elsayedelmandoh/evaluating-language-models-for-harmful-prompt-detection)** | Project | Compares Gemini 1.5 Flash and Claude 3 Sonnet on detecting harmful prompts, with LangChain and prompt engineering. |
 | **[skin-cancer-mnist](https://github.com/elsayedelmandoh/skin-cancer-mnist)** | Project | Developed a skin cancer detection model using the VGG16 architecture and the MNIST dataset of skin cancer images. The project involved data preparation,... |
 | **[semantic-search-lsi-labse](https://github.com/elsayedelmandoh/semantic-search-lsi-labse)** | Project | Semantic search over movie plots with LSI and LaBSE, 87% MAP. Built during a Widebot NLP programme. |
@@ -51,7 +51,7 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 | **[airbnb-listing-eda](https://github.com/elsayedelmandoh/airbnb-listing-eda)** | Project | Performed an exploratory data analysis on the Airbnb listings dataset for Amsterdam, revealing that the highest average prices were recorded in 2023, while... |
 | **[automated-eda](https://github.com/elsayedelmandoh/automated-eda)** | Project | AutoEDA platform that runs the full exploratory analysis lifecycle, from data acquisition to visualisation. |
 | **[tic-tac-toc](https://github.com/elsayedelmandoh/tic-tac-toc)** | Project | Tic-tac-toe on a 3x3 board, three in a row to win. |
-| **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** | Course | Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023. |
+| **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** | Coursework | Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023. |
 | **[ocr-cnn](https://github.com/elsayedelmandoh/ocr-cnn)** | Project | Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets. |
 
 ## Projects (16)
@@ -113,7 +113,7 @@ Work against other people's repositories that has not reached a pull request yet
 | **[lord-fit](https://github.com/elsayedelmandoh/lord-fit)** | Project | lord.fit, a subscription coaching platform for fitness trainers with three levels (platform owner, coach, client): workout plans, nutrition programs, a video library and subscription management, each coach's workspace isolated. No signup and no server. |
 | **[storefront-concierge](https://github.com/elsayedelmandoh/storefront-concierge)** | Project | Arabic product-enquiry assistant for an online beauty store: answers from the shop's own catalog and policies, shows the source under every reply, and abstains instead of guessing. Ships twice: PyTorch with multilingual-e5-small on Gradio, and the same retrieval in the browser through Pyodide. |
 | **[viewing-desk](https://github.com/elsayedelmandoh/viewing-desk)** | Project | Photo-aware Arabic enquiry desk for estate agencies: a buyer sends a question with a photo, the desk says in one line what the photo shows, matches the question to the agency's listings with sources, and books a viewing when one fits. Sample inventory of 25 listings. |
-| **[python-crash-course](https://github.com/elsayedelmandoh/python-crash-course)** | Course | Hands-On, Project-Based Introduction to Programming by Eric Matthes. |
+| **[python-crash-course](https://github.com/elsayedelmandoh/python-crash-course)** | Coursework | Hands-On, Project-Based Introduction to Programming by Eric Matthes. |
 | **[bilingual-intent-chatbot](https://github.com/elsayedelmandoh/bilingual-intent-chatbot)** | Project | Intent chatbot over a small set of service and repair questions, in the browser or the terminal with no API keys: the bundled Keras model was trained on English only, and Arabic messages are matched against the Arabic intent patterns and return the paired reply. Keeps the original review-sentiment notebooks, including a bidirectional LSTM. |
 
 ## Education (30)
@@ -123,22 +123,22 @@ Work against other people's repositories that has not reached a pull request yet
 | Repo | Type | Description |
 | --- | --- | --- |
 | **[minimal-lm](https://github.com/MinimalLM/minimal-lm)** `private` | Project | CISC-898 master's project: verbosity-aware decoding for token-efficient language model inference, generating fewer tokens without retraining while the answers stay complete. |
-| **[cisc856-sarsa-vs-q-learning](https://github.com/elsayedelmandoh/cisc856-sarsa-vs-q-learning)** | Course | CISC 856 course project: SARSA and Q-learning on a 10x9 gridworld. |
-| **[cisc856-atari-rl-benchmarking](https://github.com/elsayedelmandoh/cisc856-atari-rl-benchmarking)** | Course | CISC 856 course project: reproducible DQN, PPO and DiscreteSAC benchmarks on Atari 2600, with a proposal and a final report. |
-| **[cisc856-monte-carlo-control](https://github.com/elsayedelmandoh/cisc856-monte-carlo-control)** | Course | CISC 856 course project: four Monte Carlo RL algorithms on a 3x4 gridworld, exploring starts, epsilon-greedy and off-policy weighted importance sampling. |
-| **[cisc856-gridworld-mdp](https://github.com/elsayedelmandoh/cisc856-gridworld-mdp)** | Course | CISC 856 course project: gridworld MDP solved with a linear system, value iteration and policy iteration. |
-| **[cisc867-lightweight-speech-emotion-recognition](https://github.com/elsayedelmandoh/cisc867-lightweight-speech-emotion-recognition)** | Course | CISC 867 course project: six-class speech emotion recognition on RAVDESS, a 150k-parameter 1D CNN against an MFCC and SVM baseline. |
-| **[cisc839-review-effort-clustering-and-classification](https://github.com/elsayedelmandoh/cisc839-review-effort-clustering-and-classification)** | Course | CISC 839 course project: PR review-effort analysis with k-means and TF-IDF on the MSR 2026 mining-challenge dataset. |
-| **[cisc886-cloud-conversational-chatbot](https://github.com/elsayedelmandoh/cisc886-cloud-conversational-chatbot)** | Course | CISC 886 course project: cloud-based conversational chatbot on AWS (EC2, EMR, S3), QLoRA fine-tuning with PySpark, served with Ollama and Open WebUI. |
-| **[cisc839-merge-time-of-agentic-pull-requests](https://github.com/elsayedelmandoh/cisc839-merge-time-of-agentic-pull-requests)** | Course | CISC 839 course project: regression and survival analysis of AI- versus human-authored pull requests, where AI PRs merge 79.5% faster. |
-| **[cisc886-lab8-cicd](https://github.com/elsayedelmandoh/cisc886-lab8-cicd)** | Course | CISC 886 course lab: a small tasks API built to practise CI/CD, Node and Express in front of PostgreSQL, containerised with Docker, with a GitHub Actions pipeline. |
-| **[cisc839-review-effort-agentic-vs-human-prs](https://github.com/elsayedelmandoh/cisc839-review-effort-agentic-vs-human-prs)** | Course | CISC 839 course project: whether AI-authored pull requests need more review effort, EDA, hypothesis tests and OLS on 27,640 PRs. |
-| **[csai801-bike-availability-ensembles](https://github.com/elsayedelmandoh/csai801-bike-availability-ensembles)** | Course | CSAI-801 course project: predicting, one hour ahead, whether a Toronto bike-share station will be usable: available, at risk, or empty. |
-| **[csai801-sentiment-sleuth](https://github.com/elsayedelmandoh/csai801-sentiment-sleuth)** | Course | CSAI-801 course project: whether classical ML still holds up for sentiment, an SGD pipeline at 0.89 accuracy, built to run cheap. |
-| **[csai810-russ-rag-tutor](https://github.com/elsayedelmandoh/csai810-russ-rag-tutor)** | Course | CSAI-810 course graduation project: offline RAG tutor that ingests course PDFs and answers with citations, scoped to the student's own material. |
-| **[csai810-grounded-web-search](https://github.com/elsayedelmandoh/csai810-grounded-web-search)** | Course | CSAI-810 course project: a Gradio app that combines Google Search with Gemini for grounded, contextual answers. |
-| **[csai810-multimodal-chatbot](https://github.com/elsayedelmandoh/csai810-multimodal-chatbot)** | Course | CSAI-810 course project: a chatbot that takes text and images together and reasons over the visual content. |
-| **[csai810-instructor-for-agentic-ai](https://github.com/elsayedelmandoh/csai810-instructor-for-agentic-ai)** | Course | CSAI-810 course project: an AI instructor for agentic AI, built with the Groq API and Gradio. |
+| **[cisc856-sarsa-vs-q-learning](https://github.com/elsayedelmandoh/cisc856-sarsa-vs-q-learning)** | Project | CISC 856 course project: SARSA and Q-learning on a 10x9 gridworld. |
+| **[cisc856-atari-rl-benchmarking](https://github.com/elsayedelmandoh/cisc856-atari-rl-benchmarking)** | Project | CISC 856 course project: reproducible DQN, PPO and DiscreteSAC benchmarks on Atari 2600, with a proposal and a final report. |
+| **[cisc856-monte-carlo-control](https://github.com/elsayedelmandoh/cisc856-monte-carlo-control)** | Project | CISC 856 course project: four Monte Carlo RL algorithms on a 3x4 gridworld, exploring starts, epsilon-greedy and off-policy weighted importance sampling. |
+| **[cisc856-gridworld-mdp](https://github.com/elsayedelmandoh/cisc856-gridworld-mdp)** | Project | CISC 856 course project: gridworld MDP solved with a linear system, value iteration and policy iteration. |
+| **[cisc867-lightweight-speech-emotion-recognition](https://github.com/elsayedelmandoh/cisc867-lightweight-speech-emotion-recognition)** | Project | CISC 867 course project: six-class speech emotion recognition on RAVDESS, a 150k-parameter 1D CNN against an MFCC and SVM baseline. |
+| **[cisc839-review-effort-clustering-and-classification](https://github.com/elsayedelmandoh/cisc839-review-effort-clustering-and-classification)** | Project | CISC 839 course project: PR review-effort analysis with k-means and TF-IDF on the MSR 2026 mining-challenge dataset. |
+| **[cisc886-cloud-conversational-chatbot](https://github.com/elsayedelmandoh/cisc886-cloud-conversational-chatbot)** | Project | CISC 886 course project: cloud-based conversational chatbot on AWS (EC2, EMR, S3), QLoRA fine-tuning with PySpark, served with Ollama and Open WebUI. |
+| **[cisc839-merge-time-of-agentic-pull-requests](https://github.com/elsayedelmandoh/cisc839-merge-time-of-agentic-pull-requests)** | Project | CISC 839 course project: regression and survival analysis of AI- versus human-authored pull requests, where AI PRs merge 79.5% faster. |
+| **[cisc886-lab8-cicd](https://github.com/elsayedelmandoh/cisc886-lab8-cicd)** | Project | CISC 886 course lab: a small tasks API built to practise CI/CD, Node and Express in front of PostgreSQL, containerised with Docker, with a GitHub Actions pipeline. |
+| **[cisc839-review-effort-agentic-vs-human-prs](https://github.com/elsayedelmandoh/cisc839-review-effort-agentic-vs-human-prs)** | Project | CISC 839 course project: whether AI-authored pull requests need more review effort, EDA, hypothesis tests and OLS on 27,640 PRs. |
+| **[csai801-bike-availability-ensembles](https://github.com/elsayedelmandoh/csai801-bike-availability-ensembles)** | Project | CSAI-801 course project: predicting, one hour ahead, whether a Toronto bike-share station will be usable: available, at risk, or empty. |
+| **[csai801-sentiment-sleuth](https://github.com/elsayedelmandoh/csai801-sentiment-sleuth)** | Project | CSAI-801 course project: whether classical ML still holds up for sentiment, an SGD pipeline at 0.89 accuracy, built to run cheap. |
+| **[csai810-russ-rag-tutor](https://github.com/elsayedelmandoh/csai810-russ-rag-tutor)** | Project | CSAI-810 course graduation project: offline RAG tutor that ingests course PDFs and answers with citations, scoped to the student's own material. |
+| **[csai810-grounded-web-search](https://github.com/elsayedelmandoh/csai810-grounded-web-search)** | Project | CSAI-810 course project: a Gradio app that combines Google Search with Gemini for grounded, contextual answers. |
+| **[csai810-multimodal-chatbot](https://github.com/elsayedelmandoh/csai810-multimodal-chatbot)** | Project | CSAI-810 course project: a chatbot that takes text and images together and reasons over the visual content. |
+| **[csai810-instructor-for-agentic-ai](https://github.com/elsayedelmandoh/csai810-instructor-for-agentic-ai)** | Project | CSAI-810 course project: an AI instructor for agentic AI, built with the Groq API and Gradio. |
 
 ### Bachelor's deliverables (18)
 
@@ -147,7 +147,7 @@ Work against other people's repositories that has not reached a pull request yet
 | **[academic-linkedup](https://github.com/elsayedelmandoh/academic-linkedup)** | Project | An academic networking platform for the Egyptian education sector: Django REST API, skill profiles, and cosine-similarity matching with an explained score for every match. Graduation project, 2024. |
 | **[hospital-management-system](https://github.com/elsayedelmandoh/hospital-management-system)** | Project | Hospital database schema with a Tkinter desktop front end. |
 | **[mindmate](https://github.com/elsayedelmandoh/mindmate)** | Project | Entrepreneurship (ERU) project documents for a private AI-chatbot app: logo, UI/UX design and the pitch decks. |
-| **[car-system-java](https://github.com/elsayedelmandoh/car-system-java)** | Course | Java exercise in classes and inheritance: a car agency that rents and sells. |
+| **[car-system-java](https://github.com/elsayedelmandoh/car-system-java)** | Coursework | Java exercise in classes and inheritance: a car agency that rents and sells. |
 | **[library-db-system](https://github.com/elsayedelmandoh/library-db-system)** | Project | Library database design: logical ERD, physical schema, class diagram and the SQL. |
 | **[gemilla](https://github.com/elsayedelmandoh/gemilla)** | Project | GemiLla is a Streamlit-based project that allows two conversational agents, Gemini and LLaMA, to engage in interactive discussions. It demonstrates the... |
 | **[text-emotion-classifier](https://github.com/elsayedelmandoh/text-emotion-classifier)** | Project | Three-way classification of short social posts into negative, neutral or positive: TF-IDF and Naive Bayes at 94% validation and 91% test, against an LSTM at 92% and 93%. |
@@ -155,7 +155,7 @@ Work against other people's repositories that has not reached a pull request yet
 | **[card-match-game](https://github.com/elsayedelmandoh/card-match-game)** | Project | Card game in two builds with the same rules: the original Tkinter window and a Gradio version that runs in a browser. 36-card deck, four cards a side, Play swaps a random card from each row, three passes end it. |
 | **[personal-assistant-speech-text](https://github.com/elsayedelmandoh/personal-assistant-speech-text)** | Project | Streamlit assistant that answers with Gemini (gemini-flash-latest, through its OpenAI-compatible endpoint), takes a spoken or typed question, and reads the reply back with pyttsx3. |
 | **[traffic-lights](https://github.com/elsayedelmandoh/traffic-lights)** | Project | Four-way traffic-light controller with pedestrian crossing, written in Assembly. |
-| **[pharmacy](https://github.com/elsayedelmandoh/pharmacy)** | Course | System-analysis diagrams for a pharmacy management system, kept as one PDF. |
+| **[pharmacy](https://github.com/elsayedelmandoh/pharmacy)** | Coursework | System-analysis diagrams for a pharmacy management system, kept as one PDF. |
 | **[attendance-management-system](https://github.com/elsayedelmandoh/attendance-management-system)** | Project | Face-recognition attendance: faces are encoded, matched against a known set and logged to a sheet. |
 | **[face-recognition-attendance-system](https://github.com/elsayedelmandoh/face-recognition-attendance-system)** | Project | Webcam face-recognition attendance, in a single notebook. |
 | **[course-registration-system](https://github.com/elsayedelmandoh/course-registration-system)** | Project | Course-enrolment website: HTML and CSS front end with a C# back end. |
@@ -166,16 +166,16 @@ Work against other people's repositories that has not reached a pull request yet
 
 | Repo | Type | Description |
 | --- | --- | --- |
-| **[python-for-data-science-ai-development](https://github.com/elsayedelmandoh/python-for-data-science-ai-development)** | Course | Python for Data Science, AI & Development on Coursera. |
-| **[aws-ml-coding](https://github.com/elsayedelmandoh/aws-ml-coding)** | Course | Course work from an AWS machine-learning program, kept as notebooks: three modules, the module labs, a linear-regression lab, and a Python-for-AI set. |
-| **[natural-language-processing](https://github.com/elsayedelmandoh/natural-language-processing)** | Course | NLP notebooks in Python, from the basics to advanced text processing. |
-| **[unsupervised-machine-learning](https://github.com/elsayedelmandoh/unsupervised-machine-learning)** | Course | Unsupervised-learning notebooks: k-means, PCA and t-SNE. |
-| **[artificial-neural-networks](https://github.com/elsayedelmandoh/artificial-neural-networks)** | Course | Neural networks built three ways: from scratch in NumPy, in TensorFlow and in PyTorch. |
-| **[deep-neural-networks](https://github.com/elsayedelmandoh/deep-neural-networks)** | Course | Deep-learning notebooks: data preparation, CNNs, LSTMs, embeddings and inference. |
-| **[computer-vision](https://github.com/elsayedelmandoh/computer-vision)** | Course | Computer-vision notebooks in Python, from image basics to advanced processing. |
-| **[supervised-machine-learning](https://github.com/elsayedelmandoh/supervised-machine-learning)** | Course | Supervised-learning notebooks, classification and regression, with PyCaret examples. |
-| **[explority-data-analysis](https://github.com/elsayedelmandoh/explority-data-analysis)** | Course | Exploratory data analysis notebooks: techniques for finding structure in a dataset. |
-| **[python](https://github.com/elsayedelmandoh/python)** | Course | Python scripts and examples, from beginner exercises upward. |
+| **[python-for-data-science-ai-development](https://github.com/elsayedelmandoh/python-for-data-science-ai-development)** | Coursework | Python for Data Science, AI & Development on Coursera. |
+| **[aws-ml-coding](https://github.com/elsayedelmandoh/aws-ml-coding)** | Coursework | Course work from an AWS machine-learning program, kept as notebooks: three modules, the module labs, a linear-regression lab, and a Python-for-AI set. |
+| **[natural-language-processing](https://github.com/elsayedelmandoh/natural-language-processing)** | Coursework | NLP notebooks in Python, from the basics to advanced text processing. |
+| **[unsupervised-machine-learning](https://github.com/elsayedelmandoh/unsupervised-machine-learning)** | Coursework | Unsupervised-learning notebooks: k-means, PCA and t-SNE. |
+| **[artificial-neural-networks](https://github.com/elsayedelmandoh/artificial-neural-networks)** | Coursework | Neural networks built three ways: from scratch in NumPy, in TensorFlow and in PyTorch. |
+| **[deep-neural-networks](https://github.com/elsayedelmandoh/deep-neural-networks)** | Coursework | Deep-learning notebooks: data preparation, CNNs, LSTMs, embeddings and inference. |
+| **[computer-vision](https://github.com/elsayedelmandoh/computer-vision)** | Coursework | Computer-vision notebooks in Python, from image basics to advanced processing. |
+| **[supervised-machine-learning](https://github.com/elsayedelmandoh/supervised-machine-learning)** | Coursework | Supervised-learning notebooks, classification and regression, with PyCaret examples. |
+| **[explority-data-analysis](https://github.com/elsayedelmandoh/explority-data-analysis)** | Coursework | Exploratory data analysis notebooks: techniques for finding structure in a dataset. |
+| **[python](https://github.com/elsayedelmandoh/python)** | Coursework | Python scripts and examples, from beginner exercises upward. |
 
 ## Awards (14)
 
