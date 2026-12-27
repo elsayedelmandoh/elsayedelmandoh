@@ -87,6 +87,8 @@ Mirrors the contribution cards on Plate 03, Projects. Pull requests and issues a
 
 #### Merged (6)
 
+A merged pull request is typed Project: he wrote it, it landed, and it stands as work he delivered.
+
 | Repo | Type | Description |
 | --- | --- | --- |
 | **[openhalal #107](https://github.com/sTUNTOW/openhalal/pull/107)** | Project | Arabic: find E471 written noun first and transliterated (issue #104). Merged 2026-12-16. |
@@ -98,6 +100,8 @@ Mirrors the contribution cards on Plate 03, Projects. Pull requests and issues a
 
 #### Open (5)
 
+An open pull request is typed Fork: it is work offered against someone else's repository and not yet theirs.
+
 | Repo | Type | Description |
 | --- | --- | --- |
 | **[mishkal #75](https://github.com/linuxscout/mishkal/pull/75)** | Fork | Document the Flask web interface so the README's run instructions work, and log inside the web directory when the configured path is missing (issue #66). Open. |
@@ -108,7 +112,7 @@ Mirrors the contribution cards on Plate 03, Projects. Pull requests and issues a
 
 #### Todo (4)
 
-Work against other people's repositories that has not reached a pull request yet. A pull request belongs in the Open table from the moment it is opened; an item leaves this table the moment it becomes one.
+An issue or a branch with no pull request yet is typed Fork, the same as an open one; an item leaves this table the moment a pull request opens.
 
 | Repo | Type | Description |
 | --- | --- | --- |
