@@ -52,7 +52,7 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 | **[automated-ml](https://github.com/elsayedelmandoh/automated-ml)** | Project | AutoML platform covering the whole model lifecycle for classification and regression, no code required. |
 | **[airbnb-listing-eda](https://github.com/elsayedelmandoh/airbnb-listing-eda)** | Project | Performed an exploratory data analysis on the Airbnb listings dataset for Amsterdam, revealing that the highest average prices were recorded in 2023, while... |
 | **[automated-eda](https://github.com/elsayedelmandoh/automated-eda)** | Project | AutoEDA platform that runs the full exploratory analysis lifecycle, from data acquisition to visualisation. |
-| **[tic-tac-toc](https://github.com/elsayedelmandoh/tic-tac-toc)** | Project | Tic-tac-toe on a 3x3 board, three in a row to win. |
+| **[tic-tac-toe](https://github.com/elsayedelmandoh/tic-tac-toe)** | Project | Tic-tac-toe on a 3x3 board, three in a row to win. |
 | **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** | Coursework | Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023. |
 | **[ocr-cnn](https://github.com/elsayedelmandoh/ocr-cnn)** | Project | Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets. |
 
