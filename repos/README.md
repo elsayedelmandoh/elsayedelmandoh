@@ -8,25 +8,29 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
 
 ## Contents
 
-- [The Engineer (1)](#the-engineer-1)
-- [Work (21)](#work-21)
-- [Projects (16)](#projects-16)
-- [Services (7)](#services-7)
-- [Education (36)](#education-36)
-  - [Master's deliverables (17)](#masters-deliverables-17)
-  - [Bachelor's deliverables (19)](#bachelors-deliverables-19)
-- [Certificates (10)](#certificates-10)
-- [Awards (14)](#awards-14)
-- [Contact (4)](#contact-4)
+- [The Engineer (1 coursework)](#the-engineer-1-coursework)
+- [Work (19 projects & 2 coursework)](#work-19-projects--2-coursework)
+- [Projects (22 projects & 9 forks)](#projects-22-projects--9-forks)
+  - [Projects (16 projects)](#projects-16-projects)
+  - [Open-source contributions: merged (6 projects)](#open-source-contributions-merged-6-projects)
+  - [Open-source contributions: open (5 forks)](#open-source-contributions-open-5-forks)
+  - [Open-source contributions: todo (4 forks)](#open-source-contributions-todo-4-forks)
+- [Services (6 projects & 1 coursework)](#services-6-projects--1-coursework)
+- [Education (36 projects)](#education-36-projects)
+  - [Master's deliverables (17 projects)](#masters-deliverables-17-projects)
+  - [Bachelor's deliverables (19 projects)](#bachelors-deliverables-19-projects)
+- [Certificates (10 coursework)](#certificates-10-coursework)
+- [Awards (13 projects & 1 idea)](#awards-13-projects--1-idea)
+- [Contact (1 project & 2 ideas & 1 profile)](#contact-1-project--2-ideas--1-profile)
 
-## The Engineer (1)
+## The Engineer (1 coursework)
 
 The evidence behind the hero on the site: 2+ years in production, 91 projects, 230+ students, 259 problems solved, 50+ certificates.
 
 | Repo | Type | Description |
 | --- | --- | --- |
 | **[deep-ml](https://github.com/elsayedelmandoh/deep-ml)** | Coursework | Python problem solving: 259 solutions across LeetCode (117), HackerRank (102) and Deep-ML (40), with a full index in INDEX.md. |
-## Work (21)
+## Work (19 projects & 2 coursework)
 
 | Repo | Type | Description |
 | --- | --- | --- |
@@ -52,7 +56,9 @@ The evidence behind the hero on the site: 2+ years in production, 91 projects, 2
 | **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** | Coursework | Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023. |
 | **[ocr-cnn](https://github.com/elsayedelmandoh/ocr-cnn)** | Project | Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets. |
 
-## Projects (16)
+## Projects (22 projects & 9 forks)
+
+### Projects (16 projects)
 
 | Repo | Type | Description |
 | --- | --- | --- |
@@ -73,11 +79,11 @@ The evidence behind the hero on the site: 2+ years in production, 91 projects, 2
 | **[medical-intent-chatbot](https://github.com/elsayedelmandoh/medical-intent-chatbot)** | Project | Medical Q&A bot over 19 intents: a bag-of-words sentence, a three-layer PyTorch classifier, a reply from the matched intent's list, and a 0.75 confidence gate that says it does not understand instead of guessing. |
 | **[horus](https://github.com/elsayedelmandoh/horus)** `private` | Project | Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation. |
 
-### Open-source contributions: merged (6), open (5), todo (4)
-
 Mirrors the contribution cards on Plate 03, Projects. Pull requests against other people's repositories: one row per contribution, not repositories, so they are not counted in the 108.
 
-#### Merged (6)
+### Open-source contributions: merged (6 projects)
+
+Mirrors the contribution cards on Plate 03, Projects. Pull requests against other people's repositories: one row per contribution, not repositories, so they are not counted in the 108.
 
 A merged pull request is typed Project: he wrote it, it landed, and it stands as work he delivered.
 
@@ -90,7 +96,7 @@ A merged pull request is typed Project: he wrote it, it landed, and it stands as
 | **[shamy-arqam #8](https://github.com/omarelshamy25x/shamy-arqam/pull/8)** | Project | Add find_digits() and build digit_style() on it (#3). Merged 2026-12-13. |
 | **[shamy-arabic-nlp #474](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/474)** | Project | Spell six everyday Egyptian words with lexicon entries (#404). Merged 2026-12-13. |
 
-#### Open (5)
+### Open-source contributions: open (5 forks)
 
 An open pull request is typed Fork: it is work offered against someone else's repository and not yet theirs.
 
@@ -102,7 +108,7 @@ An open pull request is typed Fork: it is work offered against someone else's re
 | **[camel_tools #189](https://github.com/CAMeL-Lab/camel_tools/pull/189)** | Fork | Move the deep learning dependencies into a `dl` extra, so installing camel-tools for the character utilities no longer pulls torch and its CUDA wheels (#173). Open. |
 | **[Maha #110](https://github.com/TRoboto/Maha/pull/110)** | Fork | Raise typing-extensions constraint to ^4.0.0 (fixes #108). Open. |
 
-#### Todo (4)
+### Open-source contributions: todo (4 forks)
 
 An issue or a branch with no pull request yet is typed Fork, the same as an open one; an item leaves this table the moment a pull request opens.
 
@@ -113,7 +119,7 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 | **[kitab-metadata-automation #2](https://github.com/OpenITI/kitab-metadata-automation/issues/2)** | Fork | Metadata population uses conflicting text versions. |
 | **[python-arabic-reshaper #97](https://github.com/mpcabd/python-arabic-reshaper/issues/97)** | Fork | The README image links are broken. |
 
-## Services (7)
+## Services (6 projects & 1 coursework)
 
 | Repo | Type | Description |
 | --- | --- | --- |
@@ -125,9 +131,9 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 | **[python-crash-course](https://github.com/elsayedelmandoh/python-crash-course)** | Coursework | Hands-On, Project-Based Introduction to Programming by Eric Matthes. |
 | **[bilingual-intent-chatbot](https://github.com/elsayedelmandoh/bilingual-intent-chatbot)** | Project | Intent chatbot over a small set of service and repair questions, in the browser or the terminal with no API keys: the bundled Keras model was trained on English only, and Arabic messages are matched against the Arabic intent patterns and return the paired reply. Keeps the original review-sentiment notebooks, including a bidirectional LSTM. |
 
-## Education (36)
+## Education (36 projects)
 
-### Master's deliverables (17)
+### Master's deliverables (17 projects)
 
 | Repo | Type | Description |
 | --- | --- | --- |
@@ -149,7 +155,7 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 | **[csai810-multimodal-chatbot](https://github.com/elsayedelmandoh/csai810-multimodal-chatbot)** | Project | CSAI-810 course project: a chatbot that takes text and images together and reasons over the visual content. |
 | **[csai810-instructor-for-agentic-ai](https://github.com/elsayedelmandoh/csai810-instructor-for-agentic-ai)** | Project | CSAI-810 course project: an AI instructor for agentic AI, built with the Groq API and Gradio. |
 
-### Bachelor's deliverables (19)
+### Bachelor's deliverables (19 projects)
 
 | Repo | Type | Description |
 | --- | --- | --- |
@@ -172,7 +178,7 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 | **[rio-game](https://github.com/elsayedelmandoh/rio-game)** | Project | Small Python game with a bot opponent. |
 | **[arduino-menu](https://github.com/elsayedelmandoh/arduino-menu)** | Project | Arduino menu on a screen, scrolled and set with a rotary encoder. |
 | **[esp8266-wifi-rover](https://github.com/elsayedelmandoh/esp8266-wifi-rover)** | Project | Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack. |
-## Certificates (10)
+## Certificates (10 coursework)
 
 | Repo | Type | Description |
 | --- | --- | --- |
@@ -187,7 +193,7 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 | **[explority-data-analysis](https://github.com/elsayedelmandoh/explority-data-analysis)** | Coursework | Exploratory data analysis notebooks: techniques for finding structure in a dataset. |
 | **[python](https://github.com/elsayedelmandoh/python)** | Coursework | Python scripts and examples, from beginner exercises upward. |
 
-## Awards (14)
+## Awards (13 projects & 1 idea)
 
 | Repo | Type | Description |
 | --- | --- | --- |
@@ -206,7 +212,7 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 | **[arabic-summarization-mt5](https://github.com/elsayedelmandoh/arabic-summarization-mt5)** | Project | Fine-tuned mT5-base for Arabic abstractive summarization, run from the command line on a CPU with no GPU and no API key: a paragraph in, a short summary out, scored with ROUGE on the competition validation set (R-1 0.10, R-2 0.02, R-L 0.08). |
 | **[space-food-3d-printing](https://github.com/elsayedelmandoh/space-food-3d-printing)** | Project | "Power of 3D": a Global Sustainability Space Challenge application proposing 3D-printed food for astronauts, with a slicing and material estimate of what one printed portion would cost. |
 
-## Contact (4)
+## Contact (1 project & 2 ideas & 1 profile)
 
 | Repo | Type | Description |
 | --- | --- | --- |
