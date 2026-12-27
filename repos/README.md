@@ -27,7 +27,7 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 
 | Repo | Type | Description |
 | --- | --- | --- |
-| **[deep-ml](https://github.com/elsayedelmandoh/deep-ml)** | Other | Python problem solving: 258 solutions across LeetCode (117), HackerRank (102) and Deep-ML (39), with a full index in INDEX.md. |
+| **[deep-ml](https://github.com/elsayedelmandoh/deep-ml)** | Other | Python problem solving: 259 solutions across LeetCode (117), HackerRank (102) and Deep-ML (40), with a full index in INDEX.md. |
 ## Work (21)
 
 | Repo | Type | Description |
@@ -71,8 +71,8 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 | **[detection-of-denial-of-service](https://github.com/elsayedelmandoh/detection-of-denial-of-service)** | Project | Paper on denial-of-service attacks. |
 | **[qatar-events-scraper](https://github.com/elsayedelmandoh/qatar-events-scraper)** | Project | Scraper for the Visit Qatar events calendar: 20 cards parsed into 10 unique events with venue, coordinates and dates, written to JSON and SQLite, plus a report on the four other sites. |
 | **[medical-intent-chatbot](https://github.com/elsayedelmandoh/medical-intent-chatbot)** | Project | Medical Q&A bot over 19 intents: a bag-of-words sentence, a three-layer PyTorch classifier, a reply from the matched intent's list, and a 0.75 confidence gate that says it does not understand instead of guessing. |
-| **[horus](https://github.com/elsayedelmandoh/horus)** `private` | Other | Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation. |
-| **[dany-walker](https://github.com/elsayedelmandoh/dany-walker)** | Project | Written reports on Dandy-Walker malformation and its image processing. |
+| **[horus](https://github.com/elsayedelmandoh/horus)** `private` | Project | Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation. |
+| **[dandy-walker-image-processing](https://github.com/elsayedelmandoh/dandy-walker-image-processing)** | Project | Python pipeline that denoises, deblurs, enhances and segments brain MRI, with every step measured, built from the CS303 reports. |
 | **[chatbot](https://github.com/elsayedelmandoh/chatbot)** | Project | Written note on how a Siri-like chatbot is built, kept as one text file. |
 
 ### Open-source contributions (11 pull requests, not repositories)
