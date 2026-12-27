@@ -290,20 +290,51 @@ def fetch_stats():
 
 
 def repo_index():
-    """repo counts from repos/README.md, the hand-kept index: {"Projects": 54, "Coursework": 14, ...}."""
+    """Counts from repos/README.md, the hand-kept index.
+
+    Returns the (N) declared on each heading, the tally of the Type column, and
+    the problem total the index states, for example
+    {"Projects": 14, "Project": 66, "Course": 32, "Problems solved": 259}.
+    """
     path = ROOT / "repos" / "README.md"
     try:
         text = path.read_text(encoding="utf-8")
     except FileNotFoundError:
         return {}
-    counts, section = {}, None
+    counts, types, problems = {}, {}, None
     for line in text.splitlines():
-        if line.startswith("## "):
-            section = re.sub(r"\s*\(\d+\)\s*$", "", line[3:]).strip()
-            counts[section] = 0
-        elif section and line.startswith("| **["):
-            counts[section] += 1
+        if line.startswith("#"):
+            m = re.match(r"#{2,4}\s+(.+?)\s*\((\d+)[^)]*\)\s*$", line)
+            if m:
+                counts[m.group(1).strip()] = int(m.group(2))
+            continue
+        if line.startswith("| **["):
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if len(cells) >= 2:
+                types[cells[1]] = types.get(cells[1], 0) + 1
+        if problems is None:
+            m = re.search(r"(\d[\d,]*)\s+solutions across", line)
+            if m:
+                problems = int(m.group(1).replace(",", ""))
+    counts.update(types)
+    if problems is not None:
+        counts["Problems solved"] = problems
     return counts
+
+
+HERO_URL = ("https://raw.githubusercontent.com/elsayedelmandoh/"
+            "elsayedelmandoh.github.io/main/index.html")
+
+
+def problems_solved(fallback=None):
+    """The problems-solved figure the site hero shows, so the card cannot drift from it."""
+    try:
+        html = _req("GET", HERO_URL).text
+    except Exception:
+        return fallback
+    m = re.search(r'data-count="(\d+)">\d+</span></span>\s*'
+                  r'<span class="ledger__l">Problems solved', html)
+    return int(m.group(1)) if m else fallback
 
 
 def uptime():
@@ -490,8 +521,10 @@ def build_stats(s):
     svg.text(TILE_X + 16, y2 + 74, n(net), 40, "ac", True, bold=True)
     end_x = svg.text(TILE_X + 16, y2 + 112, add, 18, "ok", True)
     svg.text(end_x + 24, y2 + 112, dele, 18, "bad", True)
-    for i, (lab, val) in enumerate([("Projects", idx.get("Projects", 0)),
-                                    ("Coursework", idx.get("Coursework", 0))], start=1):
+    projects = idx.get("Project", idx.get("Projects", 0))
+    problems = problems_solved(idx.get("Problems solved", 0))
+    for i, (lab, val) in enumerate([("Projects", projects),
+                                    ("Problems solved", problems)], start=1):
         x = TILE_X + i * (w3 + TILE_GAP)
         svg.add(f'<rect x="{x}" y="{y2}" width="{w3}" height="{h2}" rx="10" class="card"/>')
         svg.text(x + 16, y2 + 28, lab, 13, "mu")
@@ -500,7 +533,7 @@ def build_stats(s):
     svg.label = (f"GitHub stats: {n(s['repos'])} repositories, {n(s['stars'])} stars, {n(s['commits'])} commits, "
                  f"{n(s['followers'])} followers, {n(s['contrib_total'])} contributions all time, "
                  f"{n(net)} net lines of code ({add} {dele}), "
-                 f"{n(idx.get('Projects', 0))} projects and {n(idx.get('Coursework', 0))} coursework repos")
+                 f"{n(projects)} projects and {n(problems)} problems solved across LeetCode, HackerRank and Deep-ML")
     return svg.render()
 
 
