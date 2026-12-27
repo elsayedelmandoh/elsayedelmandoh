@@ -33,8 +33,6 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
 - **52 certificates** = the 52 certificate rows in Plate 06 of index.html: 52 entries and 56 image files, because a few certificates run to more than one page.
 - **2+ years** = his own figure for time in production, not counted from this file.
 
-The evidence behind the hero on the site: 2+ years in production, 97 projects, 230 students, 259 problems solved, 52 certificates.
-
 | Repo | Type | Description |
 | --- | --- | --- |
 | **[deep-ml](https://github.com/elsayedelmandoh/deep-ml)** | Coursework | Python problem solving: 259 solutions across LeetCode (117), HackerRank (102) and Deep-ML (40), with a full index in INDEX.md. |
