@@ -8,20 +8,20 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
 
 ## Contents
 
-- [The Engineer](#the-engineer-1-coursework) · 1
-- [Work](#work-19-projects--2-coursework) · 21
-- [Projects](#projects-22-projects--9-forks) · 31
-  - [Things I built](#things-i-built-16-projects) · 16
-  - [Merged pull requests](#merged-pull-requests-6-projects) · 6
-  - [Open pull requests](#open-pull-requests-5-forks) · 5
-  - [Planned contributions](#planned-contributions-4-forks) · 4
-- [Services](#services-6-projects--1-coursework) · 7
-- [Education](#education-36-projects) · 36
-  - [Master's deliverables](#masters-deliverables-17-projects) · 17
-  - [Bachelor's deliverables](#bachelors-deliverables-19-projects) · 19
-- [Certificates](#certificates-10-coursework) · 10
-- [Awards](#awards-13-projects--1-idea) · 14
-- [Contact](#contact-1-project--2-ideas--1-profile) · 4
+- [The Engineer · 1](#the-engineer-1-coursework)
+- [Work · 21](#work-19-projects--2-coursework)
+- [Projects · 31](#projects-22-projects--9-forks)
+  - [Things I built · 16](#things-i-built-16-projects)
+  - [Merged pull requests · 6](#merged-pull-requests-6-projects)
+  - [Open pull requests · 5](#open-pull-requests-5-forks)
+  - [Planned contributions · 4](#planned-contributions-4-forks)
+- [Services · 7](#services-6-projects--1-coursework)
+- [Education · 36](#education-36-projects)
+  - [Master's deliverables · 17](#masters-deliverables-17-projects)
+  - [Bachelor's deliverables · 19](#bachelors-deliverables-19-projects)
+- [Certificates · 10](#certificates-10-coursework)
+- [Awards · 14](#awards-13-projects--1-idea)
+- [Contact · 4](#contact-1-project--2-ideas--1-profile)
 
 ## The Engineer (1 coursework)
 
