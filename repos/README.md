@@ -150,7 +150,7 @@ Work against other people's repositories that has not reached a pull request yet
 
 | Repo | Type | Description |
 | --- | --- | --- |
-| **[academic-linkedup](https://github.com/elsayedelmandoh/academic-linkedup)** | Project | An academic networking platform for the Egyptian education sector: Django REST API, skill profiles, and cosine-similarity matching with an explained score for every match. Graduation project, 2024. |
+| **[academic-linkedup](https://github.com/elsayedelmandoh/academic-linkedup)** | Project | An academic networking platform for the Egyptian education sector: Django REST API, skill profiles, and cosine-similarity matching with an explained score for every match. Graduation project, 2024. Stack: Python, Django, Django REST Framework, SQLite, cosine similarity, Docker. |
 | **[hospital-management-system](https://github.com/elsayedelmandoh/hospital-management-system)** | Project | Hospital database schema with a Tkinter desktop front end. |
 | **[mindmate](https://github.com/elsayedelmandoh/mindmate)** | Project | Entrepreneurship (ERU) project documents for a private AI-chatbot app: logo, UI/UX design and the pitch decks. |
 | **[library-db-system](https://github.com/elsayedelmandoh/library-db-system)** | Project | Library database design: logical ERD, physical schema, class diagram and the SQL. |
