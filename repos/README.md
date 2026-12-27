@@ -16,7 +16,7 @@ By Type, counted from the tables in this file: **89 Project**, 14 Coursework, 15
 - [Work (21)](#work-21)
 - [Projects (20)](#projects-20)
 - [Services (7)](#services-7)
-- [Education (30)](#education-30)
+- [Education (33)](#education-33)
   - [Master's deliverables (17)](#masters-deliverables-17)
   - [Bachelor's deliverables (16)](#bachelors-deliverables-16)
 - [Certificates (10)](#certificates-10)
@@ -122,7 +122,7 @@ Work against other people's repositories that has not reached a pull request yet
 | **[python-crash-course](https://github.com/elsayedelmandoh/python-crash-course)** | Coursework | Hands-On, Project-Based Introduction to Programming by Eric Matthes. |
 | **[bilingual-intent-chatbot](https://github.com/elsayedelmandoh/bilingual-intent-chatbot)** | Project | Intent chatbot over a small set of service and repair questions, in the browser or the terminal with no API keys: the bundled Keras model was trained on English only, and Arabic messages are matched against the Arabic intent patterns and return the paired reply. Keeps the original review-sentiment notebooks, including a bidirectional LSTM. |
 
-## Education (30)
+## Education (33)
 
 ### Master's deliverables (17)
 
