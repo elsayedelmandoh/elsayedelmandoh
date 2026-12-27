@@ -161,10 +161,10 @@ Work against other people's repositories that has not reached a pull request yet
 | **[attendance-management-system](https://github.com/elsayedelmandoh/attendance-management-system)** | Project | Face-recognition attendance: faces are encoded, matched against a known set and logged to a sheet. |
 | **[face-recognition-attendance-system](https://github.com/elsayedelmandoh/face-recognition-attendance-system)** | Project | Webcam face-recognition attendance, in a single notebook. |
 | **[course-registration-system](https://github.com/elsayedelmandoh/course-registration-system)** | Project | Course-enrolment website: HTML and CSS front end with a C# back end. |
-| **[rio-game](https://github.com/elsayedelmandoh/rio-game)** | Project | Small Python game with a bot opponent. |
-| **[arduino-menu](https://github.com/elsayedelmandoh/arduino-menu)** | Project | Arduino menu on a screen, scrolled and set with a rotary encoder. |
 | **[personal-assistant-chatbot](https://github.com/elsayedelmandoh/personal-assistant-chatbot)** | Project | Siri-style personal assistant that runs offline: a 24-intent classifier, rule-based date parsing, a dialogue manager with slot filling and confirmations, and skills that write reminders, calendar events, drafts and notes. |
 | **[esp8266-wifi-rover](https://github.com/elsayedelmandoh/esp8266-wifi-rover)** | Project | Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack. |
+| **[rio-game](https://github.com/elsayedelmandoh/rio-game)** | Project | Small Python game with a bot opponent. |
+| **[arduino-menu](https://github.com/elsayedelmandoh/arduino-menu)** | Project | Arduino menu on a screen, scrolled and set with a rotary encoder. |
 ## Certificates (10)
 
 | Repo | Type | Description |
