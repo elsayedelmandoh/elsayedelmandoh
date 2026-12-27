@@ -12,14 +12,14 @@ Every row carries a Type: Project, Coursework, Open-source contribution (PR), or
 
 - [The Engineer (1)](#the-engineer-1)
 - [Work (21)](#work-21)
-- [Projects (16)](#projects-16)
+- [Projects (21)](#projects-21)
 - [Services (7)](#services-7)
 - [Education (30)](#education-30)
   - [Master's deliverables (17)](#masters-deliverables-17)
-  - [Bachelor's deliverables (18)](#bachelors-deliverables-18)
+  - [Bachelor's deliverables (16)](#bachelors-deliverables-16)
 - [Certificates (10)](#certificates-10)
-- [Awards (14)](#awards-14)
-- [Contact (4)](#contact-4)
+- [Awards (12)](#awards-12)
+- [Contact (3)](#contact-3)
 
 ## The Engineer (1)
 
@@ -54,7 +54,7 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 | **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** | Coursework | Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023. |
 | **[ocr-cnn](https://github.com/elsayedelmandoh/ocr-cnn)** | Project | Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets. |
 
-## Projects (16)
+## Projects (21)
 
 | Repo | Type | Description |
 | --- | --- | --- |
@@ -74,6 +74,11 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 | **[horus](https://github.com/elsayedelmandoh/horus)** `private` | Project | Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation. |
 | **[dandy-walker-image-processing](https://github.com/elsayedelmandoh/dandy-walker-image-processing)** | Project | Python pipeline that denoises, deblurs, enhances and segments brain MRI, with every step measured, built from the CS303 reports. |
 | **[chatbot](https://github.com/elsayedelmandoh/chatbot)** | Project | Written note on how a Siri-like chatbot is built, kept as one text file. |
+| **[car-system-java](https://github.com/elsayedelmandoh/car-system-java)** | Project | Java exercise in classes and inheritance: a car agency that rents and sells. |
+| **[pharmacy](https://github.com/elsayedelmandoh/pharmacy)** | Project | System-analysis diagrams for a pharmacy management system, kept as one PDF. |
+| **[laser-targeting-robot](https://github.com/elsayedelmandoh/laser-targeting-robot)** | Project | Record of entry R07, AI-Laser Weapon, for Change Makers 2023 from Egyptian Russian University: what the entry was for and the competition it was submitted to. No design material in the repository. |
+| **[smart-farming](https://github.com/elsayedelmandoh/smart-farming)** | Project | ADC 2023 entry (project 359): zero-pesticide farming with free electricity. The repository holds the 2023 entry's proposal and README; the implementation is being built. |
+| **[elevenone](https://github.com/elsayedelmandoh/elevenone)** `private` | Project | Working record for the Eleven One brand as it stood on 12 December 2026: the decisions and the checks behind them, the questions still open, and the logo and palette artwork the identity was chosen from. Not a finished brand book. |
 
 ### Open-source contributions (11 pull requests, not repositories)
 
@@ -140,14 +145,13 @@ Work against other people's repositories that has not reached a pull request yet
 | **[csai810-multimodal-chatbot](https://github.com/elsayedelmandoh/csai810-multimodal-chatbot)** | Project | CSAI-810 course project: a chatbot that takes text and images together and reasons over the visual content. |
 | **[csai810-instructor-for-agentic-ai](https://github.com/elsayedelmandoh/csai810-instructor-for-agentic-ai)** | Project | CSAI-810 course project: an AI instructor for agentic AI, built with the Groq API and Gradio. |
 
-### Bachelor's deliverables (18)
+### Bachelor's deliverables (16)
 
 | Repo | Type | Description |
 | --- | --- | --- |
 | **[academic-linkedup](https://github.com/elsayedelmandoh/academic-linkedup)** | Project | An academic networking platform for the Egyptian education sector: Django REST API, skill profiles, and cosine-similarity matching with an explained score for every match. Graduation project, 2024. |
 | **[hospital-management-system](https://github.com/elsayedelmandoh/hospital-management-system)** | Project | Hospital database schema with a Tkinter desktop front end. |
 | **[mindmate](https://github.com/elsayedelmandoh/mindmate)** | Project | Entrepreneurship (ERU) project documents for a private AI-chatbot app: logo, UI/UX design and the pitch decks. |
-| **[car-system-java](https://github.com/elsayedelmandoh/car-system-java)** | Coursework | Java exercise in classes and inheritance: a car agency that rents and sells. |
 | **[library-db-system](https://github.com/elsayedelmandoh/library-db-system)** | Project | Library database design: logical ERD, physical schema, class diagram and the SQL. |
 | **[gemilla](https://github.com/elsayedelmandoh/gemilla)** | Project | GemiLla is a Streamlit-based project that allows two conversational agents, Gemini and LLaMA, to engage in interactive discussions. It demonstrates the... |
 | **[text-emotion-classifier](https://github.com/elsayedelmandoh/text-emotion-classifier)** | Project | Three-way classification of short social posts into negative, neutral or positive: TF-IDF and Naive Bayes at 94% validation and 91% test, against an LSTM at 92% and 93%. |
@@ -155,7 +159,6 @@ Work against other people's repositories that has not reached a pull request yet
 | **[card-match-game](https://github.com/elsayedelmandoh/card-match-game)** | Project | Card game in two builds with the same rules: the original Tkinter window and a Gradio version that runs in a browser. 36-card deck, four cards a side, Play swaps a random card from each row, three passes end it. |
 | **[personal-assistant-speech-text](https://github.com/elsayedelmandoh/personal-assistant-speech-text)** | Project | Streamlit assistant that answers with Gemini (gemini-flash-latest, through its OpenAI-compatible endpoint), takes a spoken or typed question, and reads the reply back with pyttsx3. |
 | **[traffic-lights](https://github.com/elsayedelmandoh/traffic-lights)** | Project | Four-way traffic-light controller with pedestrian crossing, written in Assembly. |
-| **[pharmacy](https://github.com/elsayedelmandoh/pharmacy)** | Coursework | System-analysis diagrams for a pharmacy management system, kept as one PDF. |
 | **[attendance-management-system](https://github.com/elsayedelmandoh/attendance-management-system)** | Project | Face-recognition attendance: faces are encoded, matched against a known set and logged to a sheet. |
 | **[face-recognition-attendance-system](https://github.com/elsayedelmandoh/face-recognition-attendance-system)** | Project | Webcam face-recognition attendance, in a single notebook. |
 | **[course-registration-system](https://github.com/elsayedelmandoh/course-registration-system)** | Project | Course-enrolment website: HTML and CSS front end with a C# back end. |
@@ -177,31 +180,28 @@ Work against other people's repositories that has not reached a pull request yet
 | **[explority-data-analysis](https://github.com/elsayedelmandoh/explority-data-analysis)** | Coursework | Exploratory data analysis notebooks: techniques for finding structure in a dataset. |
 | **[python](https://github.com/elsayedelmandoh/python)** | Coursework | Python scripts and examples, from beginner exercises upward. |
 
-## Awards (14)
+## Awards (12)
 
 | Repo | Type | Description |
 | --- | --- | --- |
 | **[rate-limiter](https://github.com/elsayedelmandoh/rate-limiter)** | Project | Thread-safe API rate limiting in Python: a sliding window per client and endpoint, and a token bucket with time-based refill, behind one interface, with a measured offered-load benchmark. |
 | **[kaggle-disaster-tweets-distilbert](https://github.com/elsayedelmandoh/kaggle-disaster-tweets-distilbert)** | Project | Kaggle Disaster Tweets (nlp-getting-started): TF-IDF baseline and a fine-tuned DistilBERT, public leaderboard 0.83634, rank 203 of about 818 teams. |
-| **[laser-targeting-robot](https://github.com/elsayedelmandoh/laser-targeting-robot)** | Other | Record of entry R07, AI-Laser Weapon, for Change Makers 2023 from Egyptian Russian University: what the entry was for and the competition it was submitted to. No design material in the repository. |
 | **[medgenius-diagnosis-assistant](https://github.com/elsayedelmandoh/medgenius-diagnosis-assistant)** | Project | AI healthcare platform for faster diagnosis and remote consultation. 16th UGRF Competition. |
 | **[orchestrate-hackerrank](https://github.com/elsayedelmandoh/orchestrate-hackerrank)** | Project | HackerRank Orchestrate December 2026 entry: a campaign budget agent that splits each client's remaining ad budget across 30 campaigns, with its evaluator, reports and the three submission files, plus the five archived practice editions. |
 | **[planetx-nasa26](https://github.com/elsayedelmandoh/planetx-nasa26)** | Project | Web tool that blinks SPHEREx sky images over time, built for the 2026 NASA Space Apps Challenge. |
 | **[spaceeye-geoai](https://github.com/elsayedelmandoh/spaceeye-geoai)** | Project | Ranks 12 coded R7 compounds for an inspection committee from free satellite data, with a Streamlit dashboard and a hybrid RAG chatbot. |
 | **[ammit-agent-sentinel](https://github.com/elsayedelmandoh/ammit-agent-sentinel)** | Project | The written design of an ITC 2026 entry, plus the sentinel protocol built and measured: 5 of 5 injections caught at the first reasoning step, 3 killed automatically, 0 of the 5 clean documents flagged. |
 | **[egyptian-dialect-asr-paper](https://github.com/elsayedelmandoh/egyptian-dialect-asr-paper)** | Project | Entry abstract for the 8th Military Technical College competition (AIC-2) on Arabic speech recognition for the Egyptian dialect in noisy, overlapping audio. The abstract and the competition's own forms are kept, beside a separate implementation: Whisper tiny adapted on the MGB-3 Egyptian Arabic mirror, scored on clean, noise and overlap conditions. |
-| **[smart-farming](https://github.com/elsayedelmandoh/smart-farming)** | Other | ADC 2023 entry (project 359): zero-pesticide farming with free electricity. The repository holds the 2023 entry's proposal and README; the implementation is being built. |
 | **[detect-terrorists](https://github.com/elsayedelmandoh/detect-terrorists)** | Project | YOLOv8x model that separates civilians from armed individuals and detects weapons. Air Defense College competition. |
 | **[military-news-sentiment](https://github.com/elsayedelmandoh/military-news-sentiment)** | Project | The ITC 2023 proposal, plus a pipeline over public news: 126 headlines sorted into politics-only and military, scored with VADER, with a hand-labelled precision and recall check. |
 | **[arabic-summarization-mt5](https://github.com/elsayedelmandoh/arabic-summarization-mt5)** | Project | Fine-tuned mT5-base for Arabic abstractive summarization, run from the command line on a CPU with no GPU and no API key: a paragraph in, a short summary out, scored with ROUGE on the competition validation set (R-1 0.10, R-2 0.02, R-L 0.08). |
 | **[space-food-3d-printing](https://github.com/elsayedelmandoh/space-food-3d-printing)** | Project | "Power of 3D": a Global Sustainability Space Challenge application proposing 3D-printed food for astronauts, with a slicing and material estimate of what one printed portion would cost. |
 
-## Contact (4)
+## Contact (3)
 
 | Repo | Type | Description |
 | --- | --- | --- |
 | **[blueprint](https://github.com/elsayedelmandoh/blueprint)** `private` | Other | Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own. |
-| **[elevenone](https://github.com/elsayedelmandoh/elevenone)** `private` | Other | Working record for the Eleven One brand as it stood on 12 December 2026: the decisions and the checks behind them, the questions still open, and the logo and palette artwork the identity was chosen from. Not a finished brand book. |
 | **[elsayedelmandoh.github.io](https://github.com/elsayedelmandoh/elsayedelmandoh.github.io)** | Other | Portfolio site, served on GitHub Pages. |
 | **[elsayedelmandoh](https://github.com/elsayedelmandoh/elsayedelmandoh)** | Other | Profile README. |
 
