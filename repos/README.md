@@ -27,7 +27,7 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 
 | Repo | Type | Description |
 | --- | --- | --- |
-| **[deep-ml](https://github.com/elsayedelmandoh/deep-ml)** | Other | Python problem solving: 259 solutions across LeetCode (117), HackerRank (102) and Deep-ML (40), with a full index in INDEX.md. |
+| **[deep-ml](https://github.com/elsayedelmandoh/deep-ml)** | Other | Python problem solving: 258 solutions across LeetCode (117), HackerRank (102) and Deep-ML (39), with a full index in INDEX.md. |
 ## Work (21)
 
 | Repo | Type | Description |
@@ -144,7 +144,7 @@ Work against other people's repositories that has not reached a pull request yet
 | --- | --- | --- |
 | **[academic-linkedup](https://github.com/elsayedelmandoh/academic-linkedup)** | Project | An academic networking platform for the Egyptian education sector: Django REST API, skill profiles, and cosine-similarity matching with an explained score for every match. Graduation project, 2024. |
 | **[hospital-management-system](https://github.com/elsayedelmandoh/hospital-management-system)** | Project | Hospital database schema with a Tkinter desktop front end. |
-| **[mindmate](https://github.com/elsayedelmandoh/mindmate)** | Project | App that gives people somewhere private to talk a problem through with an AI chatbot. |
+| **[mindmate](https://github.com/elsayedelmandoh/mindmate)** | Project | Entrepreneurship (ERU) project documents for a private AI-chatbot app: logo, UI/UX design and the pitch decks. |
 | **[car-system-java](https://github.com/elsayedelmandoh/car-system-java)** | Course | Java exercise in classes and inheritance: a car agency that rents and sells. |
 | **[library-db-system](https://github.com/elsayedelmandoh/library-db-system)** | Project | Library database design: logical ERD, physical schema, class diagram and the SQL. |
 | **[gemilla](https://github.com/elsayedelmandoh/gemilla)** | Project | GemiLla is a Streamlit-based project that allows two conversational agents, Gemini and LLaMA, to engage in interactive discussions. It demonstrates the... |
@@ -153,12 +153,12 @@ Work against other people's repositories that has not reached a pull request yet
 | **[card-match-game](https://github.com/elsayedelmandoh/card-match-game)** | Project | Card game in two builds with the same rules: the original Tkinter window and a Gradio version that runs in a browser. 36-card deck, four cards a side, Play swaps a random card from each row, three passes end it. |
 | **[personal-assistant-speech-text](https://github.com/elsayedelmandoh/personal-assistant-speech-text)** | Project | Streamlit assistant that answers with Gemini (gemini-flash-latest, through its OpenAI-compatible endpoint), takes a spoken or typed question, and reads the reply back with pyttsx3. |
 | **[traffic-lights](https://github.com/elsayedelmandoh/traffic-lights)** | Project | Four-way traffic-light controller with pedestrian crossing, written in Assembly. |
-| **[pharmacy](https://github.com/elsayedelmandoh/pharmacy)** | Course | Semester 3 coursework. |
+| **[pharmacy](https://github.com/elsayedelmandoh/pharmacy)** | Course | System-analysis diagrams for a pharmacy management system, kept as one PDF. |
 | **[attendance-management-system](https://github.com/elsayedelmandoh/attendance-management-system)** | Project | Face-recognition attendance: faces are encoded, matched against a known set and logged to a sheet. |
 | **[face-recognition-attendance-system](https://github.com/elsayedelmandoh/face-recognition-attendance-system)** | Project | Webcam face-recognition attendance, in a single notebook. |
 | **[dany-walker](https://github.com/elsayedelmandoh/dany-walker)** | Other | Written reports on Dandy-Walker malformation and its image processing. |
 | **[course-registration-system](https://github.com/elsayedelmandoh/course-registration-system)** | Project | Course-enrolment website: HTML and CSS front end with a C# back end. |
-| **[chatbot](https://github.com/elsayedelmandoh/chatbot)** | Course | Semester 6 NLP coursework. |
+| **[chatbot](https://github.com/elsayedelmandoh/chatbot)** | Course | Written note on how a Siri-like chatbot is built, kept as one text file. |
 | **[rio-game](https://github.com/elsayedelmandoh/rio-game)** | Project | Small Python game with a bot opponent. |
 | **[arduino-menu](https://github.com/elsayedelmandoh/arduino-menu)** | Project | Arduino menu on a screen, scrolled and set with a rotary encoder. |
 | **[esp8266-wifi-rover](https://github.com/elsayedelmandoh/esp8266-wifi-rover)** | Project | Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack. |
