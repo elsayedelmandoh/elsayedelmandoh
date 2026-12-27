@@ -12,11 +12,11 @@ Every row carries a Type: Project, Coursework, Open-source contribution (PR), or
 
 - [The Engineer (1)](#the-engineer-1)
 - [Work (21)](#work-21)
-- [Projects (21)](#projects-21)
+- [Projects (20)](#projects-20)
 - [Services (7)](#services-7)
 - [Education (30)](#education-30)
   - [Master's deliverables (17)](#masters-deliverables-17)
-  - [Bachelor's deliverables (16)](#bachelors-deliverables-16)
+  - [Bachelor's deliverables (17)](#bachelors-deliverables-17)
 - [Certificates (10)](#certificates-10)
 - [Awards (12)](#awards-12)
 - [Contact (3)](#contact-3)
@@ -54,7 +54,7 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 | **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** | Coursework | Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023. |
 | **[ocr-cnn](https://github.com/elsayedelmandoh/ocr-cnn)** | Project | Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets. |
 
-## Projects (21)
+## Projects (20)
 
 | Repo | Type | Description |
 | --- | --- | --- |
@@ -73,7 +73,6 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 | **[medical-intent-chatbot](https://github.com/elsayedelmandoh/medical-intent-chatbot)** | Project | Medical Q&A bot over 19 intents: a bag-of-words sentence, a three-layer PyTorch classifier, a reply from the matched intent's list, and a 0.75 confidence gate that says it does not understand instead of guessing. |
 | **[horus](https://github.com/elsayedelmandoh/horus)** `private` | Project | Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation. |
 | **[dandy-walker-image-processing](https://github.com/elsayedelmandoh/dandy-walker-image-processing)** | Project | Python pipeline that denoises, deblurs, enhances and segments brain MRI, with every step measured, built from the CS303 reports. |
-| **[personal-assistant-chatbot](https://github.com/elsayedelmandoh/personal-assistant-chatbot)** | Project | Siri-style personal assistant that runs offline: a 24-intent classifier, rule-based date parsing, a dialogue manager with slot filling and confirmations, and skills that write reminders, calendar events, drafts and notes. |
 | **[car-system-java](https://github.com/elsayedelmandoh/car-system-java)** | Project | Java exercise in classes and inheritance: a car agency that rents and sells. |
 | **[pharmacy](https://github.com/elsayedelmandoh/pharmacy)** | Project | System-analysis diagrams for a pharmacy management system, kept as one PDF. |
 | **[laser-targeting-robot](https://github.com/elsayedelmandoh/laser-targeting-robot)** | Project | Record of entry R07, AI-Laser Weapon, for Change Makers 2023 from Egyptian Russian University: what the entry was for and the competition it was submitted to. No design material in the repository. |
@@ -145,7 +144,7 @@ Work against other people's repositories that has not reached a pull request yet
 | **[csai810-multimodal-chatbot](https://github.com/elsayedelmandoh/csai810-multimodal-chatbot)** | Project | CSAI-810 course project: a chatbot that takes text and images together and reasons over the visual content. |
 | **[csai810-instructor-for-agentic-ai](https://github.com/elsayedelmandoh/csai810-instructor-for-agentic-ai)** | Project | CSAI-810 course project: an AI instructor for agentic AI, built with the Groq API and Gradio. |
 
-### Bachelor's deliverables (16)
+### Bachelor's deliverables (17)
 
 | Repo | Type | Description |
 | --- | --- | --- |
@@ -164,6 +163,7 @@ Work against other people's repositories that has not reached a pull request yet
 | **[course-registration-system](https://github.com/elsayedelmandoh/course-registration-system)** | Project | Course-enrolment website: HTML and CSS front end with a C# back end. |
 | **[rio-game](https://github.com/elsayedelmandoh/rio-game)** | Project | Small Python game with a bot opponent. |
 | **[arduino-menu](https://github.com/elsayedelmandoh/arduino-menu)** | Project | Arduino menu on a screen, scrolled and set with a rotary encoder. |
+| **[personal-assistant-chatbot](https://github.com/elsayedelmandoh/personal-assistant-chatbot)** | Project | Siri-style personal assistant that runs offline: a 24-intent classifier, rule-based date parsing, a dialogue manager with slot filling and confirmations, and skills that write reminders, calendar events, drafts and notes. |
 | **[esp8266-wifi-rover](https://github.com/elsayedelmandoh/esp8266-wifi-rover)** | Project | Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack. |
 ## Certificates (10)
 
