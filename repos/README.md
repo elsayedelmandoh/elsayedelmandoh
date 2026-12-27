@@ -60,7 +60,7 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 
 | Repo | Type | Description |
 | --- | --- | --- |
-| **[scenario-to-production-pipeline](https://github.com/elsayedelmandoh/scenario-to-production-pipeline)** | Project | Delivery repository for an Arabic scenario-to-production pipeline: a written Arabic scenario becomes structured production instructions, Arabic text stays correct through image and video rendering, and multi-dialect speech output is measured rather than described. |
+| **[scenario-to-production-pipeline](https://github.com/elsayedelmandoh/scenario-to-production-pipeline)** `private` | Project | Client delivery repository, private. |
 | **[arabic-multidialect-tts](https://github.com/elsayedelmandoh/arabic-multidialect-tts)** | Project | An open evaluation of Arabic text-to-speech: which models exist, which dialects they actually speak, what their licences allow, how they score on one fixed test set, and what happened when one was fine-tuned on Egyptian Cairene speech. |
 | **[egyptian-tts-tiny-voca](https://github.com/elsayedelmandoh/egyptian-tts-tiny-voca)** | Project | Egyptian Arabic and MSA text to speech on the CPU through ONNX Runtime, with samples and measured speed. |
 | **[egyptian-dialect-agent](https://github.com/elsayedelmandoh/egyptian-dialect-agent)** | Project | Voice agent on a CPU: faster-whisper hears the question, Jais-3-7B or Karnak-6B answers, tiny-voca speaks it back. |
