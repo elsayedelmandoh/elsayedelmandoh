@@ -12,11 +12,11 @@ Every row carries a Type: Project, Course, Open-source contribution (PR), or Oth
 
 - [The Engineer (1)](#the-engineer-1)
 - [Work (21)](#work-21)
-- [Projects (14)](#projects-14)
+- [Projects (16)](#projects-16)
 - [Services (7)](#services-7)
 - [Education (30)](#education-30)
   - [Master's deliverables (17)](#masters-deliverables-17)
-  - [Bachelor's deliverables (20)](#bachelors-deliverables-20)
+  - [Bachelor's deliverables (18)](#bachelors-deliverables-18)
 - [Certificates (10)](#certificates-10)
 - [Awards (14)](#awards-14)
 - [Contact (4)](#contact-4)
@@ -54,7 +54,7 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 | **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** | Course | Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023. |
 | **[ocr-cnn](https://github.com/elsayedelmandoh/ocr-cnn)** | Project | Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets. |
 
-## Projects (14)
+## Projects (16)
 
 | Repo | Type | Description |
 | --- | --- | --- |
@@ -72,6 +72,8 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 | **[qatar-events-scraper](https://github.com/elsayedelmandoh/qatar-events-scraper)** | Project | Scraper for the Visit Qatar events calendar: 20 cards parsed into 10 unique events with venue, coordinates and dates, written to JSON and SQLite, plus a report on the four other sites. |
 | **[medical-intent-chatbot](https://github.com/elsayedelmandoh/medical-intent-chatbot)** | Project | Medical Q&A bot over 19 intents: a bag-of-words sentence, a three-layer PyTorch classifier, a reply from the matched intent's list, and a 0.75 confidence gate that says it does not understand instead of guessing. |
 | **[horus](https://github.com/elsayedelmandoh/horus)** `private` | Other | Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation. |
+| **[dany-walker](https://github.com/elsayedelmandoh/dany-walker)** | Project | Written reports on Dandy-Walker malformation and its image processing. |
+| **[chatbot](https://github.com/elsayedelmandoh/chatbot)** | Project | Written note on how a Siri-like chatbot is built, kept as one text file. |
 
 ### Open-source contributions (11 pull requests, not repositories)
 
@@ -138,7 +140,7 @@ Work against other people's repositories that has not reached a pull request yet
 | **[csai810-multimodal-chatbot](https://github.com/elsayedelmandoh/csai810-multimodal-chatbot)** | Course | CSAI-810 course project: a chatbot that takes text and images together and reasons over the visual content. |
 | **[csai810-instructor-for-agentic-ai](https://github.com/elsayedelmandoh/csai810-instructor-for-agentic-ai)** | Course | CSAI-810 course project: an AI instructor for agentic AI, built with the Groq API and Gradio. |
 
-### Bachelor's deliverables (20)
+### Bachelor's deliverables (18)
 
 | Repo | Type | Description |
 | --- | --- | --- |
@@ -156,9 +158,7 @@ Work against other people's repositories that has not reached a pull request yet
 | **[pharmacy](https://github.com/elsayedelmandoh/pharmacy)** | Course | System-analysis diagrams for a pharmacy management system, kept as one PDF. |
 | **[attendance-management-system](https://github.com/elsayedelmandoh/attendance-management-system)** | Project | Face-recognition attendance: faces are encoded, matched against a known set and logged to a sheet. |
 | **[face-recognition-attendance-system](https://github.com/elsayedelmandoh/face-recognition-attendance-system)** | Project | Webcam face-recognition attendance, in a single notebook. |
-| **[dany-walker](https://github.com/elsayedelmandoh/dany-walker)** | Other | Written reports on Dandy-Walker malformation and its image processing. |
 | **[course-registration-system](https://github.com/elsayedelmandoh/course-registration-system)** | Project | Course-enrolment website: HTML and CSS front end with a C# back end. |
-| **[chatbot](https://github.com/elsayedelmandoh/chatbot)** | Course | Written note on how a Siri-like chatbot is built, kept as one text file. |
 | **[rio-game](https://github.com/elsayedelmandoh/rio-game)** | Project | Small Python game with a bot opponent. |
 | **[arduino-menu](https://github.com/elsayedelmandoh/arduino-menu)** | Project | Arduino menu on a screen, scrolled and set with a rotary encoder. |
 | **[esp8266-wifi-rover](https://github.com/elsayedelmandoh/esp8266-wifi-rover)** | Project | Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack. |
