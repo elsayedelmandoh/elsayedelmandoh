@@ -4,15 +4,17 @@ Newest first, in every section: every table and list in this file runs from the 
 
 Every repository on this account that is not a fork: 107 in total, 102 public and 5 private, grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. Repositories marked `private` are private. The eight forks on the account are not rows here and are not counted in the 107, so a new fork never changes these numbers.
 
-The sections are named for the plates they mirror; the first one, The Engineer, holds the evidence behind the hero's figures, which is the site's Plate 00. Open-source contributions has no plate of its own; it sits inside Projects as its own block, and its rows are pull requests rather than repositories, so they are not counted in the 107: one row per contribution, naming the repository, the number, what it did, and whether it is merged or open. One row in Master's deliverables, the CISC-898 project, links a private repository in the MinimalLM organisation; it is not one of this account's 107, so the repository tables hold 108 rows.
+The sections are named for the plates they mirror; the first one, The Engineer, holds the evidence behind the hero's figures, which is the site's Plate 00. Open-source contributions has no plate of its own; it sits inside Projects as its own block, and its rows are pull requests rather than repositories, so they are not counted in the 107: one row per contribution, naming the repository, the number, what it did, and whether it is merged or open. One row in Master's deliverables, the CISC-898 project, links a private repository in the MinimalLM organisation; it is not one of this account's 107, so the repository tables hold 107 rows.
 
-Every row carries a Type: Project, Coursework, Open-source contribution (PR), or Other. The hero figure of 60+ projects counts the rows typed Project across all sections of this file, not only the cards shown on the Projects plate.
+Every row carries a Type: Project, Coursework, Fork, Profile, or Idea. The hero figure of 60+ projects counts the rows typed Project across all sections of this file, not only the cards shown on the Projects plate.
+
+By Type, counted from the tables in this file: **89 Project**, 14 Coursework, 15 Fork, 3 Idea, 1 Profile, which is 122 rows in all (107 repository rows, 11 pull-request rows and 4 open-source todo rows). The 89 is the figure the site's Activity card shows for projects.
 
 ## Contents
 
 - [The Engineer (1)](#the-engineer-1)
 - [Work (21)](#work-21)
-- [Projects (21)](#projects-21)
+- [Projects (20)](#projects-20)
 - [Services (7)](#services-7)
 - [Education (30)](#education-30)
   - [Master's deliverables (17)](#masters-deliverables-17)
@@ -27,7 +29,7 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 
 | Repo | Type | Description |
 | --- | --- | --- |
-| **[deep-ml](https://github.com/elsayedelmandoh/deep-ml)** | Other | Python problem solving: 259 solutions across LeetCode (117), HackerRank (102) and Deep-ML (40), with a full index in INDEX.md. |
+| **[deep-ml](https://github.com/elsayedelmandoh/deep-ml)** | Coursework | Python problem solving: 259 solutions across LeetCode (117), HackerRank (102) and Deep-ML (40), with a full index in INDEX.md. |
 ## Work (21)
 
 | Repo | Type | Description |
@@ -54,7 +56,7 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 | **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** | Coursework | Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023. |
 | **[ocr-cnn](https://github.com/elsayedelmandoh/ocr-cnn)** | Project | Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets. |
 
-## Projects (21)
+## Projects (20)
 
 | Repo | Type | Description |
 | --- | --- | --- |
@@ -71,14 +73,13 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 | **[sdn-dos-detection](https://github.com/elsayedelmandoh/sdn-dos-detection)** | Project | Denial-of-service detection on software-defined-network flow statistics: four classifiers, four evaluation splits, NSL-KDD cross-check. |
 | **[qatar-events-scraper](https://github.com/elsayedelmandoh/qatar-events-scraper)** | Project | Scraper for the Visit Qatar events calendar: 20 cards parsed into 10 unique events with venue, coordinates and dates, written to JSON and SQLite, plus a report on the four other sites. |
 | **[medical-intent-chatbot](https://github.com/elsayedelmandoh/medical-intent-chatbot)** | Project | Medical Q&A bot over 19 intents: a bag-of-words sentence, a three-layer PyTorch classifier, a reply from the matched intent's list, and a 0.75 confidence gate that says it does not understand instead of guessing. |
-| **[horus](https://github.com/elsayedelmandoh/horus)** `private` | Project | Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation. |
+| **[horus](https://github.com/elsayedelmandoh/horus)** `private` | Idea | Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation. |
 | **[dandy-walker-image-processing](https://github.com/elsayedelmandoh/dandy-walker-image-processing)** | Project | Python pipeline that denoises, deblurs, enhances and segments brain MRI, with every step measured, built from the CS303 reports. |
-| **[chatbot](https://github.com/elsayedelmandoh/chatbot)** | Project | Written note on how a Siri-like chatbot is built, kept as one text file. |
 | **[car-system-java](https://github.com/elsayedelmandoh/car-system-java)** | Project | Java exercise in classes and inheritance: a car agency that rents and sells. |
 | **[pharmacy](https://github.com/elsayedelmandoh/pharmacy)** | Project | System-analysis diagrams for a pharmacy management system, kept as one PDF. |
 | **[laser-targeting-robot](https://github.com/elsayedelmandoh/laser-targeting-robot)** | Project | Record of entry R07, AI-Laser Weapon, for Change Makers 2023 from Egyptian Russian University: what the entry was for and the competition it was submitted to. No design material in the repository. |
 | **[smart-farming](https://github.com/elsayedelmandoh/smart-farming)** | Project | ADC 2023 entry (project 359): zero-pesticide farming with free electricity. The repository holds the 2023 entry's proposal and README; the implementation is being built. |
-| **[elevenone](https://github.com/elsayedelmandoh/elevenone)** `private` | Project | Working record for the Eleven One brand as it stood on 12 December 2026: the decisions and the checks behind them, the questions still open, and the logo and palette artwork the identity was chosen from. Not a finished brand book. |
+| **[elevenone](https://github.com/elsayedelmandoh/elevenone)** `private` | Idea | Working record for the Eleven One brand as it stood on 12 December 2026: the decisions and the checks behind them, the questions still open, and the logo and palette artwork the identity was chosen from. Not a finished brand book. |
 
 ### Open-source contributions (11 pull requests, not repositories)
 
@@ -86,17 +87,17 @@ Mirrors the contribution cards on Plate 03, Projects. Pull requests against othe
 
 | Repo | Type | Description |
 | --- | --- | --- |
-| **[mishkal #75](https://github.com/linuxscout/mishkal/pull/75)** | Open-source contribution (PR) | Document the Flask web interface so the README's run instructions work, and log inside the web directory when the configured path is missing (issue #66). Open. |
-| **[openhalal #107](https://github.com/sTUNTOW/openhalal/pull/107)** | Open-source contribution (PR) | Arabic: find E471 written noun first and transliterated (issue #104). Merged 2026-12-16. |
-| **[ofinTech-Desk #140](https://github.com/OfinTech/ofinTech-Desk/pull/140)** | Open-source contribution (PR) | Arabic is folded once, so a word is found however it was written (#105). Merged 2026-12-13. |
-| **[openhalal #64](https://github.com/sTUNTOW/openhalal/pull/64)** | Open-source contribution (PR) | Arabic: stop false alarms on "contains no pork" and "alcohol-free" (#46). Merged 2026-12-13. |
-| **[shamy-arabic-nlp #476](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/476)** | Open-source contribution (PR) | Spell six everyday words with lexicon entries (#353). Merged 2026-12-13. |
-| **[shamy-arqam #8](https://github.com/omarelshamy25x/shamy-arqam/pull/8)** | Open-source contribution (PR) | Add find_digits() and build digit_style() on it (#3). Merged 2026-12-13. |
-| **[shamy-arabic-nlp #474](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/474)** | Open-source contribution (PR) | Spell six everyday Egyptian words with lexicon entries (#404). Merged 2026-12-13. |
-| **[Maha #111](https://github.com/TRoboto/Maha/pull/111)** | Open-source contribution (PR) | Bump retired action pins so CI can run again. Open. |
-| **[camel_tools #179](https://github.com/CAMeL-Lab/camel_tools/pull/179)** | Open-source contribution (PR) | Document Analyzer backoff modes (fixes #49). Open. |
-| **[camel_tools #189](https://github.com/CAMeL-Lab/camel_tools/pull/189)** | Open-source contribution (PR) | Move the deep learning dependencies into a `dl` extra, so installing camel-tools for the character utilities no longer pulls torch and its CUDA wheels (#173). Open. |
-| **[Maha #110](https://github.com/TRoboto/Maha/pull/110)** | Open-source contribution (PR) | Raise typing-extensions constraint to ^4.0.0 (fixes #108). Open. |
+| **[mishkal #75](https://github.com/linuxscout/mishkal/pull/75)** | Fork | Document the Flask web interface so the README's run instructions work, and log inside the web directory when the configured path is missing (issue #66). Open. |
+| **[openhalal #107](https://github.com/sTUNTOW/openhalal/pull/107)** | Fork | Arabic: find E471 written noun first and transliterated (issue #104). Merged 2026-12-16. |
+| **[ofinTech-Desk #140](https://github.com/OfinTech/ofinTech-Desk/pull/140)** | Fork | Arabic is folded once, so a word is found however it was written (#105). Merged 2026-12-13. |
+| **[openhalal #64](https://github.com/sTUNTOW/openhalal/pull/64)** | Fork | Arabic: stop false alarms on "contains no pork" and "alcohol-free" (#46). Merged 2026-12-13. |
+| **[shamy-arabic-nlp #476](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/476)** | Fork | Spell six everyday words with lexicon entries (#353). Merged 2026-12-13. |
+| **[shamy-arqam #8](https://github.com/omarelshamy25x/shamy-arqam/pull/8)** | Fork | Add find_digits() and build digit_style() on it (#3). Merged 2026-12-13. |
+| **[shamy-arabic-nlp #474](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/474)** | Fork | Spell six everyday Egyptian words with lexicon entries (#404). Merged 2026-12-13. |
+| **[Maha #111](https://github.com/TRoboto/Maha/pull/111)** | Fork | Bump retired action pins so CI can run again. Open. |
+| **[camel_tools #179](https://github.com/CAMeL-Lab/camel_tools/pull/179)** | Fork | Document Analyzer backoff modes (fixes #49). Open. |
+| **[camel_tools #189](https://github.com/CAMeL-Lab/camel_tools/pull/189)** | Fork | Move the deep learning dependencies into a `dl` extra, so installing camel-tools for the character utilities no longer pulls torch and its CUDA wheels (#173). Open. |
+| **[Maha #110](https://github.com/TRoboto/Maha/pull/110)** | Fork | Raise typing-extensions constraint to ^4.0.0 (fixes #108). Open. |
 
 ### Open-source todo (not counted)
 
@@ -104,10 +105,10 @@ Work against other people's repositories that has not reached a pull request yet
 
 | Repo | Type | Description |
 | --- | --- | --- |
-| **[markitdown #2336](https://github.com/microsoft/markitdown/issues/2336)** | Other (open-source todo, no PR yet) | Arabic and RTL PDF text is extracted in visual order. See [his scoping comment](https://github.com/microsoft/markitdown/issues/2336#issuecomment-7818534915) on the issue. Work sits on the [fix-pdf-arabic-rtl](https://github.com/elsayedelmandoh/markitdown/tree/fix-pdf-arabic-rtl) branch: the converter fix, a real visual-order PDF fixture, and an end-to-end test that fails on the parent commit and passes on the branch, black clean. No pull request yet: no maintainer has replied, and #2882 already covers the reading order. |
-| **[kitab-metadata-automation #3](https://github.com/OpenITI/kitab-metadata-automation/issues/3)** | Other (open-source todo, no PR yet) | The metadata script needs validation checks. |
-| **[kitab-metadata-automation #2](https://github.com/OpenITI/kitab-metadata-automation/issues/2)** | Other (open-source todo, no PR yet) | Metadata population uses conflicting text versions. |
-| **[python-arabic-reshaper #97](https://github.com/mpcabd/python-arabic-reshaper/issues/97)** | Other (open-source todo, no PR yet) | The README image links are broken. |
+| **[markitdown #2336](https://github.com/microsoft/markitdown/issues/2336)** | Fork | Arabic and RTL PDF text is extracted in visual order. See [his scoping comment](https://github.com/microsoft/markitdown/issues/2336#issuecomment-7818534915) on the issue. Work sits on the [fix-pdf-arabic-rtl](https://github.com/elsayedelmandoh/markitdown/tree/fix-pdf-arabic-rtl) branch: the converter fix, a real visual-order PDF fixture, and an end-to-end test that fails on the parent commit and passes on the branch, black clean. No pull request yet: no maintainer has replied, and #2882 already covers the reading order. |
+| **[kitab-metadata-automation #3](https://github.com/OpenITI/kitab-metadata-automation/issues/3)** | Fork | The metadata script needs validation checks. |
+| **[kitab-metadata-automation #2](https://github.com/OpenITI/kitab-metadata-automation/issues/2)** | Fork | Metadata population uses conflicting text versions. |
+| **[python-arabic-reshaper #97](https://github.com/mpcabd/python-arabic-reshaper/issues/97)** | Fork | The README image links are broken. |
 
 ## Services (7)
 
@@ -201,9 +202,9 @@ Work against other people's repositories that has not reached a pull request yet
 
 | Repo | Type | Description |
 | --- | --- | --- |
-| **[blueprint](https://github.com/elsayedelmandoh/blueprint)** `private` | Other | Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own. |
-| **[elsayedelmandoh.github.io](https://github.com/elsayedelmandoh/elsayedelmandoh.github.io)** | Other | Portfolio site, served on GitHub Pages. |
-| **[elsayedelmandoh](https://github.com/elsayedelmandoh/elsayedelmandoh)** | Other | Profile README. |
+| **[blueprint](https://github.com/elsayedelmandoh/blueprint)** `private` | Idea | Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own. |
+| **[elsayedelmandoh.github.io](https://github.com/elsayedelmandoh/elsayedelmandoh.github.io)** | Project | Portfolio site, served on GitHub Pages. |
+| **[elsayedelmandoh](https://github.com/elsayedelmandoh/elsayedelmandoh)** | Profile | Profile README. |
 
 ---
 
