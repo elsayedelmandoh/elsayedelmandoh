@@ -139,9 +139,11 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 
 ### Master's deliverables (17)
 
+The first row, minimal-lm, lives in the MinimalLM organisation and not on this account, so it is not part of the repository count: the count is this account's own repositories only, and the row is here because it is a deliverable, not because it is one of them.
+
 | Repo | Type | Description |
 | --- | --- | --- |
-| **[minimal-lm](https://github.com/MinimalLM/minimal-lm)** `private` | Project | CISC-898 master's project: verbosity-aware decoding for token-efficient language model inference, generating fewer tokens without retraining while the answers stay complete. |
+| **[minimal-lm](https://github.com/MinimalLM/minimal-lm)** `private organisation` | Project | CISC-898 master's project: verbosity-aware decoding for token-efficient language model inference, generating fewer tokens without retraining while the answers stay complete. |
 | **[cisc856-sarsa-vs-q-learning](https://github.com/elsayedelmandoh/cisc856-sarsa-vs-q-learning)** | Project | CISC 856 course project: SARSA and Q-learning on a 10x9 gridworld. |
 | **[cisc856-atari-rl-benchmarking](https://github.com/elsayedelmandoh/cisc856-atari-rl-benchmarking)** | Project | CISC 856 course project: reproducible DQN, PPO and DiscreteSAC benchmarks on Atari 2600, with a proposal and a final report. |
 | **[cisc856-monte-carlo-control](https://github.com/elsayedelmandoh/cisc856-monte-carlo-control)** | Project | CISC 856 course project: four Monte Carlo RL algorithms on a 3x4 gridworld, exploring starts, epsilon-greedy and off-policy weighted importance sampling. |
