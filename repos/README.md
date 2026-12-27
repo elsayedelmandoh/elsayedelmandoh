@@ -12,9 +12,9 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
 - [Work (21)](#work-21)
 - [Projects (16)](#projects-16)
 - [Services (7)](#services-7)
-- [Education (30)](#education-30)
+- [Education (36)](#education-36)
   - [Master's deliverables (17)](#masters-deliverables-17)
-  - [Bachelor's deliverables (20)](#bachelors-deliverables-20)
+  - [Bachelor's deliverables (19)](#bachelors-deliverables-19)
 - [Certificates (10)](#certificates-10)
 - [Awards (14)](#awards-14)
 - [Contact (4)](#contact-4)
@@ -75,25 +75,36 @@ The evidence behind the hero on the site: 2+ years in production, 91 projects, 2
 
 ### Open-source contributions: merged (6), open (5), todo (4)
 
-Mirrors the contribution cards on Plate 03, Projects. Pull requests against other people's repositories: one row per contribution, not repositories, so they are not counted in the 107.
+Mirrors the contribution cards on Plate 03, Projects. Pull requests against other people's repositories: one row per contribution, not repositories, so they are not counted in the 108.
+
+#### Merged (6)
+
+A merged pull request is typed Project: he wrote it, it landed, and it stands as work he delivered.
 
 | Repo | Type | Description |
 | --- | --- | --- |
-| **[mishkal #75](https://github.com/linuxscout/mishkal/pull/75)** | Fork | Document the Flask web interface so the README's run instructions work, and log inside the web directory when the configured path is missing (issue #66). Open. |
 | **[openhalal #107](https://github.com/sTUNTOW/openhalal/pull/107)** | Project | Arabic: find E471 written noun first and transliterated (issue #104). Merged 2026-12-16. |
 | **[ofinTech-Desk #140](https://github.com/OfinTech/ofinTech-Desk/pull/140)** | Project | Arabic is folded once, so a word is found however it was written (#105). Merged 2026-12-13. |
 | **[openhalal #64](https://github.com/sTUNTOW/openhalal/pull/64)** | Project | Arabic: stop false alarms on "contains no pork" and "alcohol-free" (#46). Merged 2026-12-13. |
 | **[shamy-arabic-nlp #476](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/476)** | Project | Spell six everyday words with lexicon entries (#353). Merged 2026-12-13. |
 | **[shamy-arqam #8](https://github.com/omarelshamy25x/shamy-arqam/pull/8)** | Project | Add find_digits() and build digit_style() on it (#3). Merged 2026-12-13. |
 | **[shamy-arabic-nlp #474](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/474)** | Project | Spell six everyday Egyptian words with lexicon entries (#404). Merged 2026-12-13. |
+
+#### Open (5)
+
+An open pull request is typed Fork: it is work offered against someone else's repository and not yet theirs.
+
+| Repo | Type | Description |
+| --- | --- | --- |
+| **[mishkal #75](https://github.com/linuxscout/mishkal/pull/75)** | Fork | Document the Flask web interface so the README's run instructions work, and log inside the web directory when the configured path is missing (issue #66). Open. |
 | **[Maha #111](https://github.com/TRoboto/Maha/pull/111)** | Fork | Bump retired action pins so CI can run again. Open. |
 | **[camel_tools #179](https://github.com/CAMeL-Lab/camel_tools/pull/179)** | Fork | Document Analyzer backoff modes (fixes #49). Open. |
 | **[camel_tools #189](https://github.com/CAMeL-Lab/camel_tools/pull/189)** | Fork | Move the deep learning dependencies into a `dl` extra, so installing camel-tools for the character utilities no longer pulls torch and its CUDA wheels (#173). Open. |
 | **[Maha #110](https://github.com/TRoboto/Maha/pull/110)** | Fork | Raise typing-extensions constraint to ^4.0.0 (fixes #108). Open. |
 
-### Open-source todo (not counted)
+#### Todo (4)
 
-Work against other people's repositories that has not reached a pull request yet, so it is not counted in the eleven above. A pull request belongs in the contributions table from the moment it is opened; an item leaves this table the moment it becomes one.
+An issue or a branch with no pull request yet is typed Fork, the same as an open one; an item leaves this table the moment a pull request opens.
 
 | Repo | Type | Description |
 | --- | --- | --- |
@@ -114,7 +125,7 @@ Work against other people's repositories that has not reached a pull request yet
 | **[python-crash-course](https://github.com/elsayedelmandoh/python-crash-course)** | Coursework | Hands-On, Project-Based Introduction to Programming by Eric Matthes. |
 | **[bilingual-intent-chatbot](https://github.com/elsayedelmandoh/bilingual-intent-chatbot)** | Project | Intent chatbot over a small set of service and repair questions, in the browser or the terminal with no API keys: the bundled Keras model was trained on English only, and Arabic messages are matched against the Arabic intent patterns and return the paired reply. Keeps the original review-sentiment notebooks, including a bidirectional LSTM. |
 
-## Education (30)
+## Education (36)
 
 ### Master's deliverables (17)
 
@@ -138,7 +149,7 @@ Work against other people's repositories that has not reached a pull request yet
 | **[csai810-multimodal-chatbot](https://github.com/elsayedelmandoh/csai810-multimodal-chatbot)** | Project | CSAI-810 course project: a chatbot that takes text and images together and reasons over the visual content. |
 | **[csai810-instructor-for-agentic-ai](https://github.com/elsayedelmandoh/csai810-instructor-for-agentic-ai)** | Project | CSAI-810 course project: an AI instructor for agentic AI, built with the Groq API and Gradio. |
 
-### Bachelor's deliverables (20)
+### Bachelor's deliverables (19)
 
 | Repo | Type | Description |
 | --- | --- | --- |
