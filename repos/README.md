@@ -10,7 +10,7 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
 
 - [The Engineer](#the-engineer-1-coursework) · 1
 - [Work](#work-19-projects--2-coursework) · 21
-- [Repositories](#repositories-22-projects--9-forks) · 31
+- [Projects](#projects-22-projects--9-forks) · 31
   - [Things I built](#things-i-built-16-projects) · 16
   - [Merged pull requests](#merged-pull-requests-6-projects) · 6
   - [Open pull requests](#open-pull-requests-5-forks) · 5
@@ -56,7 +56,7 @@ The evidence behind the hero on the site: 2+ years in production, 91 projects, 2
 | **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** | Coursework | Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023. |
 | **[ocr-cnn](https://github.com/elsayedelmandoh/ocr-cnn)** | Project | Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets. |
 
-## Repositories (22 projects & 9 forks)
+## Projects (22 projects & 9 forks)
 
 ### Things I built (16 projects)
 
