@@ -8,17 +8,15 @@ The sections are named for the plates they mirror; the first one, The Engineer, 
 
 Every row carries a Type: Project, Coursework, Open-source contribution (PR), or Other. The hero figure of 60+ projects counts the rows typed Project across all sections of this file, not only the cards shown on the Projects plate.
 
-By Type, counted from the tables in this file: **91 Project**, 13 Coursework, 11 Open-source contribution (PR), 4 Other, and 4 open-source todos with no PR yet, which is 123 rows in all (108 repository rows, 11 PR rows and 4 open-source todo rows). The 91 is the figure the site's Activity card shows for projects.
-
 ## Contents
 
 - [The Engineer (1)](#the-engineer-1)
 - [Work (21)](#work-21)
-- [Projects (20)](#projects-20)
+- [Projects (21)](#projects-21)
 - [Services (7)](#services-7)
 - [Education (30)](#education-30)
   - [Master's deliverables (17)](#masters-deliverables-17)
-  - [Bachelor's deliverables (17)](#bachelors-deliverables-17)
+  - [Bachelor's deliverables (16)](#bachelors-deliverables-16)
 - [Certificates (10)](#certificates-10)
 - [Awards (12)](#awards-12)
 - [Contact (3)](#contact-3)
@@ -56,7 +54,7 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 | **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** | Coursework | Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023. |
 | **[ocr-cnn](https://github.com/elsayedelmandoh/ocr-cnn)** | Project | Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets. |
 
-## Projects (20)
+## Projects (21)
 
 | Repo | Type | Description |
 | --- | --- | --- |
@@ -70,11 +68,12 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 | **[friend-recommender](https://github.com/elsayedelmandoh/friend-recommender)** | Project | Seven recommender models on the public Last.fm Asia graph, evaluated against each other, with the figures and the sources in the repository. |
 | **[instagram-media-scraper](https://github.com/elsayedelmandoh/instagram-media-scraper)** | Project | Scripts that pull media off Instagram: a single-reel downloader that takes a session id, and a Selenium flow that searches a handle or keyword and collects each post's images and videos. Needs your own logged-in session. |
 | **[childcare-vision-notebooks](https://github.com/elsayedelmandoh/childcare-vision-notebooks)** | Project | Four computer-vision tasks around watching over a child: activity recognition, facial expression, clothing segmentation with a similarity pass, and child and caregiver detection with YOLOv8. The notebooks are the record; `src/childcare_vision` is the part that runs, one entry point per task. |
-| **[detection-of-denial-of-service](https://github.com/elsayedelmandoh/detection-of-denial-of-service)** | Project | Paper on denial-of-service attacks. |
+| **[sdn-dos-detection](https://github.com/elsayedelmandoh/sdn-dos-detection)** | Project | Denial-of-service detection on software-defined-network flow statistics: four classifiers, four evaluation splits, NSL-KDD cross-check. |
 | **[qatar-events-scraper](https://github.com/elsayedelmandoh/qatar-events-scraper)** | Project | Scraper for the Visit Qatar events calendar: 20 cards parsed into 10 unique events with venue, coordinates and dates, written to JSON and SQLite, plus a report on the four other sites. |
 | **[medical-intent-chatbot](https://github.com/elsayedelmandoh/medical-intent-chatbot)** | Project | Medical Q&A bot over 19 intents: a bag-of-words sentence, a three-layer PyTorch classifier, a reply from the matched intent's list, and a 0.75 confidence gate that says it does not understand instead of guessing. |
 | **[horus](https://github.com/elsayedelmandoh/horus)** `private` | Project | Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation. |
 | **[dandy-walker-image-processing](https://github.com/elsayedelmandoh/dandy-walker-image-processing)** | Project | Python pipeline that denoises, deblurs, enhances and segments brain MRI, with every step measured, built from the CS303 reports. |
+| **[chatbot](https://github.com/elsayedelmandoh/chatbot)** | Project | Written note on how a Siri-like chatbot is built, kept as one text file. |
 | **[car-system-java](https://github.com/elsayedelmandoh/car-system-java)** | Project | Java exercise in classes and inheritance: a car agency that rents and sells. |
 | **[pharmacy](https://github.com/elsayedelmandoh/pharmacy)** | Project | System-analysis diagrams for a pharmacy management system, kept as one PDF. |
 | **[laser-targeting-robot](https://github.com/elsayedelmandoh/laser-targeting-robot)** | Project | Record of entry R07, AI-Laser Weapon, for Change Makers 2023 from Egyptian Russian University: what the entry was for and the competition it was submitted to. No design material in the repository. |
@@ -146,7 +145,7 @@ Work against other people's repositories that has not reached a pull request yet
 | **[csai810-multimodal-chatbot](https://github.com/elsayedelmandoh/csai810-multimodal-chatbot)** | Project | CSAI-810 course project: a chatbot that takes text and images together and reasons over the visual content. |
 | **[csai810-instructor-for-agentic-ai](https://github.com/elsayedelmandoh/csai810-instructor-for-agentic-ai)** | Project | CSAI-810 course project: an AI instructor for agentic AI, built with the Groq API and Gradio. |
 
-### Bachelor's deliverables (17)
+### Bachelor's deliverables (16)
 
 | Repo | Type | Description |
 | --- | --- | --- |
@@ -163,10 +162,9 @@ Work against other people's repositories that has not reached a pull request yet
 | **[attendance-management-system](https://github.com/elsayedelmandoh/attendance-management-system)** | Project | Face-recognition attendance: faces are encoded, matched against a known set and logged to a sheet. |
 | **[face-recognition-attendance-system](https://github.com/elsayedelmandoh/face-recognition-attendance-system)** | Project | Webcam face-recognition attendance, in a single notebook. |
 | **[course-registration-system](https://github.com/elsayedelmandoh/course-registration-system)** | Project | Course-enrolment website: HTML and CSS front end with a C# back end. |
-| **[personal-assistant-chatbot](https://github.com/elsayedelmandoh/personal-assistant-chatbot)** | Project | Siri-style personal assistant that runs offline: a 24-intent classifier, rule-based date parsing, a dialogue manager with slot filling and confirmations, and skills that write reminders, calendar events, drafts and notes. |
-| **[esp8266-wifi-rover](https://github.com/elsayedelmandoh/esp8266-wifi-rover)** | Project | Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack. |
 | **[rio-game](https://github.com/elsayedelmandoh/rio-game)** | Project | Small Python game with a bot opponent. |
 | **[arduino-menu](https://github.com/elsayedelmandoh/arduino-menu)** | Project | Arduino menu on a screen, scrolled and set with a rotary encoder. |
+| **[esp8266-wifi-rover](https://github.com/elsayedelmandoh/esp8266-wifi-rover)** | Project | Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack. |
 ## Certificates (10)
 
 | Repo | Type | Description |
