@@ -302,11 +302,18 @@ def repo_index():
     except FileNotFoundError:
         return {}
     counts, types, problems = {}, {}, None
+    in_contributions = False
     for line in text.splitlines():
         if line.startswith("#"):
+            # The contributions block holds pull requests and issues, not
+            # repositories: its rows are typed Project or Fork but they are
+            # not repositories, so they never count towards the project figure.
+            in_contributions = "open-source contributions" in line.lower()
             m = re.match(r"#{2,4}\s+(.+?)\s*\((\d+)[^)]*\)\s*$", line)
             if m:
                 counts[m.group(1).strip()] = int(m.group(2))
+            continue
+        if line.startswith("| **[") and in_contributions:
             continue
         if line.startswith("| **["):
             cells = [c.strip() for c in line.strip().strip("|").split("|")]
