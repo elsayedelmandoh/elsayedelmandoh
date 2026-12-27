@@ -8,20 +8,20 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
 
 ## Contents
 
-- [The Engineer](#the-engineer-1-coursework)
-- [Work](#work-19-projects--2-coursework)
-- [Projects](#projects-22-projects--9-forks)
-  - [Projects](#projects-16-projects)
-  - [Open-source contributions: merged](#open-source-contributions-merged-6-projects)
-  - [Open-source contributions: open](#open-source-contributions-open-5-forks)
-  - [Open-source contributions: todo](#open-source-contributions-todo-4-forks)
-- [Services](#services-6-projects--1-coursework)
-- [Education](#education-36-projects)
-  - [Master's deliverables](#masters-deliverables-17-projects)
-  - [Bachelor's deliverables](#bachelors-deliverables-19-projects)
-- [Certificates](#certificates-10-coursework)
-- [Awards](#awards-13-projects--1-idea)
-- [Contact](#contact-1-project--2-ideas--1-profile)
+- [The Engineer](#the-engineer-1-coursework) · 1
+- [Work](#work-19-projects--2-coursework) · 21
+- [Things I built](#things-i-built-22-projects--9-forks) · 31
+  - [Repositories](#repositories-16-projects) · 16
+  - [Merged pull requests](#merged-pull-requests-6-projects) · 6
+  - [Open pull requests](#open-pull-requests-5-forks) · 5
+  - [Planned contributions](#planned-contributions-4-forks) · 4
+- [Services](#services-6-projects--1-coursework) · 7
+- [Education](#education-36-projects) · 36
+  - [Master's deliverables](#masters-deliverables-17-projects) · 17
+  - [Bachelor's deliverables](#bachelors-deliverables-19-projects) · 19
+- [Certificates](#certificates-10-coursework) · 10
+- [Awards](#awards-13-projects--1-idea) · 14
+- [Contact](#contact-1-project--2-ideas--1-profile) · 4
 
 ## The Engineer (1 coursework)
 
@@ -56,9 +56,9 @@ The evidence behind the hero on the site: 2+ years in production, 91 projects, 2
 | **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** | Coursework | Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023. |
 | **[ocr-cnn](https://github.com/elsayedelmandoh/ocr-cnn)** | Project | Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets. |
 
-## Projects (22 projects & 9 forks)
+## Things I built (22 projects & 9 forks)
 
-### Projects (16 projects)
+### Repositories (16 projects)
 
 | Repo | Type | Description |
 | --- | --- | --- |
@@ -81,7 +81,7 @@ The evidence behind the hero on the site: 2+ years in production, 91 projects, 2
 
 Mirrors the contribution cards on Plate 03, Projects. Pull requests against other people's repositories: one row per contribution, not repositories, so they are not counted in the 108.
 
-### Open-source contributions: merged (6 projects)
+### Merged pull requests (6 projects)
 
 Mirrors the contribution cards on Plate 03, Projects. Pull requests against other people's repositories: one row per contribution, not repositories, so they are not counted in the 108.
 
@@ -96,7 +96,7 @@ A merged pull request is typed Project: he wrote it, it landed, and it stands as
 | **[shamy-arqam #8](https://github.com/omarelshamy25x/shamy-arqam/pull/8)** | Project | Add find_digits() and build digit_style() on it (#3). Merged 2026-12-13. |
 | **[shamy-arabic-nlp #474](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/474)** | Project | Spell six everyday Egyptian words with lexicon entries (#404). Merged 2026-12-13. |
 
-### Open-source contributions: open (5 forks)
+### Open pull requests (5 forks)
 
 An open pull request is typed Fork: it is work offered against someone else's repository and not yet theirs.
 
@@ -108,7 +108,7 @@ An open pull request is typed Fork: it is work offered against someone else's re
 | **[camel_tools #189](https://github.com/CAMeL-Lab/camel_tools/pull/189)** | Fork | Move the deep learning dependencies into a `dl` extra, so installing camel-tools for the character utilities no longer pulls torch and its CUDA wheels (#173). Open. |
 | **[Maha #110](https://github.com/TRoboto/Maha/pull/110)** | Fork | Raise typing-extensions constraint to ^4.0.0 (fixes #108). Open. |
 
-### Open-source contributions: todo (4 forks)
+### Planned contributions (4 forks)
 
 An issue or a branch with no pull request yet is typed Fork, the same as an open one; an item leaves this table the moment a pull request opens.
 
