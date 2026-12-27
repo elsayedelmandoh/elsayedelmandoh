@@ -1,14 +1,10 @@
 # Repositories
 
-Newest first, in every section: every table and list in this file runs from the newest item at the top to the oldest at the bottom.
+Every table and list runs newest first.
 
-Every repository on this account that is not a fork: 108 in total, 102 public and 6 private, grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. Repositories marked `private` are private. The eight forks on the account are not rows here and are not counted in the 108, so a new fork never changes these numbers.
+This account has 108 repositories that are not forks, 102 public and 6 private, one row each, grouped into sections that mirror the plates of the portfolio site. The 8 forks are not rows and not counted, so a new fork never changes a number. One row, the CISC-898 project under Master's deliverables, is a private repository in the MinimalLM organisation and is not one of the 108.
 
-The sections are named for the plates they mirror; the first one, The Engineer, holds the evidence behind the hero's figures, which is the site's Plate 00. Open-source contributions has no plate of its own; it sits inside Projects as its own block, and its rows are pull requests rather than repositories, so they are not counted in the 106: one row per contribution, naming the repository, the number, what it did, and whether it is merged or open. One row in Master's deliverables, the CISC-898 project, links a private repository in the MinimalLM organisation; it is not one of this account's 108, so the repository tables hold 109 rows.
-
-Every row carries a Type: Project, Coursework, Fork, Profile, or Idea. The hero figure of 60+ projects counts the repository rows typed Project across all sections of this file, not only the cards shown on the Projects plate; a merged pull request is typed Project in the contributions block but is not a repository, so it is not part of that figure.
-
-By Type, counted from the tables in this file: **97 Project**, 14 Coursework, 9 Fork, 3 Idea, 1 Profile, which is 124 rows in all (109 repository rows, 11 pull-request rows and 4 open-source todo rows). Of the 97 Project rows, 6 are merged pull requests against other people's repositories; the 91 repository rows typed Project are the ones the site's Activity card counts.
+Every row is typed Project, Coursework, Fork, Profile or Idea: 97 Project, 14 Coursework, 9 Fork, 3 Idea, 1 Profile, which is 124 rows — 108 repositories, 11 pull requests, 4 open-source todos and that one organisation repository. The hero's 91 counts the repository rows typed Project; a merged pull request is typed Project but is not a repository, so it is not part of that 91. Open-source contributions sit inside Projects as their own block: one row per pull request, with the repository, the number, what it did and whether it is merged or open.
 
 ## Contents
 
