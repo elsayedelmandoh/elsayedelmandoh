@@ -8,6 +8,8 @@ The sections are named for the plates they mirror; the first one, The Engineer, 
 
 Every row carries a Type: Project, Coursework, Open-source contribution (PR), or Other. The hero figure of 60+ projects counts the rows typed Project across all sections of this file, not only the cards shown on the Projects plate.
 
+By Type, counted from the tables in this file: **91 Project**, 13 Coursework, 11 Open-source contribution (PR), 4 Other, and 4 open-source todos with no PR yet, which is 123 rows in all (108 repository rows, 11 PR rows and 4 open-source todo rows). The 91 is the figure the site's Activity card shows for projects.
+
 ## Contents
 
 - [The Engineer (1)](#the-engineer-1)
