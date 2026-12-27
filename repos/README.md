@@ -78,7 +78,7 @@ The evidence behind the hero on the site: 2+ years in production, 60+ projects, 
 | **[car-system-java](https://github.com/elsayedelmandoh/car-system-java)** | Project | Java exercise in classes and inheritance: a car agency that rents and sells. |
 | **[pharmacy](https://github.com/elsayedelmandoh/pharmacy)** | Project | System-analysis diagrams for a pharmacy management system, kept as one PDF. |
 | **[laser-targeting-robot](https://github.com/elsayedelmandoh/laser-targeting-robot)** | Project | Record of entry R07, AI-Laser Weapon, for Change Makers 2023 from Egyptian Russian University: what the entry was for and the competition it was submitted to. No design material in the repository. |
-| **[smart-farming](https://github.com/elsayedelmandoh/smart-farming)** | Project | ADC 2023 entry (project 359): zero-pesticide farming with free electricity. The repository holds the 2023 entry's proposal and README; the implementation is being built. |
+| **[smart-farming](https://github.com/elsayedelmandoh/smart-farming)** | Project | ADC 2023 entry (project 359): pest detection and laser aiming for the smart-farming entry, a nine-class insect classifier and camera-to-head geometry with measured results (0.678 accuracy and 0.661 macro-F1 on 230 held-out photos, 0.926 pest-versus-non-target AUC, 2.82 mm rms aim error at 0.62 m, 236 targets per minute). Stack: Python, PyTorch (frozen ResNet-18), scikit-learn, numpy, Gradio. |
 | **[elevenone](https://github.com/elsayedelmandoh/elevenone)** `private` | Idea | Working record for the Eleven One brand as it stood on 12 December 2026: the decisions and the checks behind them, the questions still open, and the logo and palette artwork the identity was chosen from. Not a finished brand book. |
 
 ### Open-source contributions (11 pull requests, not repositories)
@@ -196,7 +196,7 @@ Work against other people's repositories that has not reached a pull request yet
 | **[detect-terrorists](https://github.com/elsayedelmandoh/detect-terrorists)** | Project | YOLOv8x model that separates civilians from armed individuals and detects weapons. Air Defense College competition. |
 | **[military-news-sentiment](https://github.com/elsayedelmandoh/military-news-sentiment)** | Project | The ITC 2023 proposal, plus a pipeline over public news: 126 headlines sorted into politics-only and military, scored with VADER, with a hand-labelled precision and recall check. |
 | **[arabic-summarization-mt5](https://github.com/elsayedelmandoh/arabic-summarization-mt5)** | Project | Fine-tuned mT5-base for Arabic abstractive summarization, run from the command line on a CPU with no GPU and no API key: a paragraph in, a short summary out, scored with ROUGE on the competition validation set (R-1 0.10, R-2 0.02, R-L 0.08). |
-| **[space-food-3d-printing](https://github.com/elsayedelmandoh/space-food-3d-printing)** | Project | "Power of 3D": a Global Sustainability Space Challenge application proposing 3D-printed food for astronauts, with a slicing and material estimate of what one printed portion would cost. |
+| **[space-food-3d-printing](https://github.com/elsayedelmandoh/space-food-3d-printing)** | Project | "Power of 3D": a design and simulation tool for 3D-printed meals on long missions. It slices a meal shape into layers and a nozzle path and prices that path in paste, powder, water, pressure and minutes, for a Global Sustainability Space Challenge entry. Stack: Python, matplotlib, pytest, 54 tests. |
 
 ## Contact (3)
 
