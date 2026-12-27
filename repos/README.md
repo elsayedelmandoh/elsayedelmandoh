@@ -2,7 +2,7 @@
 
 Every table and list runs newest first.
 
-This account has 108 repositories that are not forks, 102 public and 6 private, one row each, grouped into sections that mirror the plates of the portfolio site. The 8 forks are not rows and not counted, so a new fork never changes a number. One row, the CISC-898 project under Master's deliverables, is a private repository in the MinimalLM organisation and is not one of the 108.
+This account has 108 repositories that are not forks, 102 public and 6 private, one row each, grouped into sections that mirror the plates of the portfolio site; `private` means the repository is private, and `private organisation` means it lives in another organisation rather than on this account. The first section, The Engineer, is Plate 00 on the site and holds the evidence behind the hero's figures. The 8 forks are not rows and not counted, so a new fork never changes a number. One row, the CISC-898 project under Master's deliverables, is a private repository in the MinimalLM organisation and is not one of the 108.
 
 Every row is typed Project, Coursework, Fork, Profile or Idea: 97 Project, 14 Coursework, 9 Fork, 3 Idea, 1 Profile, which is 124 rows — 108 repositories, 11 pull requests, 4 open-source todos and that one organisation repository. The hero's 91 counts the repository rows typed Project; a merged pull request is typed Project but is not a repository, so it is not part of that 91. Open-source contributions sit inside Projects as their own block: one row per pull request, with the repository, the number, what it did and whether it is merged or open.
 
