@@ -22,9 +22,9 @@ Every figure in the hero strip on the site, and the line it is counted from, so 
 - [Work · 21](#work-19-projects--2-coursework)
 - [Projects · 31](#projects-22-projects--9-forks)
   - [Things I built · 16](#things-i-built-16-projects)
-  - [Merged pull requests · 6](#merged-pull-requests-6-projects)
-  - [Open pull requests · 5](#open-pull-requests-5-forks)
-  - [Planned contributions · 4](#planned-contributions-4-forks)
+  - [Open-source contributions, merged · 6](#open-source-contributions-merged-6-projects)
+  - [Open-source contributions, open · 5](#open-source-contributions-open-5-forks)
+  - [Open-source contributions, planned · 4](#open-source-contributions-planned-4-forks)
 - [Services · 7](#services-6-projects--1-coursework)
 - [Education · 36](#education-36-projects)
   - [Master's deliverables · 17](#masters-deliverables-17-projects)
@@ -91,7 +91,9 @@ The evidence behind the hero on the site: 2+ years in production, 97 projects, 2
 
 Mirrors the contribution cards on Plate 03, Projects. Pull requests against other people's repositories: one row per contribution, not repositories, so they are not counted in the 108.
 
-### Merged pull requests (6 projects)
+### Open-source contributions, merged (6 projects)
+
+Pull requests to other people's repositories that were reviewed and merged upstream. Counted as Project.
 
 Mirrors the contribution cards on Plate 03, Projects. Pull requests against other people's repositories: one row per contribution, not repositories, so they are not counted in the 108.
 
@@ -106,7 +108,9 @@ A merged pull request is typed Project: he wrote it, it landed, and it stands as
 | **[shamy-arqam #8](https://github.com/omarelshamy25x/shamy-arqam/pull/8)** | Project | Add find_digits() and build digit_style() on it (#3). Merged 2026-12-13. |
 | **[shamy-arabic-nlp #474](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/474)** | Project | Spell six everyday Egyptian words with lexicon entries (#404). Merged 2026-12-13. |
 
-### Open pull requests (5 forks)
+### Open-source contributions, open (5 forks)
+
+Pull requests to other people's repositories that are still open and waiting on the maintainers. Counted as Fork until they merge.
 
 An open pull request is typed Fork: it is work offered against someone else's repository and not yet theirs.
 
@@ -118,7 +122,9 @@ An open pull request is typed Fork: it is work offered against someone else's re
 | **[camel_tools #189](https://github.com/CAMeL-Lab/camel_tools/pull/189)** | Fork | Move the deep learning dependencies into a `dl` extra, so installing camel-tools for the character utilities no longer pulls torch and its CUDA wheels (#173). Open. |
 | **[Maha #110](https://github.com/TRoboto/Maha/pull/110)** | Fork | Raise typing-extensions constraint to ^4.0.0 (fixes #108). Open. |
 
-### Planned contributions (4 forks)
+### Open-source contributions, planned (4 forks)
+
+Open-source work that has not reached a pull request yet: issues picked and scoped, no code submitted. Counted as Fork, and a row moves up to open the moment its pull request is opened.
 
 An issue or a branch with no pull request yet is typed Fork, the same as an open one; an item leaves this table the moment a pull request opens.
 
