@@ -15,7 +15,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme-about-dark.svg">
-  <img width="100%" alt="Six things about Elsayed. Currently building: RAG and agents, hybrid retrieval and agent loops over private documents, Arabic WhatsApp bots for small businesses. Education: M.Sc. AI and Data Science, Queen's University, Dec 2026, CGPA 4.03 / 4.30, Excellent with Honors. Research: MinimalLM, a training-free decoder that cuts output tokens and holds quality. Built: Arabic RAG and voice agents, retrieval at Recall@5 0.875 and a fully local Egyptian Arabic voice agent. Open source: five merged pull requests in Dec 2026. Freelance: ten builds delivered, WhatsApp bots, a care-provider assistant, an Arabic store assistant, a photo-aware viewing assistant and a coaching platform." src="assets/readme-about-light.svg">
+  <img width="100%" alt="Six things about Elsayed. Currently building: RAG and agents, hybrid retrieval and agent loops over private documents, Arabic WhatsApp bots for small businesses. Education: M.Sc. AI and Data Science, Queen's University, Dec 2026, CGPA 4.03 / 4.30, Excellent with Honors. Research: MinimalLM, a training-free decoder that cuts output tokens and holds quality. Built: Arabic RAG and voice agents, retrieval at Recall@5 0.875 and a fully local Egyptian Arabic voice agent. Open source: six merged pull requests in Dec 2026. Freelance: ten builds delivered, WhatsApp bots, a care-provider assistant, an Arabic store assistant, a photo-aware viewing assistant and a coaching platform." src="assets/readme-about-light.svg">
 </picture>
 
 </div>
