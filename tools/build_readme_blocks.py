@@ -275,12 +275,13 @@ PROJECTS = [
      "An Arabic text-to-speech benchmark across dialects: the same fixed line set run through 30+ "
      "models over seven Arabic varieties.",
      "30+ models, a fixed 84-line set over 7 Arabic varieties, per-dialect CER, WER and RTF"),
-    # figures read from docs/results/results.json at HEAD, written by scripts/evaluate.py
-    ("MENTAL HEALTH", "mindmate",
-     "An offline mental-health companion: the emotion behind a message, two coping exercises for it, "
-     "and a sign gloss. A crisis screen takes over before any coaching.",
-     "Macro-F1 0.627 against 0.429 for a keyword baseline over 252 messages, no false alarms on 60 "
-     "ordinary messages"),
+    # figures from the repo README at HEAD (Overview: SGD champion, Acc 0.8903, F1 0.8902) and its
+    # ten saved model artifacts, SGD among nine others, over 80,000 training / 20,000 held-out reviews
+    ("TEXT CLASSIFICATION", "csai801-sentiment-sleuth",
+     "Ten classical classifiers on TF-IDF n-grams over 80,000 Amazon reviews, set against heavy deep "
+     "models, with a live demo that compares them side by side.",
+     "SGD champion at 0.8903 accuracy and 0.8902 F1 on 20,000 held-out reviews, ahead of nine other "
+     "classical models"),
 ]
 
 PROJ_W, PROJ_H = 409.5, 219

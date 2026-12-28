@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/elsayedelmandoh/arabic-multidialect-tts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-arabic-multidialect-tts-dark.svg"><img width="48%" alt="arabic-multidialect-tts: 30+ models, a fixed 84-line set over 7 Arabic varieties, per-dialect CER, WER and RTF" src="assets/card-arabic-multidialect-tts-light.svg"></picture></a><a href="https://github.com/elsayedelmandoh/mindmate"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mindmate-dark.svg"><img width="48%" alt="mindmate: Macro-F1 0.627 against 0.429 for a keyword baseline over 252 messages, no false alarms on 60 ordinary messages" src="assets/card-mindmate-light.svg"></picture></a>
+<a href="https://github.com/elsayedelmandoh/arabic-multidialect-tts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-arabic-multidialect-tts-dark.svg"><img width="48%" alt="arabic-multidialect-tts: 30+ models, a fixed 84-line set over 7 Arabic varieties, per-dialect CER, WER and RTF" src="assets/card-arabic-multidialect-tts-light.svg"></picture></a><a href="https://github.com/elsayedelmandoh/csai801-sentiment-sleuth"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-csai801-sentiment-sleuth-dark.svg"><img width="48%" alt="csai801-sentiment-sleuth: SGD champion at 0.8903 accuracy and 0.8902 F1 on 20,000 held-out reviews, ahead of nine other classical models" src="assets/card-csai801-sentiment-sleuth-light.svg"></picture></a>
 </p>
 
 ## Open source
