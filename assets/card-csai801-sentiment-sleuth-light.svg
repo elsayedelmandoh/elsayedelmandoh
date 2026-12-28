@@ -12,8 +12,8 @@
 <text x="22.0" y="34.0" font-family="IBM Plex Mono" font-size="9" font-weight="500" fill="#6C7A75" letter-spacing="1.7">04 · TEXT CLASSIFICATION</text>
 <text x="22.0" y="62.0" font-family="Fraunces" font-size="18" font-weight="600" fill="#16211F" letter-spacing="-0.2">csai801-sentiment-sleuth</text>
 <text x="22.0" y="86.0" font-family="IBM Plex Sans" font-size="12" fill="#3B4A46">Ten classical classifiers on TF-IDF n-grams over 80,000 Amazon</text>
-<text x="22.0" y="102.0" font-family="IBM Plex Sans" font-size="12" fill="#3B4A46">reviews, set against heavy deep models, with a live demo that</text>
-<text x="22.0" y="118.0" font-family="IBM Plex Sans" font-size="12" fill="#3B4A46">compares them side by side.</text>
+<text x="22.0" y="102.0" font-family="IBM Plex Sans" font-size="12" fill="#3B4A46">reviews, tuned and compared against each other, with a live demo</text>
+<text x="22.0" y="118.0" font-family="IBM Plex Sans" font-size="12" fill="#3B4A46">that puts them side by side.</text>
 <rect x="22.0" y="138.0" width="2.0" height="38.0" rx="0" fill="#8A6618"/>
 <text x="34.0" y="148.0" font-family="IBM Plex Mono" font-size="8.5" font-weight="500" fill="#8A6618" letter-spacing="1.8">RESULT</text>
 <text x="34.0" y="166.0" font-family="IBM Plex Sans" font-size="12" fill="#16211F">SGD champion at 0.8903 accuracy and 0.8902 F1 on 20,000</text>

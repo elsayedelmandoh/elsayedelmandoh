@@ -278,8 +278,8 @@ PROJECTS = [
     # figures from the repo README at HEAD (Overview: SGD champion, Acc 0.8903, F1 0.8902) and its
     # ten saved model artifacts, SGD among nine others, over 80,000 training / 20,000 held-out reviews
     ("TEXT CLASSIFICATION", "csai801-sentiment-sleuth",
-     "Ten classical classifiers on TF-IDF n-grams over 80,000 Amazon reviews, set against heavy deep "
-     "models, with a live demo that compares them side by side.",
+     "Ten classical classifiers on TF-IDF n-grams over 80,000 Amazon reviews, tuned and compared "
+     "against each other, with a live demo that puts them side by side.",
      "SGD champion at 0.8903 accuracy and 0.8902 F1 on 20,000 held-out reviews, ahead of nine other "
      "classical models"),
 ]
