@@ -3,7 +3,7 @@
 <a href="https://elsayedelmandoh.github.io/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/readme-hero-dark.svg">
-    <img width="100%" alt="Elsayed Elmandoh: AI Engineer, NLP, LLM, RAG and agentic AI. Machine learning and NLP systems that ship in production. 2 years building, 116 repositories, 265 problems solved, 230 students taught." src="assets/readme-hero-light.svg">
+    <img width="100%" alt="Elsayed Elmandoh: AI Engineer, NLP, LLM, RAG and agentic AI. Machine learning and NLP systems that ship in production. 2 years building, 116 repositories, 266 problems solved, 230 students taught." src="assets/readme-hero-light.svg">
   </picture>
 </a>
 
