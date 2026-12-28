@@ -43,11 +43,7 @@
 ## Activity
 
 <p align="center">
-  <img src="assets/generated/stats.svg" width="100%" alt="GitHub stats: repositories and contributed repos, stars, commits, followers, active days, lines of code, projects and problems solved"/>
-</p>
-
-<p align="center">
-  <img src="assets/generated/streak.svg" width="100%" alt="Contribution streak: current streak, longest streak and contributions all time"/>
+  <img src="assets/generated/stats.svg" width="100%" alt="GitHub stats: contributions all time, the current and best streak, problems solved, then commits, repositories, projects, active days, stars, followers and lines of code"/>
 </p>
 
 <p align="center">

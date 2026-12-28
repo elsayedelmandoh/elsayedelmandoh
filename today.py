@@ -636,37 +636,55 @@ W3 = (1144 - 2 * TILE_GAP) // 3  # three cards on the same 1144 grid
 def build_stats(s):
     n = lambda x: f"{x:,}"
     idx = s.get("index") or {}
-    active_days = sum(1 for d in s["all_days"] if d["count"] > 0)
-    p = Panel(1200, 290, "github stats")
-    tiles = [("Repositories", n(s["repos"]),
-              [(f'+ {n(s["contributed"])}', "tx"), (" contributed to", "mu")]),
-             ("Stars", n(s["stars"]), None), ("Commits", n(s["commits"]), None),
-             ("Followers", n(s["followers"]), None),
-             ("Active days", n(active_days), "Days with a contribution")]
-    for i, (lab, val, sub) in enumerate(tiles):
-        tile(p, TILE_X + i * (TILE_W + TILE_GAP), 20, TILE_W, 100, lab, val, sub)
-
-    y2, h2 = 136, 134
+    active_days = s.get("active_days")
+    if active_days is None:
+        active_days = sum(1 for d in s["all_days"] if d["count"] > 0)
+    cur, best = s.get("streak") or streak_stats(s["all_days"], date.today().isoformat())
     net, add, dele = s["add"] - s["dele"], f'+{s["add"]:,}', f'-{s["dele"]:,}'
-    tile(p, TILE_X, y2, W3, h2, "Lines of code", n(net), None, 40, accent=True)
-    x = TILE_X + 16
-    for txt, cls in ((add, "gold"), (dele, "mu")):
-        wd = est(txt, 11, "m")
-        p.add(f'<text x="{x:.1f}" y="{y2 + h2 - 13}" font-size="11" class="m {cls}">{esc(txt)}</text>')
-        x += wd + 12
     projects = idx.get("Project", idx.get("Projects", 0))
     problems = problems_solved(idx.get("Problems solved", 0))
-    tile(p, TILE_X + W3 + TILE_GAP, y2, W3, h2, "Projects", n(projects),
-         "Listed in the repo index", 40)
-    tile(p, TILE_X + 2 * (W3 + TILE_GAP), y2, W3, h2, "Problems solved", n(problems),
-         "LeetCode, HackerRank, Deep-ML", 40)
 
-    p.label = (f"GitHub stats: {n(s['repos'])} repositories, {n(s['stars'])} stars, "
-               f"{n(s['commits'])} commits, {n(s['followers'])} followers, "
-               f"{n(s['contrib_total'])} contributions all time, "
-               f"{n(net)} net lines of code ({add} {dele}), "
-               f"{n(projects)} projects and {n(problems)} problems solved across LeetCode, "
-               f"HackerRank and Deep-ML")
+    # three rows by meaning: how consistently he shows up, how much he ships,
+    # then how far it reaches and how big it is.
+    W4 = (1144 - 3 * TILE_GAP) // 4
+    H_BIG, H_SMALL = 134, 100
+    y1 = 20
+    y2 = y1 + H_BIG + TILE_GAP
+    y3 = y2 + H_SMALL + TILE_GAP
+    p = Panel(1200, y3 + H_BIG + 20, "github stats")
+
+    consistency = [("Total contributions", n(s["contrib_total"]), "All time"),
+                   ("Streak", n(cur), [("Best ", "mu"), (n(best), "tx"), (" days", "mu")]),
+                   ("Problems solved", n(problems), "LeetCode, HackerRank, Deep-ML")]
+    for i, (lab, val, sub) in enumerate(consistency):
+        tile(p, TILE_X + i * (W3 + TILE_GAP), y1, W3, H_BIG, lab, val, sub, 40)
+
+    volume = [("Commits", n(s["commits"]), None),
+              ("Repositories", n(s["repos"]),
+               [(f'+ {n(s["contributed"])}', "tx"), (" contributed to", "mu")]),
+              ("Projects", n(projects), "Listed in the repo index"),
+              ("Active days", n(active_days), "Days with a contribution")]
+    for i, (lab, val, sub) in enumerate(volume):
+        tile(p, TILE_X + i * (W4 + TILE_GAP), y2, W4, H_SMALL, lab, val, sub)
+
+    reach = [("Stars", n(s["stars"]), None), ("Followers", n(s["followers"]), None)]
+    for i, (lab, val, sub) in enumerate(reach):
+        tile(p, TILE_X + i * (W3 + TILE_GAP), y3, W3, H_BIG, lab, val, sub, 40)
+    tile(p, TILE_X + 2 * (W3 + TILE_GAP), y3, W3, H_BIG, "Lines of code", n(net), None, 40,
+         accent=True)
+    x = TILE_X + 2 * (W3 + TILE_GAP) + 16
+    for txt, cls in ((add, "gold"), (dele, "mu")):
+        wd = est(txt, 11, "m")
+        p.add(f'<text x="{x:.1f}" y="{y3 + H_BIG - 13}" font-size="11" class="m {cls}">{esc(txt)}</text>')
+        x += wd + 12
+
+    p.label = (f"GitHub stats: {n(s['contrib_total'])} contributions all time, "
+               f"a {n(cur)} day streak with {n(best)} as the best, "
+               f"{n(problems)} problems solved across LeetCode, HackerRank and Deep-ML, "
+               f"{n(s['commits'])} commits, {n(s['repos'])} repositories, "
+               f"{n(projects)} projects, {n(active_days)} active days, "
+               f"{n(s['stars'])} stars, {n(s['followers'])} followers and "
+               f"{n(net)} net lines of code ({add} {dele})")
     return p.render()
 
 
@@ -687,17 +705,6 @@ def streak_stats(days, today=None):
             break
         current += 1
     return current, longest
-
-
-def build_streak(s):
-    cur, best = streak_stats(s["all_days"], date.today().isoformat())
-    p = Panel(1200, 150, f"Streak: current {cur} days, longest {best} days, "
-                         f"{s['contrib_total']:,} contributions all time")
-    for i, (lab, val, sub) in enumerate([("Current streak", cur, "Days"),
-                                         ("Longest streak", best, "Days"),
-                                         ("Total contributions", s["contrib_total"], "All time")]):
-        tile(p, TILE_X + i * (W3 + TILE_GAP), 20, W3, 110, lab, f"{val:,}", sub, 38)
-    return p.render()
 
 
 def build_langs(s):
@@ -736,7 +743,6 @@ if __name__ == "__main__":
     stats["index"] = repo_index()
     GEN.mkdir(parents=True, exist_ok=True)
     (GEN / "stats.svg").write_text(build_stats(stats), encoding="utf-8")
-    (GEN / "streak.svg").write_text(build_streak(stats), encoding="utf-8")
     (GEN / "langs.svg").write_text(build_langs(stats), encoding="utf-8")
     for theme in THEMES:
         (ROOT / f"{theme}.svg").write_text(build(theme, stats), encoding="utf-8")
