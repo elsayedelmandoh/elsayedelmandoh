@@ -644,45 +644,40 @@ def build_stats(s):
     projects = idx.get("Project", idx.get("Projects", 0))
     problems = problems_solved(idx.get("Problems solved", 0))
 
-    # three rows by meaning: how consistently he shows up, how much he ships,
-    # then how far it reaches and how big it is.
-    W4 = (1144 - 3 * TILE_GAP) // 4
-    H_BIG, H_SMALL = 134, 100
-    y1 = 20
-    y2 = y1 + H_BIG + TILE_GAP
-    y3 = y2 + H_SMALL + TILE_GAP
-    p = Panel(1200, y3 + H_BIG + 20, "github stats")
+    # two rows of five equal cards: how consistently he shows up and how much
+    # he ships on the first, what the work has reached and how big it is on the
+    # second. one size throughout, so the grid reads as a single sheet.
+    p = Panel(1200, 256, "github stats")
+    y1, y2, h = 20, 136, 100
 
-    consistency = [("Total contributions", n(s["contrib_total"]), "All time"),
-                   ("Streak", n(cur), [("Best ", "mu"), (n(best), "tx"), (" days", "mu")]),
-                   ("Problems solved", n(problems), "LeetCode, HackerRank, Deep-ML")]
-    for i, (lab, val, sub) in enumerate(consistency):
-        tile(p, TILE_X + i * (W3 + TILE_GAP), y1, W3, H_BIG, lab, val, sub, 40)
+    top = [("Total contributions", n(s["contrib_total"]), "All time"),
+           ("Commits", n(s["commits"]), None),
+           ("Active days", n(active_days), "Days with a contribution"),
+           ("Streak", n(cur), [("Best ", "mu"), (n(best), "tx"), (" days", "mu")]),
+           ("Problems solved", n(problems), "LeetCode, HackerRank, Deep-ML")]
+    for i, (lab, val, sub) in enumerate(top):
+        tile(p, TILE_X + i * (TILE_W + TILE_GAP), y1, TILE_W, h, lab, val, sub)
 
-    volume = [("Commits", n(s["commits"]), None),
-              ("Repositories", n(s["repos"]),
+    bottom = [("Repositories", n(s["repos"]),
                [(f'+ {n(s["contributed"])}', "tx"), (" contributed to", "mu")]),
               ("Projects", n(projects), "Listed in the repo index"),
-              ("Active days", n(active_days), "Days with a contribution")]
-    for i, (lab, val, sub) in enumerate(volume):
-        tile(p, TILE_X + i * (W4 + TILE_GAP), y2, W4, H_SMALL, lab, val, sub)
-
-    reach = [("Stars", n(s["stars"]), None), ("Followers", n(s["followers"]), None)]
-    for i, (lab, val, sub) in enumerate(reach):
-        tile(p, TILE_X + i * (W3 + TILE_GAP), y3, W3, H_BIG, lab, val, sub, 40)
-    tile(p, TILE_X + 2 * (W3 + TILE_GAP), y3, W3, H_BIG, "Lines of code", n(net), None, 40,
-         accent=True)
-    x = TILE_X + 2 * (W3 + TILE_GAP) + 16
+              ("Stars", n(s["stars"]), None),
+              ("Followers", n(s["followers"]), None)]
+    for i, (lab, val, sub) in enumerate(bottom):
+        tile(p, TILE_X + i * (TILE_W + TILE_GAP), y2, TILE_W, h, lab, val, sub)
+    lx = TILE_X + 4 * (TILE_W + TILE_GAP)
+    tile(p, lx, y2, TILE_W, h, "Lines of code", n(net), None, accent=True)
+    x = lx + 16
     for txt, cls in ((add, "gold"), (dele, "mu")):
         wd = est(txt, 11, "m")
-        p.add(f'<text x="{x:.1f}" y="{y3 + H_BIG - 13}" font-size="11" class="m {cls}">{esc(txt)}</text>')
+        p.add(f'<text x="{x:.1f}" y="{y2 + h - 13}" font-size="11" class="m {cls}">{esc(txt)}</text>')
         x += wd + 12
 
     p.label = (f"GitHub stats: {n(s['contrib_total'])} contributions all time, "
+               f"{n(s['commits'])} commits, {n(active_days)} active days, "
                f"a {n(cur)} day streak with {n(best)} as the best, "
                f"{n(problems)} problems solved across LeetCode, HackerRank and Deep-ML, "
-               f"{n(s['commits'])} commits, {n(s['repos'])} repositories, "
-               f"{n(projects)} projects, {n(active_days)} active days, "
+               f"{n(s['repos'])} repositories, {n(projects)} projects, "
                f"{n(s['stars'])} stars, {n(s['followers'])} followers and "
                f"{n(net)} net lines of code ({add} {dele})")
     return p.render()
