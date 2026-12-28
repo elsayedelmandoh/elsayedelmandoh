@@ -39,12 +39,12 @@ const elsayed = {
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme-projects-dark.svg">
-  <img width="100%" alt="Four projects with the result each produced. arabic-hybrid-rag: bilingual Arabic retrieval with BM25, bge-m3, a cross-encoder reranker and an abstention gate feeding ALLaM-7B. Recall@5 0.875 with reranking against 0.844 for BM25 alone, abstention 1.000 on unanswerable questions. egyptian-dialect-agent: a fully local Egyptian Arabic voice agent on CPU. Karnak 81.2% against Jais 59.2% on 20 Egyptian prompts, 9 of 12 tool checks passed. arabic-multidialect-tts: an Arabic TTS benchmark, 30+ models on a fixed 84-line set over 7 Arabic varieties, per-dialect CER, WER and RTF. viewing-desk: a photo-aware estate viewing assistant, 15 of 15 correct first answer, abstains on 9 of 10 out-of-scope cases." src="assets/readme-projects-light.svg">
+  <img width="100%" alt="Four projects with the result each produced. arabic-hybrid-rag: bilingual Arabic retrieval with BM25, bge-m3, a cross-encoder reranker and an abstention gate feeding ALLaM-7B. Recall@5 0.875 with reranking against 0.844 for BM25 alone, abstention 1.000 on unanswerable questions. egyptian-dialect-agent: a fully local Egyptian Arabic voice agent on CPU. Karnak 81.2% against Jais 59.2% on 20 Egyptian prompts, 9 of 12 tool checks passed. arabic-multidialect-tts: an Arabic TTS benchmark, 30+ models on a fixed 84-line set over 7 Arabic varieties, per-dialect CER, WER and RTF. spaceeye-geoai: a smart-city inspection observatory, the 12 coded R7 compounds ranked from free public satellite data and published developer statements, with a Streamlit dashboard and a hybrid RAG chatbot." src="assets/readme-projects-light.svg">
 </picture>
 
 </div>
 
-More builds: [SpaceEye-GeoAI](https://github.com/elsayedelmandoh/spaceeye-geoai) · [RUSS](https://github.com/elsayedelmandoh/csai810-russ-rag-tutor) · [Atari-RL-Benchmarking](https://github.com/elsayedelmandoh/cisc856-atari-rl-benchmarking) · [Cloud Chatbot](https://github.com/elsayedelmandoh/cisc886-cloud-conversational-chatbot) · [Instructor-for-Agentic-AI](https://github.com/elsayedelmandoh/csai810-instructor-for-agentic-ai) · [Sentiment-Sleuth](https://github.com/elsayedelmandoh/csai801-sentiment-sleuth)
+More builds: [RUSS](https://github.com/elsayedelmandoh/csai810-russ-rag-tutor) · [Atari-RL-Benchmarking](https://github.com/elsayedelmandoh/cisc856-atari-rl-benchmarking) · [Cloud Chatbot](https://github.com/elsayedelmandoh/cisc886-cloud-conversational-chatbot) · [Instructor-for-Agentic-AI](https://github.com/elsayedelmandoh/csai810-instructor-for-agentic-ai) · [Sentiment-Sleuth](https://github.com/elsayedelmandoh/csai801-sentiment-sleuth)
 
 Live demo:
 - egyptian-tts-tiny-voca: https://elsayedelmandoh-egyptian-tts-tiny-voca.hf.space/

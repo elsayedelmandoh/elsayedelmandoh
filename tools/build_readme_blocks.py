@@ -185,10 +185,14 @@ PROJECTS = [
      "An Arabic text-to-speech benchmark across dialects: the same fixed line set run through 30+ "
      "models over seven Arabic varieties.",
      "30+ models, a fixed 84-line set over 7 Arabic varieties, per-dialect CER, WER and RTF"),
-    ("CLIENT BUILD", "viewing-desk",
-     "A photo-aware estate viewing assistant, delivered to a client: reads the listing photos and the "
-     "listing itself, and answers the questions a viewing turns on.",
-     "15 of 15 correct first answer, abstains on 9 of 10 out-of-scope cases"),
+    # no RESULT line: the repo's only backtest figure is a miss against its own pre-registered target
+    # (1 of 6 real check cases detected, 0 of 6 at the frozen cutoff, target 5), so the card carries
+    # the description and the link and claims nothing.
+    ("GEOSPATIAL", "spaceeye-geoai",
+     "A smart-city inspection observatory: free public satellite data and published developer "
+     "statements feed three clocks (K2, K3, K6); the worst signal sets the priority of the 12 coded R7 "
+     "compounds. A Streamlit dashboard and a hybrid RAG chatbot present the list.",
+     None),
 ]
 
 CARD_H = 219
@@ -233,26 +237,39 @@ def projects(pal):
     height = PAD + rows * CARD_H + (rows - 1) * CARD_GAP + PAD
     b = CardBlock(height, f"{WORDS[len(PROJECTS)]} projects with the result each produced: "
                           + ", ".join(t for _e, t, _d, _r in PROJECTS) + ".", pal)
+    cards = []
     for i, (eyebrow, title, desc, result) in enumerate(PROJECTS):
         r, c = divmod(i, 2)
         x = PAD + c * (cw + CARD_GAP)
         y = PAD + r * (CARD_H + CARD_GAP)
+        dlines = wrap(desc, "IBM Plex Sans", 12, DESC_W)
+        rlines = wrap(result, "IBM Plex Sans", 12, RESULT_W) if result else []
+        ty = y + 80 + 16 * len(dlines)
+        by = ty - 16 + 20
+        link_y = by + 28 + 15 * (len(rlines) - 1) + 29 if rlines else ty - 16 + 29
+        cards.append([r, x, y, i, eyebrow, title, dlines, rlines, by, link_y])
+    # a row shares one link baseline, so a card without a result still lines up with its neighbour
+    for row in range(rows):
+        base = max(c[9] for c in cards if c[0] == row)
+        for c in cards:
+            if c[0] == row:
+                c[9] = base
+    for r, x, y, i, eyebrow, title, dlines, rlines, by, link_y in cards:
         b.rect(x, y, cw, CARD_H, pal["card"], 14, pal["stroke"])
         b.text(x + 16, y + 28, f"{i + 1:02d} · {eyebrow}", "IBM Plex Mono", 9, pal["muted"], 500, 1.7)
         b.text(x + 16, y + 56, title, "Fraunces", 18, pal["ink"], 600, -0.2)
         ty = y + 80
-        for ln in wrap(desc, "IBM Plex Sans", 12, DESC_W):
+        for ln in dlines:
             b.text(x + 16, ty, ln, "IBM Plex Sans", 12, pal["body"])
             ty += 16
-        rlines = wrap(result, "IBM Plex Sans", 12, RESULT_W)
-        by = ty - 16 + 20
-        b.rect(x + 16, by, 2, 15 * len(rlines) + 8, pal["gold"], 0)
-        b.text(x + 28, by + 10, "RESULT", "IBM Plex Mono", 8.5, pal["gold"], 500, 1.8)
-        ry = by + 28
-        for ln in rlines:
-            b.text(x + 28, ry, ln, "IBM Plex Sans", 12, pal["ink"])
-            ry += 15
-        b.text(x + 16, ry - 15 + 29, "github.com/elsayedelmandoh/" + title, "IBM Plex Mono", 9.5,
+        if rlines:
+            b.rect(x + 16, by, 2, 15 * len(rlines) + 8, pal["gold"], 0)
+            b.text(x + 28, by + 10, "RESULT", "IBM Plex Mono", 8.5, pal["gold"], 500, 1.8)
+            ry = by + 28
+            for ln in rlines:
+                b.text(x + 28, ry, ln, "IBM Plex Sans", 12, pal["ink"])
+                ry += 15
+        b.text(x + 16, link_y, "github.com/elsayedelmandoh/" + title, "IBM Plex Mono", 9.5,
                pal["link"], 500, 0.2)
     return b
 
