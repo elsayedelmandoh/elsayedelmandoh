@@ -11,11 +11,10 @@
 <rect x="0.5" y="0.5" width="879.0" height="343.0" rx="22" fill="#F7F2E6" stroke="rgba(22,33,31,0.16)" stroke-width="1"/>
 <rect x="16.0" y="16.0" width="848.0" height="52.0" rx="26" fill="#F0E9D9" stroke="rgba(22,33,31,0.16)" stroke-width="1"/>
 <text x="38.0" y="50.0" font-family="Fraunces" font-size="17" fill="#16211F" letter-spacing="0.4">ELSAYED</text>
-<text x="152.5" y="49.0" font-family="IBM Plex Mono" font-size="10.5" fill="#16211F" letter-spacing="1.6">WORK</text>
-<text x="204.5" y="49.0" font-family="IBM Plex Mono" font-size="10.5" fill="#6C7A75" letter-spacing="1.6">PROJECTS</text>
-<text x="288.1" y="49.0" font-family="IBM Plex Mono" font-size="10.5" fill="#6C7A75" letter-spacing="1.6">ACTIVITY</text>
-<text x="370.7" y="49.0" font-family="IBM Plex Mono" font-size="10.5" fill="#6C7A75" letter-spacing="1.6">TOOLBOX</text>
-<text x="445.3" y="49.0" font-family="IBM Plex Mono" font-size="10.5" fill="#6C7A75" letter-spacing="1.6">CONNECT</text>
+<text x="152.5" y="49.0" font-family="IBM Plex Mono" font-size="10.5" fill="#6C7A75" letter-spacing="1.6">PROJECTS</text>
+<text x="236.1" y="49.0" font-family="IBM Plex Mono" font-size="10.5" fill="#6C7A75" letter-spacing="1.6">ACTIVITY</text>
+<text x="318.7" y="49.0" font-family="IBM Plex Mono" font-size="10.5" fill="#6C7A75" letter-spacing="1.6">TOOLBOX</text>
+<text x="393.3" y="49.0" font-family="IBM Plex Mono" font-size="10.5" fill="#6C7A75" letter-spacing="1.6">CONNECT</text>
 <rect x="751.2" y="27.0" width="96.8" height="30.0" rx="15" fill="none" stroke="rgba(22,33,31,0.34)" stroke-width="1"/>
 <text x="764.2" y="47.0" font-family="IBM Plex Mono" font-size="10" fill="#16211F" letter-spacing="1.2">LET’S TALK</text>
 <text x="34.0" y="112.0" font-family="IBM Plex Mono" font-size="10.5" fill="#6C7A75" letter-spacing="3.1">HEY THERE, I’M</text>

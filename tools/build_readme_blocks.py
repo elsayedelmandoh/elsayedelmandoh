@@ -11,7 +11,7 @@ the badge svgs are fetched from shields.io once and cached in a temp dir.
 
 needs Pillow for text measurement: pip install Pillow
 
-usage: python3 tools/build_readme_blocks.py   # writes all 18 assets
+usage: python3 tools/build_readme_blocks.py   # writes the 12 blocks the README uses
 """
 
 import base64
@@ -169,195 +169,91 @@ def save(name, blk):
     (ASSETS / name).write_text(blk.render(), encoding="utf-8")
 
 
-# ================================================================ WORK
-WORK = [
-    ("Oct – Nov 2026", "Data Science Trainee",
-     "ADMINISTRATIVE CAPITAL FOR URBAN DEVELOPMENT (ACUD) · CAIRO",
-     ["Smart-city IoT and GIS data cleaned and integrated in Python and SQL/DuckDB, with documented "
-      "quality checks and PII masking under Law 151/2020, and a KPI pipeline with variance and "
-      "root-cause analysis.",
-      "Built the AI component of SpaceEye-GeoAI as team lead: an inspection-file agent with a "
-      "verification log, a complaints classifier, dashboard search, filters and map click, and the "
-      "chatbot integration."]),
-    ("Sep 2025 – Dec 2026", "Artificial Intelligence Engineer",
-     "DIGILIANS PROGRAM · EGYPTIAN MILITARY ACADEMY / MCIT · NEW CAPITAL, CAIRO",
-     ["Selected from 40K+ applicants for the M.Sc. at Queen's University. Workshops with Deloitte on "
-      "RAG architectures, agents and MLOps, with IBM on interviews, with DotPy on freelancing; "
-      "sessions at Cairo ICT and EDEX on AI in defence systems."]),
-    ("Oct 2024 – Jun 2025", "Head of Artificial Intelligence",
-     "INTERNATIONAL MODERN SCHOOL SAYED GALAL · CAIRO",
-     ["Joined as AI teacher, then led AI curriculum development and the teaching team.",
-      "Taught Python and AI to Years 5–10 across the American and British curricula, and trained 25 "
-      "students in 5 teams for the British Council Code Club competition."]),
-    ("Aug 2023 – Aug 2025", "Machine Learning Engineer",
-     "ELECTRO PI · NEW CAIRO · PART-TIME, HYBRID",
-     ["Production ML systems: semantic search at 87% mAP, a sentiment pipeline at 93% test accuracy, "
-      "a harmful-prompt detector, a customer-service chatbot, a code-quality evaluator, medical image "
-      "analysis, AutoML and AutoEDA. Eleven specialisation tracks completed."]),
-    ("Oct 2022 – Feb 2023", "AI Instructor, then AI Intern",
-     "HUAWEI ICT ACADEMY · EGYPT · PART-TIME, REMOTE",
-     ["Trained 30+ university students from engineering and AI faculties in Python and machine "
-      "learning on the HCIA syllabus; wrote the session plans, assignments and hands-on labs."]),
+# ================================================================ PROJECTS
+# (eyebrow, repo, description, result) - the cards the README shows, in order.
+PROJECTS = [
+    ("RETRIEVAL", "arabic-hybrid-rag",
+     "Bilingual Arabic retrieval: BM25 and bge-m3 fused with RRF, a cross-encoder reranker and an "
+     "abstention gate, then ALLaM-7B answering with numbered citations.",
+     "Recall@5 0.875 with reranking against 0.844 for BM25 alone, abstention 1.000 on unanswerable "
+     "questions"),
+    ("VOICE AGENT", "egyptian-dialect-agent",
+     "A fully local Egyptian Arabic voice agent on CPU, speech in to speech out: faster-whisper hears "
+     "the question, a Jais-3-7B loop with three local tools answers, tiny-voca speaks it back.",
+     "Karnak 81.2% against Jais 59.2% on 20 Egyptian prompts, 9 of 12 tool checks passed"),
+    ("SPEECH BENCHMARK", "arabic-multidialect-tts",
+     "An Arabic text-to-speech benchmark across dialects: the same fixed line set run through 30+ "
+     "models over seven Arabic varieties.",
+     "30+ models, a fixed 84-line set over 7 Arabic varieties, per-dialect CER, WER and RTF"),
+    ("CLIENT BUILD", "viewing-desk",
+     "A photo-aware estate viewing assistant, delivered to a client: reads the listing photos and the "
+     "listing itself, and answers the questions a viewing turns on.",
+     "15 of 15 correct first answer, abstains on 9 of 10 out-of-scope cases"),
 ]
 
-
-def work(pal):
-    body_w = 700
-    rows = []
-    y = PAD
-    for date, role, org, paras in WORK:
-        lines = []
-        for p in paras:
-            lines += wrap(p, "IBM Plex Sans", 12, body_w)
-        h = 26 + 22 + 10 + len(lines) * 16.5 + 14
-        rows.append((y, h, date, role, org, lines))
-        y += h + 10
-    height = y - 10 + PAD
-    b = Block(height, "Five roles: " + "; ".join(f"{r[1]} ({r[0]})" for r in WORK), pal)
-    for y, h, date, role, org, lines in rows:
-        b.rect(PAD, y, CARD_W, h, pal["card"], 14, pal["stroke"])
-        b.rect(PAD + 16, y + 18, 2, h - 36, pal["gold"], 0)
-        b.text(RIGHT, y + 22, date.upper(), "IBM Plex Mono", 9.5, pal["gold"], 500, 1.6, "end")
-        b.text(TEXT_X, y + 26, role, "Fraunces", 17, pal["ink"], 600, -0.2)
-        b.text(TEXT_X, y + 44, org, "IBM Plex Mono", 8.5, pal["muted"], 500, 1.3)
-        ty = y + 66
-        for ln in lines:
-            b.text(TEXT_X, ty, ln, "IBM Plex Sans", 12, pal["body"])
-            ty += 16.5
-    return b
+CARD_H = 219
+CARD_GAP = 13
+DESC_W = 377      # measured against the approved six-card block, so the breaks hold
+RESULT_W = 365
 
 
-# ================================================================ EDUCATION
-EDU = [
-    ("01 · GRADUATE", "M.Sc. Artificial Intelligence\n& Data Science",
-     "QUEEN'S UNIVERSITY · KINGSTON, CANADA", "JAN – DEC 2026",
-     "CGPA 4.03 / 4.30 · Excellent with Honors",
-     ["Thesis on MinimalLM, verbosity-aware decoding for LLMs. Supervisor Dr. Rahatara Ferdousi; "
-      "Deloitte-sponsored."]),
-    ("02 · UNDERGRADUATE", "B.Sc. Artificial Intelligence",
-     "EGYPTIAN RUSSIAN UNIVERSITY · CAIRO", "OCT 2020 – JUL 2024",
-     "CGPA 3.17 / 4.00 · Very Good with Honors",
-     ["Russian Language 1 & 2, A+ in both. Graduation project LinkedUp: an academic networking "
-      "platform for the Egyptian education sector."]),
-]
+class CardBlock(Block):
+    """the projects block carries no font-weight attributes and keeps letter-spacing on
+    every run; match it exactly so a card count change moves nothing else."""
+
+    def rect(self, x, y, w, h, fill, rx=14, stroke=None, sw=1, opacity=None):
+        o = f' opacity="{opacity}"' if opacity is not None else ""
+        self.parts.append(
+            f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" '
+            f'rx="{rx}" fill="{fill}" stroke="{stroke or "none"}" stroke-width="{sw}"{o}/>'
+        )
+
+    def text(self, x, y, t, fam="IBM Plex Sans", size=12, color=None, weight=400,
+             ls=0.0, anchor="start", maxw=None):
+        color = color or self.p["body"]
+        t = t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+        wd = tw(t.replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">"),
+                fam, size, weight, ls)
+        lo = {"start": x, "middle": x - wd / 2, "end": x - wd}[anchor]
+        assert lo >= 2 and lo + wd <= W - 2, f"overflow {W}px: {t!r} ({lo:.0f}..{lo + wd:.0f})"
+        a = "" if anchor == "start" else f' text-anchor="{anchor}"'
+        self.parts.append(
+            f'<text x="{x:.1f}" y="{y:.1f}" font-family="{fam}" font-size="{size}" '
+            f'fill="{color}" letter-spacing="{ls}"{a}>{t}</text>'
+        )
+        return wd
 
 
-def education(pal):
-    cw = (CARD_W - 13) / 2
-    body_w = cw - 32
-    cards = []
-    y = PAD
-    maxh = 0
-    for eb, title, place, date, cgpa, paras in EDU:
-        tlines = []
-        for seg in title.split("\n"):
-            tlines += wrap(seg, "Fraunces", 17, body_w, 600, -0.2)
-        lines = []
-        for p in paras:
-            lines += wrap(p, "IBM Plex Sans", 11.5, body_w)
-        h = 24 + 22 + len(tlines) * 21 + 16 + 18 + 14 + 24 + 8 + len(lines) * 16 + 14
-        cards.append((eb, tlines, place, date, cgpa, lines, h))
-        maxh = max(maxh, h)
-    for i, (eb, tlines, place, date, cgpa, lines, h) in enumerate(cards):
-        cards[i] = (eb, tlines, place, date, cgpa, lines, maxh)
-    h_aspire = 62
-    height = PAD + maxh + 12 + h_aspire + PAD
-    b = Block(height, "Two degrees: M.Sc. Artificial Intelligence and Data Science at Queen's "
-                      "University, Kingston, Canada, Jan to Dec 2026, CGPA 4.03 of 4.30, Excellent with "
-                      "Honors; B.Sc. Artificial Intelligence at Egyptian Russian University, Cairo, Oct "
-                      "2020 to Jul 2024, CGPA 3.17 of 4.00, Very Good with Honors; Aspire Leaders "
-                      "Program at Harvard University, Apr to Aug 2024.", pal)
-    for i, (eb, tlines, place, date, cgpa, lines, h) in enumerate(cards):
-        x = PAD + i * (cw + 13)
-        b.rect(x, y, cw, h, pal["card"], 14, pal["stroke"])
-        b.eyebrow(x + 16, y + 26, eb)
-        b.text(x + cw - 16, y + 26, date, "IBM Plex Mono", 8.5, pal["muted"], 500, 1.3, "end")
-        ty = y + 50
-        for tl in tlines:
-            b.text(x + 16, ty, tl, "Fraunces", 17, pal["ink"], 600, -0.2)
-            ty += 21
-        ty += 4
-        b.text(x + 16, ty + 10, place, "IBM Plex Mono", 8.5, pal["muted"], 500, 1.3)
-        ty += 26
-        b.text(x + 16, ty + 12, cgpa, "Fraunces", 14, pal["gold"], 600, 0)
-        ty += 30
-        for ln in lines:
-            b.text(x + 16, ty + 10, ln, "IBM Plex Sans", 11.5, pal["body"])
+WORDS = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six", 7: "Seven", 8: "Eight"}
+
+
+def projects(pal):
+    cw = (CARD_W - CARD_GAP) / 2
+    rows = (len(PROJECTS) + 1) // 2
+    height = PAD + rows * CARD_H + (rows - 1) * CARD_GAP + PAD
+    b = CardBlock(height, f"{WORDS[len(PROJECTS)]} projects with the result each produced: "
+                          + ", ".join(t for _e, t, _d, _r in PROJECTS) + ".", pal)
+    for i, (eyebrow, title, desc, result) in enumerate(PROJECTS):
+        r, c = divmod(i, 2)
+        x = PAD + c * (cw + CARD_GAP)
+        y = PAD + r * (CARD_H + CARD_GAP)
+        b.rect(x, y, cw, CARD_H, pal["card"], 14, pal["stroke"])
+        b.text(x + 16, y + 28, f"{i + 1:02d} · {eyebrow}", "IBM Plex Mono", 9, pal["muted"], 500, 1.7)
+        b.text(x + 16, y + 56, title, "Fraunces", 18, pal["ink"], 600, -0.2)
+        ty = y + 80
+        for ln in wrap(desc, "IBM Plex Sans", 12, DESC_W):
+            b.text(x + 16, ty, ln, "IBM Plex Sans", 12, pal["body"])
             ty += 16
-    ya = y + maxh + 12
-    b.rect(PAD, ya, CARD_W, h_aspire, pal["card"], 14, pal["stroke"])
-    b.rect(PAD + 16, ya + 14, 2, h_aspire - 28, pal["gold"], 0)
-    b.text(TEXT_X, ya + 24, "Aspire Leaders Program", "Fraunces", 15, pal["ink"], 600, -0.2)
-    b.text(TEXT_X, ya + 42, "HARVARD UNIVERSITY", "IBM Plex Mono", 8.5, pal["muted"], 500, 1.3)
-    b.text(RIGHT, ya + 30, "APR – AUG 2024", "IBM Plex Mono", 9.5, pal["gold"], 500, 1.6, "end")
-    return b
-
-
-# ================================================================ COMPETITIONS
-COMP = [
-    ("01 · ICMTC-23", "Arabic abstractive\nsummarization", "MILITARY TECHNICAL COLLEGE",
-     "Fine-tuned mT5 over Arabic news.",
-     "ROUGE R1 0.10 · R2 0.02 · RL 0.08"),
-    ("02 · ITC-23", "Terrorist detection", "AIR DEFENSE COLLEGE",
-     "YOLOv8x with Autodistill for civilian and military classification and weapon detection.",
-     "0.738 mAP50 · 0.637 mAP50-95"),
-]
-ALSO = ["MedGenius", "SU Real Life", "ITC-Egypt ADC", "AIC", "Egyptian Startup Olympics"]
-
-
-def competitions(pal):
-    cw = (CARD_W - 13) / 2
-    body_w = cw - 32
-    cards, maxh = [], 0
-    for eb, title, org, desc, result in COMP:
-        tlines = []
-        for seg in title.split("\n"):
-            tlines += wrap(seg, "Fraunces", 17, body_w, 600, -0.2)
-        dlines = wrap(desc, "IBM Plex Sans", 11.5, body_w)
-        rlines = wrap(result, "IBM Plex Sans", 12, body_w - 14, 600)
-        h = 26 + len(tlines) * 21 + 20 + len(dlines) * 16 + 18 + 12 + len(rlines) * 16 + 30
-        cards.append([eb, tlines, org, dlines, rlines, h])
-        maxh = max(maxh, h)
-    for c in cards:
-        c[5] = maxh
-    h_also = 74
-    height = PAD + maxh + 12 + h_also + PAD
-    b = Block(height, "Two competition entries: Arabic abstractive summarization at ICMTC-23, "
-                      "Military Technical College, fine-tuned mT5, ROUGE R1 0.10 R2 0.02 RL 0.08; "
-                      "terrorist detection at ITC-23, Air Defense College, YOLOv8x with Autodistill, "
-                      "0.738 mAP50 and 0.637 mAP50-95. Also MedGenius, SU Real Life, ITC-Egypt ADC, "
-                      "AIC and the Egyptian Startup Olympics.", pal)
-    for i, (eb, tlines, org, dlines, rlines, h) in enumerate(cards):
-        x = PAD + i * (cw + 13)
-        b.rect(x, PAD, cw, h, pal["card"], 14, pal["stroke"])
-        b.eyebrow(x + 16, PAD + 26, eb)
-        ty = PAD + 50
-        for tl in tlines:
-            b.text(x + 16, ty, tl, "Fraunces", 17, pal["ink"], 600, -0.2)
-            ty += 21
-        ty += 6
-        b.text(x + 16, ty, org, "IBM Plex Mono", 8.5, pal["muted"], 500, 1.3)
-        ty += 22
-        for ln in dlines:
-            b.text(x + 16, ty, ln, "IBM Plex Sans", 11.5, pal["body"])
-            ty += 16
-        ty += 12
-        b.rect(x + 16, ty - 4, 2, 10 + len(rlines) * 16, pal["gold"], 0)
-        b.text(x + 28, ty + 6, "RESULT", "IBM Plex Mono", 8.5, pal["gold"], 500, 1.8)
-        ty += 18
+        rlines = wrap(result, "IBM Plex Sans", 12, RESULT_W)
+        by = ty - 16 + 20
+        b.rect(x + 16, by, 2, 15 * len(rlines) + 8, pal["gold"], 0)
+        b.text(x + 28, by + 10, "RESULT", "IBM Plex Mono", 8.5, pal["gold"], 500, 1.8)
+        ry = by + 28
         for ln in rlines:
-            b.text(x + 28, ty + 6, ln, "IBM Plex Sans", 12, pal["ink"], 600)
-            ty += 16
-    ya = PAD + maxh + 12
-    b.rect(PAD, ya, CARD_W, h_also, pal["card"], 14, pal["stroke"])
-    b.text(PAD + 20, ya + 30, "ALSO", "IBM Plex Mono", 9, pal["gold"], 500, 2.0)
-    x = PAD + 20
-    y = ya + 40
-    for label in ALSO:
-        wd = tw(label, "IBM Plex Mono", 9.5, 500, 1.2) + 24
-        if x + wd > RIGHT + 20:
-            x, y = PAD + 20, y + 32
-        x += b.chip(x, y, label) + 8
+            b.text(x + 28, ry, ln, "IBM Plex Sans", 12, pal["ink"])
+            ry += 15
+        b.text(x + 16, ry - 15 + 29, "github.com/elsayedelmandoh/" + title, "IBM Plex Mono", 9.5,
+               pal["link"], 500, 0.2)
     return b
 
 
@@ -400,44 +296,6 @@ def opensource(pal):
         for ln in dlines:
             b.text(PAD + 18, ty, ln, "IBM Plex Sans", 11.5, pal["body"])
             ty += 16
-    return b
-
-
-# ================================================================ CERTIFICATIONS
-CERTS = [
-    ("AWS Certified Cloud Practitioner", "AWS"),
-    ("AWS Academy Graduate · Machine Learning for Natural Language Processing", "AWS ACADEMY"),
-    ("AWS Machine Learning Foundations", "AWS"),
-    ("AWS Academy Cloud Foundations", "AWS ACADEMY"),
-    ("Machine Learning Specialization · Regression, Advanced Algorithms, Unsupervised, "
-     "Recommenders, RL", "STANFORD / DEEPLEARNING.AI"),
-    ("Tools of the Trade: Linux and SQL", "GOOGLE"),
-    ("Introduction to Data Engineering", "IBM"),
-    ("Python for Data Science, AI & Development", "IBM"),
-    ("LangChain", "ELECTRO PI"),
-    ("Natural Language Processing", "ELECTRO PI"),
-    ("Computer Vision", "ELECTRO PI & KAGGLE"),
-]
-
-
-def certifications(pal):
-    rows, y = [], PAD + 16
-    for name, issuer in CERTS:
-        nlines = wrap(name, "IBM Plex Sans", 11.5, 560)
-        h = 12 + len(nlines) * 16 + 18
-        rows.append((y, h, nlines, issuer))
-        y += h
-    height = y + 14
-    b = Block(height, "Eleven certifications: " + "; ".join(f"{n} ({i})" for n, i in CERTS), pal)
-    b.rect(PAD, PAD, CARD_W, height - 2 * PAD, pal["card"], 14, pal["stroke"])
-    for i, (y, h, nlines, issuer) in enumerate(rows):
-        if i:
-            b.line(PAD + 18, y, PAD + CARD_W - 18, y, pal["hair"], 1)
-        ty = y + 20
-        for ln in nlines:
-            b.text(PAD + 18, ty, ln, "IBM Plex Sans", 11.5, pal["ink"])
-            ty += 16
-        b.text(RIGHT, y + 20, issuer, "IBM Plex Mono", 8.5, pal["muted"], 500, 1.3, "end")
     return b
 
 
@@ -635,11 +493,8 @@ def footer(pal):
 
 def main():
     for suffix, pal in (("dark", DARK), ("light", LIGHT)):
-        save(f"readme-work-{suffix}.svg", work(pal))
-        save(f"readme-education-{suffix}.svg", education(pal))
-        save(f"readme-competitions-{suffix}.svg", competitions(pal))
+        save(f"readme-projects-{suffix}.svg", projects(pal))
         save(f"readme-opensource-{suffix}.svg", opensource(pal))
-        save(f"readme-certs-{suffix}.svg", certifications(pal))
         save(f"readme-github-{suffix}.svg", github(pal))
         save(f"readme-toolbox-{suffix}.svg", toolbox(pal))
         save(f"readme-connect-{suffix}.svg", connect(pal))
