@@ -393,23 +393,7 @@ def account_badge(pal, label):
 
 
 # ================================================================ CHIPS
-# (slug, label, url) - the secondary links, as one pill each.
-CHIPS = [
-    ("russ", "RUSS", "https://github.com/elsayedelmandoh/csai810-russ-rag-tutor"),
-    ("atari-rl", "ATARI RL", "https://github.com/elsayedelmandoh/cisc856-atari-rl-benchmarking"),
-    ("cloud-chatbot", "CLOUD CHATBOT",
-     "https://github.com/elsayedelmandoh/cisc886-cloud-conversational-chatbot"),
-    ("instructor", "INSTRUCTOR",
-     "https://github.com/elsayedelmandoh/csai810-instructor-for-agentic-ai"),
-    ("sentiment-sleuth", "SENTIMENT-SLEUTH",
-     "https://github.com/elsayedelmandoh/csai801-sentiment-sleuth"),
-    ("tiny-voca-demo", "TINY-VOCA DEMO", "https://elsayedelmandoh-egyptian-tts-tiny-voca.hf.space/"),
-    ("sentiment-demo", "SENTIMENT DEMO", "https://elsayedelmandoh-sentiment-sleuth.hf.space/"),
-    ("egyptian-samples", "EGYPTIAN SAMPLES",
-     "https://github.com/elsayedelmandoh/egyptian-dialect-agent/tree/main/samples"),
-    ("deep-ml", "DEEP-ML PRACTICE", "https://github.com/elsayedelmandoh/deep-ml"),
-]
-
+# (slug, label, url) - the two links that sit under the account badges.
 MORE_CHIPS = [
     ("portfolio", "PORTFOLIO", "https://elsayedelmandoh.github.io/"),
     ("repositories", "ALL REPOSITORIES",
@@ -448,13 +432,6 @@ def readme_html():
                      f"https://github.com/elsayedelmandoh/{p[1]}"),
                     "48%")
             for p in row))
-    out.append("</p>")
-    out.append("")
-    for r, row in enumerate((CHIPS[:5], CHIPS[5:])):
-        out.append("<p align=\"center\">" if not r else "</p>\n\n<p align=\"center\">")
-        out.append(" ".join(
-            picture(f"assets/chip-{slug}-dark.svg", f"assets/chip-{slug}-light.svg", (label, url))
-            for slug, label, url in row))
     out.append("</p>")
     projects = "\n".join(out)
 
@@ -683,7 +660,7 @@ def main():
                        pr_row(pal, repo, pr, date, desc))
         for label, _handle, _note, _url in LINKS:
             save_piece(f"badge-{slugify(label)}-{suffix}.svg", account_badge(pal, label))
-        for slug, label, _url in CHIPS + MORE_CHIPS:
+        for slug, label, _url in MORE_CHIPS:
             save_piece(f"chip-{slug}-{suffix}.svg", chip(pal, label))
         save(f"readme-toolbox-{suffix}.svg", toolbox(pal))
         save(f"readme-footer-{suffix}.svg", footer(pal))

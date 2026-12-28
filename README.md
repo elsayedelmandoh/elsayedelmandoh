@@ -20,19 +20,6 @@
 
 </div>
 
-```ts
-const elsayed = {
-  role: ["AI Engineer", "NLP / LLM Engineer"],
-  education: "M.Sc. AI & Data Science, Queen's University, Dec 2026",
-  building: ["RAG pipelines", "AI agents", "Arabic voice agents"],
-  research: "MinimalLM, verbosity-aware LLM decoding",
-  teaching: "Python and AI, 230+ students",
-  openSource: "5 merged pull requests",
-  languages: ["Arabic", "English", "Russian (basics)"],
-  motto: "He thinks. He moves. He checkmates.",
-};
-```
-
 ## Things I built
 
 <p align="center">
@@ -41,14 +28,6 @@ const elsayed = {
 
 <p align="center">
 <a href="https://github.com/elsayedelmandoh/arabic-multidialect-tts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-arabic-multidialect-tts-dark.svg"><img width="48%" alt="arabic-multidialect-tts: 30+ models, a fixed 84-line set over 7 Arabic varieties, per-dialect CER, WER and RTF" src="assets/card-arabic-multidialect-tts-light.svg"></picture></a><a href="https://github.com/elsayedelmandoh/spaceeye-geoai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-spaceeye-geoai-dark.svg"><img width="48%" alt="spaceeye-geoai: A smart-city inspection observatory: free public satellite data and published developer statements feed three clocks (K2, K3, K6); the worst signal sets the priority of the 12 coded R7 compounds" src="assets/card-spaceeye-geoai-light.svg"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://github.com/elsayedelmandoh/csai810-russ-rag-tutor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-russ-dark.svg"><img alt="RUSS" src="assets/chip-russ-light.svg"></picture></a> <a href="https://github.com/elsayedelmandoh/cisc856-atari-rl-benchmarking"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-atari-rl-dark.svg"><img alt="ATARI RL" src="assets/chip-atari-rl-light.svg"></picture></a> <a href="https://github.com/elsayedelmandoh/cisc886-cloud-conversational-chatbot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-cloud-chatbot-dark.svg"><img alt="CLOUD CHATBOT" src="assets/chip-cloud-chatbot-light.svg"></picture></a> <a href="https://github.com/elsayedelmandoh/csai810-instructor-for-agentic-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-instructor-dark.svg"><img alt="INSTRUCTOR" src="assets/chip-instructor-light.svg"></picture></a> <a href="https://github.com/elsayedelmandoh/csai801-sentiment-sleuth"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-sentiment-sleuth-dark.svg"><img alt="SENTIMENT-SLEUTH" src="assets/chip-sentiment-sleuth-light.svg"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://elsayedelmandoh-egyptian-tts-tiny-voca.hf.space/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-tiny-voca-demo-dark.svg"><img alt="TINY-VOCA DEMO" src="assets/chip-tiny-voca-demo-light.svg"></picture></a> <a href="https://elsayedelmandoh-sentiment-sleuth.hf.space/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-sentiment-demo-dark.svg"><img alt="SENTIMENT DEMO" src="assets/chip-sentiment-demo-light.svg"></picture></a> <a href="https://github.com/elsayedelmandoh/egyptian-dialect-agent/tree/main/samples"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-egyptian-samples-dark.svg"><img alt="EGYPTIAN SAMPLES" src="assets/chip-egyptian-samples-light.svg"></picture></a> <a href="https://github.com/elsayedelmandoh/deep-ml"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-deep-ml-dark.svg"><img alt="DEEP-ML PRACTICE" src="assets/chip-deep-ml-light.svg"></picture></a>
 </p>
 
 ## Open source
