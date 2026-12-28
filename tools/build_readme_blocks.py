@@ -322,19 +322,23 @@ def project_card(pal, i, item):
 
 # ================================================================ OPEN SOURCE
 PRS = [
-    ("shamy-arabic-nlp", "#474", "13 DEC 2026",
-     "Twelve everyday Egyptian words now spell from the lexicon instead of the letter rules."),
+    ("openhalal", "#107", "16 DEC 2026",
+     "Arabic labels write mono- and diglycerides three ways, and only the adjective-first form "
+     "was caught. All three now raise E471, and a label that says the emulsifier is plant keeps "
+     "its clean verdict."),
+    ("ofinTech-Desk", "#140", "13 DEC 2026",
+     "Arabic is folded once before the search runs, so a word is found however it was written. "
+     "508 lines added, 13 removed across 8 files."),
+    ("openhalal", "#64", "13 DEC 2026",
+     "An Arabic negation exception, so \"contains no pork\" and \"alcohol-free\" stop raising alarms. "
+     "Credited in the project's README and changelog."),
     ("shamy-arabic-nlp", "#476", "13 DEC 2026",
      "Six more everyday words the letter rules got wrong."),
     ("shamy-arqam", "#8", "13 DEC 2026",
      "find_digits() returns every digit in a string with its position and digit system, and "
      "digit_style() is rebuilt on top of it."),
-    ("openhalal", "#64", "13 DEC 2026",
-     "An Arabic negation exception, so \"contains no pork\" and \"alcohol-free\" stop raising alarms. "
-     "Credited in the project's README and changelog."),
-    ("ofinTech-Desk", "#140", "13 DEC 2026",
-     "Arabic is folded once before the search runs, so a word is found however it was written. "
-     "508 lines added, 13 removed across 8 files."),
+    ("shamy-arabic-nlp", "#474", "13 DEC 2026",
+     "Six everyday Egyptian words now spell from the lexicon instead of the letter rules."),
 ]
 
 
@@ -460,7 +464,7 @@ def readme_html():
     projects = "\n".join(out)
 
     out = ["<p align=\"center\">"]
-    rows = [PRS[:2], PRS[2:4], PRS[4:]]
+    rows = [PRS[i:i + 2] for i in range(0, len(PRS), 2)]
     for k, row in enumerate(rows):
         if k:
             out.append("</p>\n\n<p align=\"center\">")
@@ -500,6 +504,7 @@ def slugify(t):
 
 
 PR_URLS = {
+    ("openhalal", "#107"): "sTUNTOW/openhalal/pull/107",
     ("shamy-arabic-nlp", "#474"): "omarelshamy25x/shamy-arabic-nlp/pull/474",
     ("shamy-arabic-nlp", "#476"): "omarelshamy25x/shamy-arabic-nlp/pull/476",
     ("shamy-arqam", "#8"): "omarelshamy25x/shamy-arqam/pull/8",
@@ -690,7 +695,8 @@ def main():
             save_piece(f"card-{p[1]}-{suffix}.svg", project_card(pal, i, p))
         for i, (repo, pr, date, desc) in enumerate(PRS):
             save_piece(f"pr-{slugify(repo)}-{pr.lstrip('#')}-{suffix}.svg",
-                       pr_card(pal, i, repo, pr, date, desc, wide=(i == len(PRS) - 1)))
+                       pr_card(pal, i, repo, pr, date, desc,
+                               wide=(len(PRS) % 2 == 1 and i == len(PRS) - 1)))
         for label, _handle, _note, _url in LINKS:
             save_piece(f"badge-{slugify(label)}-{suffix}.svg", account_badge(pal, label))
         for slug, label, _url in MORE_CHIPS:
