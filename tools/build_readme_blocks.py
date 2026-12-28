@@ -275,14 +275,12 @@ PROJECTS = [
      "An Arabic text-to-speech benchmark across dialects: the same fixed line set run through 30+ "
      "models over seven Arabic varieties.",
      "30+ models, a fixed 84-line set over 7 Arabic varieties, per-dialect CER, WER and RTF"),
-    # no RESULT line: the repo's only backtest figure is a miss against its own pre-registered target
-    # (1 of 6 real check cases detected, 0 of 6 at the frozen cutoff, target 5), so the card carries
-    # the description and the link and claims nothing.
-    ("GEOSPATIAL", "spaceeye-geoai",
-     "A smart-city inspection observatory: free public satellite data and published developer "
-     "statements feed three clocks (K2, K3, K6); the worst signal sets the priority of the 12 coded R7 "
-     "compounds. A Streamlit dashboard and a hybrid RAG chatbot present the list.",
-     None),
+    # figures read from docs/results/results.json at HEAD, written by scripts/evaluate.py
+    ("MENTAL HEALTH", "mindmate",
+     "An offline mental-health companion: the emotion behind a message, two coping exercises for it, "
+     "and a sign gloss. A crisis screen takes over before any coaching.",
+     "Macro-F1 0.627 against 0.429 for a keyword baseline over 252 messages, no false alarms on 60 "
+     "ordinary messages"),
 ]
 
 PROJ_W, PROJ_H = 409.5, 219

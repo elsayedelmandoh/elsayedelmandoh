@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/elsayedelmandoh/arabic-multidialect-tts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-arabic-multidialect-tts-dark.svg"><img width="48%" alt="arabic-multidialect-tts: 30+ models, a fixed 84-line set over 7 Arabic varieties, per-dialect CER, WER and RTF" src="assets/card-arabic-multidialect-tts-light.svg"></picture></a><a href="https://github.com/elsayedelmandoh/spaceeye-geoai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-spaceeye-geoai-dark.svg"><img width="48%" alt="spaceeye-geoai: A smart-city inspection observatory: free public satellite data and published developer statements feed three clocks (K2, K3, K6); the worst signal sets the priority of the 12 coded R7 compounds" src="assets/card-spaceeye-geoai-light.svg"></picture></a>
+<a href="https://github.com/elsayedelmandoh/arabic-multidialect-tts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-arabic-multidialect-tts-dark.svg"><img width="48%" alt="arabic-multidialect-tts: 30+ models, a fixed 84-line set over 7 Arabic varieties, per-dialect CER, WER and RTF" src="assets/card-arabic-multidialect-tts-light.svg"></picture></a><a href="https://github.com/elsayedelmandoh/mindmate"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mindmate-dark.svg"><img width="48%" alt="mindmate: Macro-F1 0.627 against 0.429 for a keyword baseline over 252 messages, no false alarms on 60 ordinary messages" src="assets/card-mindmate-light.svg"></picture></a>
 </p>
 
 ## Open source
