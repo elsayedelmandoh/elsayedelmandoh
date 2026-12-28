@@ -67,16 +67,7 @@ Practice: [deep-ml](https://github.com/elsayedelmandoh/deep-ml) (LeetCode and De
 
 PRs: [shamy-arabic-nlp #474](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/474) · [#476](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/476) · [shamy-arqam #8](https://github.com/omarelshamy25x/shamy-arqam/pull/8) · [openhalal #64](https://github.com/sTUNTOW/openhalal/pull/64) · [ofinTech-Desk #140](https://github.com/OfinTech/ofinTech-Desk/pull/140)
 
-## GitHub
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme-github-dark.svg">
-  <img width="100%" alt="GitHub activity: numbers, streak, contribution heatmap, snake and languages, generated daily from the GitHub API." src="assets/readme-github-light.svg">
-</picture>
-
-</div>
+## Activity
 
 <p align="center">
   <img src="assets/generated/stats.svg" width="100%" alt="GitHub stats: repositories and contributed repos, stars, commits, followers, active days, lines of code, projects and problems solved"/>
