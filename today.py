@@ -12,7 +12,6 @@ import re
 import requests
 from concurrent.futures import ThreadPoolExecutor
 
-from tools.svgkit import Svg
 
 # ---------- config: edit these ----------
 USER = "elsayedelmandoh"
@@ -363,10 +362,26 @@ def uptime():
 
 
 # ---------- svg rendering ----------
-THEMES = {
-    "dark_mode":  dict(bg="#161b22", text="#c9d1d9", key="#ffa657", val="#a5d6ff", cc="#616e7c", add="#3fb950", dele="#f85149"),
-    "light_mode": dict(bg="#f6f8fa", text="#24292f", key="#953800", val="#0a3069", cc="#b6c2d0", add="#1a7f37", dele="#cf222e"),
-}
+# the generated cards carry the same tokens as tools/build_readme_blocks.py, so
+# they sit inside the designed GitHub section instead of looking like github's
+# defaults: page #0E0D0A, card #15130E, gold #D2A75A, 10% ink hairlines,
+# Fraunces for the numbers and IBM Plex Mono for the labels.
+DARK = dict(page="#0E0D0A", card="#15130E", stroke="rgba(244,239,228,0.12)",
+            ink="#F4EFE4", muted="#9A9282", body="#CFC7B6", gold="#D2A75A",
+            hair="rgba(244,239,228,0.10)")
+LIGHT = dict(page="#F7F2E6", card="#FCF9F1", stroke="rgba(22,33,31,0.16)",
+             ink="#16211F", muted="#6C7A75", body="#3B4A46", gold="#8A6618",
+             hair="rgba(22,33,31,0.12)")
+THEMES = {"dark_mode": DARK, "light_mode": LIGHT}
+
+# gold ramp for the contribution grid, empty cell first
+HEAT = {"dark_mode": ["#1A1710", "#3A2E17", "#6B5222", "#9C7638", "#D2A75A"],
+        "light_mode": ["#E9E1D0", "#DCC69B", "#C4A56C", "#A6803F", "#8A6618"]}
+# gold family for the language bars, biggest share first; the last entry is "Other"
+LANGS_RAMP = {"dark_mode": ["#E4C185", "#D2A75A", "#B98E48", "#9E763B", "#83602E", "#684B24", "#9A9282"],
+              "light_mode": ["#6E4F10", "#8A6618", "#A47E2A", "#BB973F", "#CDAE5C", "#DCC480", "#6C7A75"]}
+RAMP_N = 7
+
 esc = escape
 
 
@@ -384,7 +399,126 @@ def rule(title):
     return f'{esc(title)} <tspan class="cc">{"-" * (W - len(title) - 1)}</tspan>'
 
 
+HERO = ROOT / "assets" / "readme-hero-dark.svg"
+FACE_RE = re.compile(r"@font-face\{[^}]+\}")
+FACES_NUM = {("Fraunces", 600), ("IBM Plex Mono", 500)}
+FACES_MONO = {("IBM Plex Mono", 500), ("IBM Plex Mono", 700)}
+
+
+def face_css(wanted):
+    """the @font-face rules already embedded in the designed hero block.
+
+    github strips external fonts from svg, so the type has to travel with the
+    file; lifting the rules keeps every asset on the same faces as the blocks.
+    """
+    try:
+        hero = HERO.read_text(encoding="utf-8")
+    except OSError:
+        return ""
+    keep = []
+    for rule in FACE_RE.findall(hero):
+        fam = re.search(r"font-family:'([^']+)'", rule)
+        wt = re.search(r"font-weight:(\d+)", rule)
+        if fam and wt and (fam.group(1), int(wt.group(1))) in wanted:
+            keep.append(rule)
+    return "\n".join(keep)
+
+
+def decl(pal, theme=None):
+    """css custom properties for one palette (plus the bar ramp for that theme)."""
+    v = dict(page=pal["page"], card=pal["card"], stroke=pal["stroke"], ink=pal["ink"],
+             mu=pal["muted"], bd=pal["body"], gold=pal["gold"], hair=pal["hair"])
+    if theme:
+        for i, c in enumerate(LANGS_RAMP[theme]):
+            v[f"l{i}"] = c
+    return "".join(f"--{k}:{x};" for k, x in v.items())
+
+
+def style(pal=None, wanted=FACES_NUM):
+    """light by default and dark through prefers-color-scheme, like the blocks."""
+    if pal is None:
+        v = (f":root{{{decl(LIGHT, 'light_mode')}}}"
+             f"@media (prefers-color-scheme: dark){{:root{{{decl(DARK, 'dark_mode')}}}}}")
+    else:
+        v = f":root{{{decl(pal)}}}"
+    ramp = "".join(f".l{i}{{fill:var(--l{i})}}" for i in range(RAMP_N))
+    return f"""{face_css(wanted)}
+{v}
+text{{font-family:'IBM Plex Sans',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}}
+.m{{font-family:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-weight:500}}
+.n{{font-family:'Fraunces',Georgia,'Times New Roman',serif;font-weight:600}}
+.frame{{fill:var(--page);stroke:var(--stroke)}}
+.card{{fill:var(--card);stroke:var(--stroke)}}
+.hair{{stroke:var(--hair)}}
+.gold{{fill:var(--gold)}}.tx{{fill:var(--ink)}}.mu{{fill:var(--mu)}}.bd{{fill:var(--bd)}}
+{ramp}"""
+
+
+def est(t, size, kind):
+    """advance-width estimate; the action installs nothing but requests, so no PIL."""
+    return size * len(t) * {"m": 0.62, "n": 0.62, "s": 0.52}[kind]
+
+
+class Panel:
+    """one generated card: page frame, inner cards, measured text."""
+
+    def __init__(self, w, h, label, pal=None, wanted=FACES_NUM, rx=22):
+        self.w, self.h, self.label = w, h, label
+        self.style = style(pal, wanted)
+        self.parts = [f'<rect x="0.5" y="0.5" width="{w - 1:.1f}" height="{h - 1:.1f}" '
+                      f'rx="{rx}" class="frame"/>']
+
+    def add(self, xml):
+        self.parts.append(xml)
+
+    def card(self, x, y, w, h, accent=False):
+        s = ' stroke="var(--gold)" stroke-width="1.5"' if accent else ""
+        self.add(f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" '
+                 f'rx="14" class="card"{s}/>')
+
+    def hair(self, x1, x2, y):
+        self.add(f'<line x1="{x1:.1f}" y1="{y:.1f}" x2="{x2:.1f}" y2="{y:.1f}" class="hair"/>')
+
+    def text(self, x, y, t, size=14, cls="bd", kind="s", anchor="start", ls=None):
+        wd = est(t, size, kind)
+        lo = {"start": x, "middle": x - wd / 2, "end": x - wd}[anchor]
+        assert lo >= 0 and lo + wd <= self.w, \
+            f"text overflows {self.w}px: {t!r} ({lo:.0f}..{lo + wd:.0f})"
+        a = "" if anchor == "start" else f' text-anchor="{anchor}"'
+        l = f' letter-spacing="{ls}"' if ls else ""
+        k = {"s": "", "m": " m", "n": " n"}[kind]
+        self.add(f'<text x="{x:g}" y="{y:g}" font-size="{size}" class="{cls}{k}"{l}{a}>'
+                 f"{esc(t)}</text>")
+        return wd
+
+    def render(self):
+        return ("<?xml version='1.0' encoding='UTF-8'?>\n"
+                f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.w}" height="{self.h}" '
+                f'viewBox="0 0 {self.w} {self.h}" role="img" '
+                f'aria-label="{esc(self.label, quote=True)}">\n'
+                f"<title>{esc(self.label)}</title>\n<style>\n{self.style}\n</style>\n"
+                + "\n".join(self.parts) + "\n</svg>\n")
+
+
+def tile(p, x, y, w, h, label, value, sub=None, size=34, accent=False):
+    """one inner card: mono eyebrow, hairline, Fraunces number, mono footnote.
+
+    sub is a string, or (text, css class) pairs so a figure inside it can read
+    in the ink colour while the words around it stay muted.
+    """
+    p.card(x, y, w, h, accent)
+    p.text(x + 16, y + 27, label.upper(), 9.5, "mu", "m", ls=1.5)
+    p.hair(x + 16, x + w - 16, y + 38)
+    p.text(x + 16, y + 38 + size * 0.78, value, size, "gold", "n")
+    if isinstance(sub, str):
+        sub = [(sub, "mu")]
+    if sub:
+        spans = "".join(f'<tspan class="{c}">{esc(t)}</tspan>' for t, c in sub)
+        p.add(f'<text x="{x + 16:g}" y="{y + h - 13}" font-size="9.5" class="m">{spans}</text>')
+
+
 def build(theme, s):
+    """the terminal card, dark_mode.svg and light_mode.svg."""
     n = lambda x: f"{x:,}"
     rows = [
         rule(f"{USER}@elmandoh"),
@@ -422,131 +556,118 @@ def build(theme, s):
     ]
     ascii_lines = (ROOT / "ascii.txt").read_text().splitlines()
     c = THEMES[theme]
-    height = max(len(rows) * 20, len(ascii_lines) * 14) + 50
+    size = min(12, 360 / max(0.62 * max((len(l) for l in ascii_lines), default=1), 1))
+    height = max(len(rows) * 20, len(ascii_lines) * size * 1.17) + 50
     right = "".join(f'<tspan x="400" y="{30 + i * 20}">{r}</tspan>' for i, r in enumerate(rows))
-    left = "".join(f'<tspan x="15" y="{30 + i * 14}">{esc(l)}</tspan>' for i, l in enumerate(ascii_lines))
+    left = "".join(f'<tspan x="15" y="{30 + i * size * 1.17:.1f}">{esc(l)}</tspan>'
+                   for i, l in enumerate(ascii_lines))
     return f"""<?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="990" height="{height}" font-size="16px">
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="{height:.0f}" font-size="16px">
 <style>
-.ascii {{ fill: {c['text']}; font-family: ConsolasFallback, Consolas, 'Courier New', monospace; font-size: 12px; }}
-.main  {{ fill: {c['text']}; font-family: ConsolasFallback, Consolas, 'Courier New', monospace; }}
-.key {{ fill: {c['key']}; }} .val {{ fill: {c['val']}; }} .cc {{ fill: {c['cc']}; }}
-.add {{ fill: {c['add']}; }} .dele {{ fill: {c['dele']}; }} .text {{ fill: {c['text']}; }}
+{style(c, FACES_MONO)}
+.ascii {{ font-size: {size:.1f}px; fill: {c['body']}; }}
+.main  {{ font-size: 16px; }}
+.key {{ fill: {c['gold']}; }} .val {{ fill: {c['ink']}; }} .cc {{ fill: {c['muted']}; }}
+.add {{ fill: {c['gold']}; }} .dele {{ fill: {c['muted']}; }} .text {{ fill: {c['body']}; }}
 </style>
-<rect width="990" height="{height}" fill="{c['bg']}" rx="15"/>
-<text class="ascii" xml:space="preserve">{left}</text>
-<text class="main" xml:space="preserve">{right}</text>
+<rect width="990" height="{height:.0f}" fill="{c['page']}" rx="15"/>
+<rect x="0.5" y="0.5" width="989" height="{height - 1:.0f}" rx="15" fill="none"
+      stroke="{c['stroke']}"/>
+<text class="ascii m" xml:space="preserve">{left}</text>
+<text class="main m" xml:space="preserve">{right}</text>
 </svg>
 """
 
 
 LEVELS = ["NONE", "FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH_QUARTILE"]
-HEAT = {
-    "dark_mode":  ["#2d333b", "#0e6b2f", "#1a8f3d", "#2ea043", "#56d364"],
-    "light_mode": ["#e1e4e8", "#9be9a8", "#40c463", "#30a14e", "#216e39"],
-}
-CELL, GAP, PAD, TOP = 11, 3, 15, 34
+CELL, GAP, PAD = 11, 3, 16
 STEP = CELL + GAP
-LEFT, MONTH_H = 28, 16  # weekday-label gutter, month-label strip above grid
+LEFT, TOP = 26, 50  # weekday-label gutter, grid top
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 MIN_MONTH_GAP = 3  # columns between month labels
-MORE_W = 30  # generous estimate of "More" at 11px, keeps legend squares clear of it
 
 
 def build_heatmap(theme, s):
     c, colors = THEMES[theme], HEAT[theme]
     total = s["contrib_last_year"]  # the grid is one year wide
     weeks = max(len(s["calendar"]), 53)
-    gx, gy = PAD + LEFT, TOP + MONTH_H
+    gx = PAD + LEFT
     width = gx + weeks * STEP - GAP + PAD
-    grid_bottom = gy + 7 * STEP - GAP
-    height = grid_bottom + 40
-    font = "font-family=\"-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif\""
-    lbl = f'fill="{c["text"]}" fill-opacity=".7" font-size="10" {font}'
-    rects, months, prev_month, last_x = [], [], None, None
+    grid_bottom = TOP + 7 * STEP - GAP
+    height = grid_bottom + 41
+    p = Panel(width, height, f"{total:,} contributions in the last year",
+              pal=c, wanted=FACES_MONO, rx=20)
+    count = p.text(PAD, 26, f"{total:,}", 20, "gold", "n")
+    p.text(PAD + count + 10, 25, "CONTRIBUTIONS IN THE LAST YEAR", 9, "mu", "m", ls=1.5)
+    months, prev_month, last_x, rects = [], None, None, []
     for x, week in enumerate(s["calendar"]):
         if week:
             m = int(week[0]["date"][5:7])
             if m != prev_month and (last_x is None or x - last_x >= MIN_MONTH_GAP):
-                months.append(f'<text x="{gx + x * STEP}" y="{TOP + 10}" {lbl}>{esc(MONTHS[m - 1])}</text>')
+                months.append(p.text(gx + x * STEP, TOP - 8, MONTHS[m - 1], 9, "mu", "m"))
                 last_x = x
             prev_month = m
         for d in week:
             wd = (datetime.strptime(d["date"], "%Y-%m-%d").weekday() + 1) % 7  # Sunday=0
             lvl = LEVELS.index(d["level"]) if d["level"] in LEVELS else 0
             label = f'{d["count"]} contribution{"" if d["count"] == 1 else "s"} on {d["date"]}'
-            rects.append(f'<rect x="{gx + x * STEP}" y="{gy + wd * STEP}" width="{CELL}" height="{CELL}" '
-                         f'rx="2" fill="{colors[lvl]}"><title>{esc(label)}</title></rect>')
-    days = "".join(f'<text x="{gx - 6}" y="{gy + r * STEP + 9}" text-anchor="end" {lbl}>{esc(n)}</text>'
-                   for r, n in ((1, "Mon"), (3, "Wed"), (5, "Fri")))
-    ly = grid_bottom + 15
-    more_x = width - PAD
-    lx = more_x - MORE_W - 6 - (5 * STEP - GAP)  # left edge of first legend square
-    legend = "".join(f'<rect x="{lx + i * STEP}" y="{ly}" width="{CELL}" height="{CELL}" rx="2" fill="{col}"/>'
-                     for i, col in enumerate(colors))
-    title = esc(f"{total:,} contributions in the last year")
-    return f"""<?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}">
-<rect width="{width}" height="{height}" fill="{c['bg']}" rx="15"/>
-<text x="{PAD}" y="22" fill="{c['text']}" font-size="14" {font}>{title}</text>
-{"".join(months)}{days}
-{"".join(rects)}
-<text x="{lx - 6}" y="{ly + 10}" fill="{c['text']}" font-size="11" text-anchor="end" {font}>Less</text>
-{legend}
-<text x="{more_x}" y="{ly + 10}" fill="{c['text']}" font-size="11" text-anchor="end" {font}>More</text>
-</svg>
-"""
+            rects.append(f'<rect x="{gx + x * STEP}" y="{TOP + wd * STEP}" width="{CELL}" '
+                         f'height="{CELL}" rx="2.5" fill="{colors[lvl]}">'
+                         f"<title>{esc(label)}</title></rect>")
+    p.add("".join(rects))
+    for r, name in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
+        p.text(gx - 8, TOP + r * STEP + 9, name, 9, "mu", "m", anchor="end")
+    ly = grid_bottom + 17
+    more = p.text(width - PAD, ly + 9, "MORE", 9, "mu", "m", anchor="end")
+    lx = width - PAD - more - 10 - (5 * STEP - GAP)  # left edge of the first legend square
+    for i, col in enumerate(colors):
+        p.add(f'<rect x="{lx + i * STEP:.1f}" y="{ly}" width="{CELL}" height="{CELL}" '
+              f'rx="2.5" fill="{col}"/>')
+    p.text(lx - 10, ly + 9, "LESS", 9, "mu", "m", anchor="end")
+    return p.render()
 
 
 GEN = ROOT / "assets" / "generated"
 HEAT_FILES = {"dark_mode": GEN / "contrib_dark.svg", "light_mode": GEN / "contrib_light.svg"}
 TILE_W, TILE_GAP, TILE_X = 216, 16, 28
-
-
-def tile(s, x, y, w, h, label, value, sub=None, size=30):
-    s.add(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="10" class="card"/>')
-    s.text(x + 16, y + 28, label, 13, "mu")
-    s.text(x + 16, y + 28 + size + 8, value, size, "ac", True, bold=True)
-    if sub:
-        s.text(x + 16, y + h - 12, sub, 12, "mu")
+W3 = (1144 - 2 * TILE_GAP) // 3  # three cards on the same 1144 grid
 
 
 def build_stats(s):
     n = lambda x: f"{x:,}"
     idx = s.get("index") or {}
-    svg = Svg(1200, 290, "github stats")
     active_days = sum(1 for d in s["all_days"] if d["count"] > 0)
-    tiles = [("Repositories", n(s["repos"]), f'+ {n(s["contributed"])} contributed to'),
+    p = Panel(1200, 290, "github stats")
+    tiles = [("Repositories", n(s["repos"]),
+              [(f'+ {n(s["contributed"])}', "tx"), (" contributed to", "mu")]),
              ("Stars", n(s["stars"]), None), ("Commits", n(s["commits"]), None),
              ("Followers", n(s["followers"]), None),
              ("Active days", n(active_days), "Days with a contribution")]
     for i, (lab, val, sub) in enumerate(tiles):
-        tile(svg, TILE_X + i * (TILE_W + TILE_GAP), 20, TILE_W, 100, lab, val, sub)
+        tile(p, TILE_X + i * (TILE_W + TILE_GAP), 20, TILE_W, 100, lab, val, sub)
 
-    # middle row: three cards on the same three-column grid as the streak row
-    w3 = (1144 - 2 * TILE_GAP) // 3
     y2, h2 = 136, 134
     net, add, dele = s["add"] - s["dele"], f'+{s["add"]:,}', f'-{s["dele"]:,}'
-    svg.add(f'<rect x="{TILE_X}" y="{y2}" width="{w3}" height="{h2}" rx="10" class="card" '
-            'style="stroke:var(--ac)" stroke-width="1.5"/>')
-    svg.text(TILE_X + 16, y2 + 28, "Lines of code", 13, "mu")
-    svg.text(TILE_X + 16, y2 + 74, n(net), 40, "ac", True, bold=True)
-    end_x = svg.text(TILE_X + 16, y2 + 112, add, 18, "ok", True)
-    svg.text(end_x + 24, y2 + 112, dele, 18, "bad", True)
+    tile(p, TILE_X, y2, W3, h2, "Lines of code", n(net), None, 40, accent=True)
+    x = TILE_X + 16
+    for txt, cls in ((add, "gold"), (dele, "mu")):
+        wd = est(txt, 11, "m")
+        p.add(f'<text x="{x:.1f}" y="{y2 + h2 - 13}" font-size="11" class="m {cls}">{esc(txt)}</text>')
+        x += wd + 12
     projects = idx.get("Project", idx.get("Projects", 0))
     problems = problems_solved(idx.get("Problems solved", 0))
-    for i, (lab, val) in enumerate([("Projects", projects),
-                                    ("Problems solved", problems)], start=1):
-        x = TILE_X + i * (w3 + TILE_GAP)
-        svg.add(f'<rect x="{x}" y="{y2}" width="{w3}" height="{h2}" rx="10" class="card"/>')
-        svg.text(x + 16, y2 + 28, lab, 13, "mu")
-        svg.text(x + 16, y2 + 74, n(val), 40, "ac", True, bold=True)
+    tile(p, TILE_X + W3 + TILE_GAP, y2, W3, h2, "Projects", n(projects),
+         "Listed in the repo index", 40)
+    tile(p, TILE_X + 2 * (W3 + TILE_GAP), y2, W3, h2, "Problems solved", n(problems),
+         "LeetCode, HackerRank, Deep-ML", 40)
 
-    svg.label = (f"GitHub stats: {n(s['repos'])} repositories, {n(s['stars'])} stars, {n(s['commits'])} commits, "
-                 f"{n(s['followers'])} followers, {n(s['contrib_total'])} contributions all time, "
-                 f"{n(net)} net lines of code ({add} {dele}), "
-                 f"{n(projects)} projects and {n(problems)} problems solved across LeetCode, HackerRank and Deep-ML")
-    return svg.render()
+    p.label = (f"GitHub stats: {n(s['repos'])} repositories, {n(s['stars'])} stars, "
+               f"{n(s['commits'])} commits, {n(s['followers'])} followers, "
+               f"{n(s['contrib_total'])} contributions all time, "
+               f"{n(net)} net lines of code ({add} {dele}), "
+               f"{n(projects)} projects and {n(problems)} problems solved across LeetCode, "
+               f"HackerRank and Deep-ML")
+    return p.render()
 
 
 def streak_stats(days, today=None):
@@ -570,46 +691,45 @@ def streak_stats(days, today=None):
 
 def build_streak(s):
     cur, best = streak_stats(s["all_days"], date.today().isoformat())
-    svg = Svg(1200, 150, f"Streak: current {cur} days, longest {best} days, "
+    p = Panel(1200, 150, f"Streak: current {cur} days, longest {best} days, "
                          f"{s['contrib_total']:,} contributions all time")
-    w = (1144 - 2 * TILE_GAP) // 3
-    for i, (lab, val, sub) in enumerate([("Current streak", cur, "Days"), ("Longest streak", best, "Days"),
+    for i, (lab, val, sub) in enumerate([("Current streak", cur, "Days"),
+                                         ("Longest streak", best, "Days"),
                                          ("Total contributions", s["contrib_total"], "All time")]):
-        tile(svg, TILE_X + i * (w + TILE_GAP), 20, w, 110, lab, f"{val:,}", sub, 38)
-    return svg.render()
-
-
-COLOR_RE = re.compile(r"^#[0-9a-fA-F]{6}$")
-LEG_COLS, LEG_W = 4, 280
+        tile(p, TILE_X + i * (W3 + TILE_GAP), 20, W3, 110, lab, f"{val:,}", sub, 38)
+    return p.render()
 
 
 def build_langs(s):
     langs = s.get("langs") or []
     total = sum(b for _, _, b in langs)
     if not total:
-        svg = Svg(1200, 110, "Top languages: no data")
-        svg.text(28, 36, "Top languages", 14, "mu", True)
-        svg.text(600, 72, "No data", 16, "mu", False, "middle")
-        return svg.render()
-    rows = (len(langs) + LEG_COLS - 1) // LEG_COLS
-    svg = Svg(1200, 90 + rows * 28, "Top languages: " + ", ".join(
+        p = Panel(1200, 110, "Top languages: no data")
+        p.text(28, 30, "TOP LANGUAGES", 9, "gold", "m", ls=1.6)
+        p.text(600, 72, "No data", 14, "mu", "m", anchor="middle")
+        return p.render()
+    rows = (len(langs) + 3) // 4
+    p = Panel(1200, 86 + rows * 28, "Top languages: " + ", ".join(
         f"{n} {b * 100 / total:.1f}%" for n, _, b in langs))
-    svg.text(28, 34, "Top languages", 14, "mu", True)
-    bx, bw = 28, 1144
-    svg.add(f'<clipPath id="bc"><rect x="{bx}" y="48" width="{bw}" height="14" rx="7"/></clipPath>'
-            '<g clip-path="url(#bc)">')
+    p.text(28, 30, "TOP LANGUAGES", 9, "gold", "m", ls=1.6)
+    p.text(28 + est("TOP LANGUAGES", 9, "m") + 9 * 1.6 + 10, 30, "BY BYTES ACROSS MY REPOSITORIES",
+           9, "mu", "m", ls=1.5)
+    bx, bw, by = 28, 1144, 46
+    p.add(f'<rect x="{bx}" y="{by}" width="{bw}" height="12" rx="6" fill="var(--hair)"/>'
+          f'<clipPath id="bc"><rect x="{bx}" y="{by}" width="{bw}" height="12" rx="6"/></clipPath>'
+          '<g clip-path="url(#bc)">')
     x = bx
-    fills = [c if c and COLOR_RE.match(c) else OTHER_COLOR for _, c, _ in langs]
-    for fill, (_, _, b) in zip(fills, langs):
+    for i, (_, _, b) in enumerate(langs):
         w = bw * b / total
-        svg.add(f'<rect x="{x:.2f}" y="48" width="{w:.2f}" height="14" fill="{fill}"/>')
+        p.add(f'<rect x="{x:.2f}" y="{by}" width="{w:.2f}" height="12" class="l{i}"/>')
         x += w
-    svg.add("</g>")
-    for i, ((name, _, b), fill) in enumerate(zip(langs, fills)):
-        lx, ly = 28 + (i % LEG_COLS) * LEG_W, 96 + (i // LEG_COLS) * 28
-        svg.add(f'<circle cx="{lx + 5}" cy="{ly - 4}" r="5" fill="{fill}"/>')
-        svg.text(lx + 18, ly, f"{name} {b * 100 / total:.1f}%", 14, "tx")
-    return svg.render()
+    p.add("</g>")
+    for i, (name, _, b) in enumerate(langs):
+        lx, ly = 28 + (i % 4) * 280, 88 + (i // 4) * 28
+        p.add(f'<circle cx="{lx + 5}" cy="{ly - 4}" r="5" class="l{i}"/>')
+        p.text(lx + 18, ly, f"{name} {b * 100 / total:.1f}%", 11.5, "bd", "m")
+    return p.render()
+
 
 if __name__ == "__main__":
     stats = fetch_stats()
