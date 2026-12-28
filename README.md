@@ -60,70 +60,86 @@ Practice: [deep-ml](https://github.com/elsayedelmandoh/deep-ml) (LeetCode and De
 
 ## Where the systems were shipped
 
-| When | Role | What I did |
-|:---|:---|:---|
-| Oct – Nov 2026 | **Data Science Trainee**<br><sub>Administrative Capital for Urban Development (ACUD) · Cairo</sub> | Smart-city IoT and GIS data cleaned and integrated in Python and SQL/DuckDB, documented quality checks with PII masking under Law 151/2020, and a KPI pipeline with variance and root-cause analysis. Built the AI component of SpaceEye-GeoAI as team lead. |
-| Sep 2025 – Dec 2026 | **Artificial Intelligence Engineer**<br><sub>DigiLians Program · Egyptian Military Academy / MCIT · New Capital, Cairo</sub> | Selected from 40K+ applicants for the M.Sc. at Queen's University. Workshops with Deloitte on RAG architectures, agents and MLOps, with IBM on interviews and with DotPy on freelancing; sessions at Cairo ICT and EDEX on AI in defence systems. |
-| Oct 2024 – Jun 2025 | **Head of Artificial Intelligence**<br><sub>International Modern School Sayed Galal · Cairo</sub> | Joined as AI teacher, then led AI curriculum development and the teaching team. Taught Python and AI to Years 5–10 across the American and British curricula, and trained 25 students in 5 teams for the British Council Code Club competition. |
-| Aug 2023 – Aug 2025 | **Machine Learning Engineer**<br><sub>Electro PI · New Cairo · part-time, hybrid</sub> | Production ML systems: semantic search at 87% mAP, a sentiment pipeline at 93% test accuracy, a harmful-prompt detector, a customer-service chatbot, a code-quality evaluator, medical image analysis, AutoML and AutoEDA. Eleven specialisation tracks completed. |
-| Oct 2022 – Feb 2023 | **AI Instructor, then AI Intern**<br><sub>Huawei ICT Academy · Egypt · part-time, remote</sub> | Trained 30+ university students from engineering and AI faculties in Python and machine learning on the HCIA syllabus; wrote the session plans, assignments and hands-on labs. |
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme-work-dark.svg">
+  <img width="100%" alt="Five roles, newest first. Data Science Trainee at the Administrative Capital for Urban Development (ACUD), Cairo, Oct to Nov 2026. Artificial Intelligence Engineer on the DigiLians Program at the Egyptian Military Academy and MCIT, Sep 2025 to Dec 2026. Head of Artificial Intelligence at International Modern School Sayed Galal, Cairo, Oct 2024 to Jun 2025. Machine Learning Engineer at Electro PI, Aug 2023 to Aug 2025. AI Instructor, then AI Intern, at Huawei ICT Academy, Oct 2022 to Feb 2023." src="assets/readme-work-light.svg">
+</picture>
+
+</div>
 
 ## Education
 
-| When | Degree | Where it stands |
-|:---|:---|:---|
-| Jan – Dec 2026 | **M.Sc. Artificial Intelligence & Data Science**<br><sub>Queen's University · Kingston, Canada</sub> | **CGPA 4.03 / 4.30 · Excellent with Honors.** Thesis on MinimalLM, verbosity-aware decoding for LLMs. Supervisor Dr. Rahatara Ferdousi; Deloitte-sponsored. |
-| Oct 2020 – Jul 2024 | **B.Sc. Artificial Intelligence**<br><sub>Egyptian Russian University · Cairo</sub> | **CGPA 3.17 / 4.00 · Very Good with Honors.** Russian Language 1 & 2, A+ in both. Graduation project LinkedUp: an academic networking platform for the Egyptian education sector. |
+<div align="center">
 
-**Aspire Leaders Program**, Harvard University (Apr – Aug 2024).
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme-education-dark.svg">
+  <img width="100%" alt="Two degrees and one program. M.Sc. Artificial Intelligence and Data Science, Queen's University, Kingston, Canada, Jan to Dec 2026, CGPA 4.03 of 4.30, Excellent with Honors, thesis on MinimalLM. B.Sc. Artificial Intelligence, Egyptian Russian University, Cairo, Oct 2020 to Jul 2024, CGPA 3.17 of 4.00, Very Good with Honors, graduation project LinkedUp. Aspire Leaders Program, Harvard University, Apr to Aug 2024." src="assets/readme-education-light.svg">
+</picture>
+
+</div>
 
 ## Competitions & recognition
 
-| When | Entry | Result |
-|:---|:---|:---|
-| ICMTC-23<br><sub>Military Technical College</sub> | **Arabic abstractive summarization**, fine-tuned mT5 over Arabic news | ROUGE R1 0.10 · R2 0.02 · RL 0.08 |
-| ITC-23<br><sub>Air Defense College</sub> | **Terrorist detection**, YOLOv8x with Autodistill for civilian and military classification and weapon detection | 0.738 mAP50 · 0.637 mAP50-95 |
-| Also | **MedGenius · SU Real Life · ITC-Egypt ADC · AIC · Egyptian Startup Olympics** | Competition entries across computer vision, healthcare AI and student entrepreneurship |
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme-competitions-dark.svg">
+  <img width="100%" alt="Two competition entries. Arabic abstractive summarization at ICMTC-23, Military Technical College: fine-tuned mT5 over Arabic news, ROUGE R1 0.10, R2 0.02, RL 0.08. Terrorist detection at ITC-23, Air Defense College: YOLOv8x with Autodistill, 0.738 mAP50 and 0.637 mAP50-95. Also MedGenius, SU Real Life, ITC-Egypt ADC, AIC and the Egyptian Startup Olympics." src="assets/readme-competitions-light.svg">
+</picture>
+
+</div>
 
 Repos: [arabic-summarization-mt5](https://github.com/elsayedelmandoh/arabic-summarization-mt5) · [detect-terrorists](https://github.com/elsayedelmandoh/detect-terrorists)
 
 ## Open source
 
-| When | Repository | What merged |
-|:---|:---|:---|
-| 13 Dec 2026 | [shamy-arabic-nlp](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/474) · PR #474 and #476 | Twelve everyday Egyptian words now spell from the lexicon instead of the letter rules: matba5 to مطبخ, tazkara to تذكرة, mesafer to مسافر, shaghal to شغال. |
-| 13 Dec 2026 | [shamy-arqam](https://github.com/omarelshamy25x/shamy-arqam/pull/8) · PR #8 | `find_digits()` returns every digit in a string with its position and digit system, and `digit_style()` is rebuilt on top of it. |
-| 13 Dec 2026 | [openhalal](https://github.com/sTUNTOW/openhalal/pull/64) · PR #64 | An Arabic negation exception, so "contains no pork" and "alcohol-free" stop raising alarms. Credited in the project's README and changelog. |
-| 13 Dec 2026 | [ofinTech-Desk](https://github.com/OfinTech/ofinTech-Desk/pull/140) · PR #140 | Arabic is folded once before the search runs, so a word is found however it was written. 508 lines added, 13 removed across 8 files. |
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme-opensource-dark.svg">
+  <img width="100%" alt="Five merged pull requests, all on 13 Dec 2026: shamy-arabic-nlp #474 and #476, shamy-arqam #8, openhalal #64 and ofinTech-Desk #140." src="assets/readme-opensource-light.svg">
+</picture>
+
+</div>
+
+PRs: [shamy-arabic-nlp #474](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/474) · [#476](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/476) · [shamy-arqam #8](https://github.com/omarelshamy25x/shamy-arqam/pull/8) · [openhalal #64](https://github.com/sTUNTOW/openhalal/pull/64) · [ofinTech-Desk #140](https://github.com/OfinTech/ofinTech-Desk/pull/140)
 
 ## Certifications
 
-- AWS Certified Cloud Practitioner (AWS)
-- AWS Academy Graduate: Machine Learning for Natural Language Processing (AWS Academy)
-- AWS Machine Learning Foundations (AWS)
-- AWS Academy Cloud Foundations (AWS Academy)
-- Machine Learning Specialization (Stanford / DeepLearning.AI): Supervised Machine Learning: Regression and Classification; Advanced Learning Algorithms; Unsupervised Learning, Recommenders, Reinforcement Learning
-- Tools of the Trade: Linux and SQL (Google)
-- Introduction to Data Engineering (IBM)
-- Python for Data Science, AI & Development (IBM)
-- LangChain (Electro PI)
-- Natural Language Processing (Electro PI)
-- Computer Vision (Electro PI & Kaggle)
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme-certs-dark.svg">
+  <img width="100%" alt="Eleven certifications: AWS Certified Cloud Practitioner; AWS Academy Graduate in Machine Learning for Natural Language Processing; AWS Machine Learning Foundations; AWS Academy Cloud Foundations; the Stanford and DeepLearning.AI Machine Learning Specialization; Tools of the Trade: Linux and SQL from Google; Introduction to Data Engineering and Python for Data Science, AI and Development from IBM; LangChain and Natural Language Processing from Electro PI; Computer Vision from Electro PI and Kaggle." src="assets/readme-certs-light.svg">
+</picture>
+
+</div>
 
 ## GitHub
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme-github-dark.svg">
+  <img width="100%" alt="GitHub activity: numbers, streak, contribution heatmap, snake and languages, generated daily from the GitHub API." src="assets/readme-github-light.svg">
+</picture>
+
+</div>
+
 <p align="center">
-  <img src="assets/generated/stats.svg" width="100%" alt="GitHub stats: 116 repositories plus 8 contributed to, 132 stars, 4,195 commits, 36 followers, 231 active days, 3,384,150 lines of code, 91 projects, 259 problems solved"/>
+  <img src="assets/generated/stats.svg" width="100%" alt="GitHub stats: repositories and contributed repos, stars, commits, followers, active days, lines of code, projects and problems solved"/>
 </p>
 
 <p align="center">
-  <img src="assets/generated/streak.svg" width="100%" alt="Contribution streak: 29 days current, 29 days longest, 5,971 contributions all time"/>
+  <img src="assets/generated/streak.svg" width="100%" alt="Contribution streak: current streak, longest streak and contributions all time"/>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/generated/contrib_dark.svg">
-    <img width="100%" alt="GitHub contribution heatmap for the last year: 5,480 contributions" src="assets/generated/contrib_light.svg">
+    <img width="100%" alt="GitHub contribution heatmap for the last year" src="assets/generated/contrib_light.svg">
   </picture>
 </p>
 
@@ -135,57 +151,45 @@ Repos: [arabic-summarization-mt5](https://github.com/elsayedelmandoh/arabic-summ
 </p>
 
 <p align="center">
-  <img src="assets/generated/langs.svg" width="100%" alt="Top languages by bytes across my repositories: Python 62.6%, HTML 25.9%, TypeScript 4.2%, JavaScript 4.1%, CSS 2.4%, other 0.8%"/>
+  <img src="assets/generated/langs.svg" width="100%" alt="Top languages by bytes across my repositories"/>
 </p>
 
 ## Toolbox
 
-<table width="100%">
-  <tr>
-    <td align="right" width="92"><sub><b>Languages</b></sub></td>
-    <td align="left"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="24" alt="Python"/> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" height="24" alt="SQL"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" height="24" alt="TypeScript"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" height="24" alt="JavaScript"/></td>
-  </tr>
-  <tr>
-    <td align="right" width="92"><sub><b>ML &amp; DL</b></sub></td>
-    <td align="left"><img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" height="24" alt="PyTorch"/> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" height="24" alt="TensorFlow"/> <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" height="24" alt="Keras"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" height="24" alt="scikit-learn"/> <img src="https://img.shields.io/badge/XGBoost-006ACC?style=flat-square&logo=xgboost&logoColor=white" height="24" alt="XGBoost"/></td>
-  </tr>
-  <tr>
-    <td align="right" width="92"><sub><b>NLP &amp; LLM</b></sub></td>
-    <td align="left"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" height="24" alt="Hugging Face"/> <img src="https://img.shields.io/badge/LangChain-2E5E5B?style=flat-square&logo=langchain&logoColor=white" height="24" alt="LangChain"/> <img src="https://img.shields.io/badge/LangGraph-2E5E5B?style=flat-square&logo=langgraph&logoColor=white" height="24" alt="LangGraph"/> <img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white" height="24" alt="spaCy"/> <img src="https://img.shields.io/badge/NLTK-154F5B?style=flat-square" height="24" alt="NLTK"/> <img src="https://img.shields.io/badge/Gensim-2E86AB?style=flat-square" height="24" alt="Gensim"/> <img src="https://img.shields.io/badge/Ollama-4A4A4A?style=flat-square&logo=ollama&logoColor=white" height="24" alt="Ollama"/> <img src="https://img.shields.io/badge/llama.cpp-5C5C5C?style=flat-square" height="24" alt="llama.cpp"/> <img src="https://img.shields.io/badge/sentence--transformers-7C3AED?style=flat-square" height="24" alt="sentence-transformers"/> <img src="https://img.shields.io/badge/QLoRA-6E4AFF?style=flat-square" height="24" alt="QLoRA"/> <img src="https://img.shields.io/badge/RAG-0B7285?style=flat-square" height="24" alt="RAG"/> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" height="24" alt="Gemini"/> <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square&logo=groq&logoColor=white" height="24" alt="Groq"/> <img src="https://img.shields.io/badge/ALLaM--7B-0B5FA5?style=flat-square" height="24" alt="ALLaM-7B"/> <img src="https://img.shields.io/badge/Prompt%20Engineering-8B5CF6?style=flat-square" height="24" alt="Prompt Engineering"/> <img src="https://img.shields.io/badge/Arabic%20NLP-0F766E?style=flat-square" height="24" alt="Arabic NLP"/></td>
-  </tr>
-  <tr>
-    <td align="right" width="92"><sub><b>CV &amp; RL</b></sub></td>
-    <td align="left"><img src="https://img.shields.io/badge/YOLOv8-111F68?style=flat-square&logo=ultralytics&logoColor=white" height="24" alt="YOLOv8"/> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" height="24" alt="OpenCV"/> <img src="https://img.shields.io/badge/Stable--Baselines3-FF9E0F?style=flat-square" height="24" alt="Stable-Baselines3"/> <img src="https://img.shields.io/badge/Gymnasium-0081A5?style=flat-square" height="24" alt="Gymnasium"/> <img src="https://img.shields.io/badge/Tesseract-5E5E5E?style=flat-square" height="24" alt="Tesseract"/></td>
-  </tr>
-  <tr>
-    <td align="right" width="92"><sub><b>Apps &amp; Infra</b></sub></td>
-    <td align="left"><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" height="24" alt="FastAPI"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" height="24" alt="Streamlit"/> <img src="https://img.shields.io/badge/Gradio-F97316?style=flat-square&logo=gradio&logoColor=white" height="24" alt="Gradio"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" height="24" alt="Docker"/> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" height="24" alt="GitHub Actions"/> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" height="24" alt="AWS"/> <img src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white" height="24" alt="Cloudflare Workers"/> <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" height="24" alt="Node.js"/> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" height="24" alt="Git"/> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" height="24" alt="Linux"/></td>
-  </tr>
-  <tr>
-    <td align="right" width="92"><sub><b>Data</b></sub></td>
-    <td align="left"><img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" height="24" alt="pandas"/> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" height="24" alt="NumPy"/> <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" height="24" alt="DuckDB"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" height="24" alt="SQLite"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" height="24" alt="MySQL"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" height="24" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/ChromaDB-FF6B35?style=flat-square" height="24" alt="ChromaDB"/></td>
-  </tr>
-</table>
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme-toolbox-dark.svg">
+  <img width="100%" alt="Toolbox: 47 tools across languages, ML and DL, NLP and LLM, CV and RL, apps and infra, and data." src="assets/readme-toolbox-light.svg">
+</picture>
+
+</div>
 
 ## Let's connect
 
-<p>
-  <a href="https://github.com/elsayedelmandoh"><img src="assets/connect-github.svg" height="44" alt="GitHub"/></a>
-  <a href="https://www.linkedin.com/in/elsayed-elmandoh-b5849a1b8/"><img src="assets/connect-linkedin.svg" height="44" alt="LinkedIn"/></a>
-  <a href="mailto:elsayedelmandoh7@gmail.com"><img src="assets/connect-email.svg" height="44" alt="Email"/></a>
-  <a href="https://x.com/aangparker"><img src="assets/connect-x.svg" height="44" alt="X"/></a>
-  <a href="https://huggingface.co/elsayedelmandoh"><img src="assets/connect-huggingface.svg" height="44" alt="Hugging Face"/></a>
-  <a href="https://www.kaggle.com/elsayedelmandoh"><img src="assets/connect-kaggle.svg" height="44" alt="Kaggle"/></a>
-  <a href="https://www.hackerrank.com/profile/elsayedelmandoh7"><img src="assets/connect-hackerrank.svg" height="44" alt="HackerRank"/></a>
-  <a href="https://leetcode.com/u/elsayedelmandoh7/"><img src="assets/connect-leetcode.svg" height="44" alt="LeetCode"/></a>
-  <a href="https://open.spotify.com/user/t8vsvtmgjc583xv7d6dyxh2rb"><img src="assets/connect-spotify.svg" height="44" alt="Spotify"/></a>
-</p>
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme-connect-dark.svg">
+  <img width="100%" alt="Nine ways to reach Elsayed: GitHub, LinkedIn, email, X, Hugging Face, Kaggle, HackerRank, LeetCode and Spotify." src="assets/readme-connect-light.svg">
+</picture>
+
+</div>
+
+[GitHub](https://github.com/elsayedelmandoh) · [LinkedIn](https://www.linkedin.com/in/elsayed-elmandoh-b5849a1b8/) · [Email](mailto:elsayedelmandoh7@gmail.com) · [X](https://x.com/aangparker) · [Hugging Face](https://huggingface.co/elsayedelmandoh) · [Kaggle](https://www.kaggle.com/elsayedelmandoh) · [HackerRank](https://www.hackerrank.com/profile/elsayedelmandoh7) · [LeetCode](https://leetcode.com/u/elsayedelmandoh7/) · [Spotify](https://open.spotify.com/user/t8vsvtmgjc583xv7d6dyxh2rb)
 
 Portfolio: https://elsayedelmandoh.github.io/
 
 Every repository, grouped by kind: https://github.com/elsayedelmandoh/elsayedelmandoh/tree/main/repos
 
-<img src="assets/footer.svg" width="100%" alt="Disappear. Grow. Until you become the connection you once wished you had.."/>
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme-footer-dark.svg">
+  <img width="100%" alt="Disappear. Grow. Until you become the connection you once wished you had.." src="assets/readme-footer-light.svg">
+</picture>
+
+</div>
 
 <details>
 <summary>Plain-text version</summary>
