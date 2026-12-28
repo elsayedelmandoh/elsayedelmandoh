@@ -33,11 +33,15 @@
 ## Open source
 
 <p align="center">
-<a href="https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/474"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pr-shamy-arabic-nlp-474-dark.svg"><img width="100%" alt="shamy-arabic-nlp #474: Twelve everyday Egyptian words now spell from the lexicon instead of the letter rules." src="assets/pr-shamy-arabic-nlp-474-light.svg"></picture></a><br>
-<a href="https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/476"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pr-shamy-arabic-nlp-476-dark.svg"><img width="100%" alt="shamy-arabic-nlp #476: Six more everyday words the letter rules got wrong." src="assets/pr-shamy-arabic-nlp-476-light.svg"></picture></a><br>
-<a href="https://github.com/omarelshamy25x/shamy-arqam/pull/8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pr-shamy-arqam-8-dark.svg"><img width="100%" alt="shamy-arqam #8: find_digits() returns every digit in a string with its position and digit system, and digit_style() is rebuilt on top of it." src="assets/pr-shamy-arqam-8-light.svg"></picture></a><br>
-<a href="https://github.com/sTUNTOW/openhalal/pull/64"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pr-openhalal-64-dark.svg"><img width="100%" alt="openhalal #64: An Arabic negation exception, so &quot;contains no pork&quot; and &quot;alcohol-free&quot; stop raising alarms. Credited in the project&#x27;s README and changelog." src="assets/pr-openhalal-64-light.svg"></picture></a><br>
-<a href="https://github.com/OfinTech/ofinTech-Desk/pull/140"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pr-ofintech-desk-140-dark.svg"><img width="100%" alt="ofinTech-Desk #140: Arabic is folded once before the search runs, so a word is found however it was written. 508 lines added, 13 removed across 8 files." src="assets/pr-ofintech-desk-140-light.svg"></picture></a>
+<a href="https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/474"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pr-shamy-arabic-nlp-474-dark.svg"><img width="48%" alt="shamy-arabic-nlp #474: Twelve everyday Egyptian words now spell from the lexicon instead of the letter rules." src="assets/pr-shamy-arabic-nlp-474-light.svg"></picture></a><a href="https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/476"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pr-shamy-arabic-nlp-476-dark.svg"><img width="48%" alt="shamy-arabic-nlp #476: Six more everyday words the letter rules got wrong." src="assets/pr-shamy-arabic-nlp-476-light.svg"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/omarelshamy25x/shamy-arqam/pull/8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pr-shamy-arqam-8-dark.svg"><img width="48%" alt="shamy-arqam #8: find_digits() returns every digit in a string with its position and digit system, and digit_style() is rebuilt on top of it." src="assets/pr-shamy-arqam-8-light.svg"></picture></a><a href="https://github.com/sTUNTOW/openhalal/pull/64"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pr-openhalal-64-dark.svg"><img width="48%" alt="openhalal #64: An Arabic negation exception, so &quot;contains no pork&quot; and &quot;alcohol-free&quot; stop raising alarms. Credited in the project&#x27;s README and changelog." src="assets/pr-openhalal-64-light.svg"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/OfinTech/ofinTech-Desk/pull/140"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pr-ofintech-desk-140-dark.svg"><img width="96%" alt="ofinTech-Desk #140: Arabic is folded once before the search runs, so a word is found however it was written. 508 lines added, 13 removed across 8 files." src="assets/pr-ofintech-desk-140-light.svg"></picture></a>
 </p>
 
 ## Activity

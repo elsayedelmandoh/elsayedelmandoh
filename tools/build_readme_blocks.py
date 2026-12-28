@@ -335,18 +335,36 @@ PRS = [
 ]
 
 
-def pr_row(pal, repo, pr, date, desc):
-    cw = W - 2 * PAD
-    dlines = wrap(desc, "IBM Plex Sans", 11.5, 640)
-    ch = 44 + 16 * len(dlines) + 10
-    b = Piece(cw, ch + 2 * GUT, f"{repo} {pr}: {desc}", pal)
-    b.rect(0, GUT, cw, ch, pal["card"], 14, pal["stroke"])
-    b.text(18, GUT + 24, repo, "Fraunces", 15, pal["ink"], 600, -0.2)
-    b.text(cw - 18, GUT + 23, f"{pr} · {date}", "IBM Plex Mono", 9, pal["gold"], 500, 1.5, "end")
-    ty = GUT + 44
-    for ln in dlines:
-        b.text(18, ty, ln, "IBM Plex Sans", 11.5, pal["body"])
+PR_CARD_W = PROJ_W          # the same card as the project grid: one width, one rhythm
+PR_CARD_H = PROJ_H
+PR_WIDE_W = 2 * PR_CARD_W + 2 * GUT   # a full-width row, so it spans both columns exactly
+
+
+def pr_card(pal, i, repo, pr, date, desc, wide=False):
+    """one pull request, in the same card language as the project grid.
+    The PR reference is the card's meta: a gold rule, a label, then #num and the date."""
+    cw = PR_WIDE_W if wide else PR_CARD_W
+    ch = PR_CARD_H
+    b = Piece(cw + 2 * GUT, ch + 2 * GUT, f"{repo} {pr}: {desc}", pal)
+    x, y = GUT, GUT
+    b.rect(x, y, cw, ch, pal["card"], 14, pal["stroke"])
+    owner = PR_URLS[(repo, pr)].split("/")[0]
+    b.text(x + 16, y + 28, f"{i + 1:02d} · {owner.upper()}", "IBM Plex Mono", 9, pal["muted"],
+           500, 1.7)
+    b.text(x + 16, y + 56, repo, "Fraunces", 18, pal["ink"], 600, -0.2)
+    dw = 620 if wide else DESC_W
+    ty = y + 80
+    for ln in wrap(desc, "IBM Plex Sans", 12, dw):
+        b.text(x + 16, ty, ln, "IBM Plex Sans", 12, pal["body"])
         ty += 16
+    # the meta sits on the card's baseline, not under the description, so the five
+    # cards line up across the grid however their descriptions wrap
+    by = y + ch - 84
+    b.rect(x + 16, by, 2, 15 * 2 + 8, pal["gold"], 0)
+    b.text(x + 28, by + 10, "PULL REQUEST", "IBM Plex Mono", 8.5, pal["gold"], 500, 1.8)
+    b.text(x + 28, by + 28, f"{pr} · {date}", "IBM Plex Mono", 11, pal["ink"], 500, 0.6)
+    b.text(x + 16, y + ch - 22, "github.com/" + pr_url(repo, pr), "IBM Plex Mono", 9,
+           pal["link"], 500, 0.2)
     return b
 
 
@@ -435,11 +453,17 @@ def readme_html():
     projects = "\n".join(out)
 
     out = ["<p align=\"center\">"]
-    out.append("<br>\n".join(
-        picture(f"assets/pr-{slugify(r)}-{pr.lstrip('#')}-dark.svg",
-                f"assets/pr-{slugify(r)}-{pr.lstrip('#')}-light.svg",
-                (f"{r} {pr}: {d}", f"https://github.com/{pr_url(r, pr)}"), "100%")
-        for r, pr, _dt, d in PRS))
+    rows = [PRS[:2], PRS[2:4], PRS[4:]]
+    for k, row in enumerate(rows):
+        if k:
+            out.append("</p>\n\n<p align=\"center\">")
+        wide = len(row) == 1
+        out.append("".join(
+            picture(f"assets/pr-{slugify(r)}-{pr.lstrip('#')}-dark.svg",
+                    f"assets/pr-{slugify(r)}-{pr.lstrip('#')}-light.svg",
+                    (f"{r} {pr}: {d}", f"https://github.com/{pr_url(r, pr)}"),
+                    "96%" if wide else "48%")
+            for r, pr, _dt, d in row))
     out.append("</p>")
     opensource = "\n".join(out)
 
@@ -654,9 +678,9 @@ def main():
     for suffix, pal in (("dark", DARK), ("light", LIGHT)):
         for i, p in enumerate(PROJECTS):
             save_piece(f"card-{p[1]}-{suffix}.svg", project_card(pal, i, p))
-        for repo, pr, date, desc in PRS:
+        for i, (repo, pr, date, desc) in enumerate(PRS):
             save_piece(f"pr-{slugify(repo)}-{pr.lstrip('#')}-{suffix}.svg",
-                       pr_row(pal, repo, pr, date, desc))
+                       pr_card(pal, i, repo, pr, date, desc, wide=(i == len(PRS) - 1)))
         for label, _handle, _note, _url in LINKS:
             save_piece(f"badge-{slugify(label)}-{suffix}.svg", account_badge(pal, label))
         for slug, label, _url in MORE_CHIPS:
