@@ -16,6 +16,8 @@ usage: python3 tools/build_readme_blocks.py   # writes the 12 blocks the README 
 
 import base64
 import hashlib
+import html
+import io
 import re
 import tempfile
 import textwrap
@@ -23,6 +25,8 @@ import urllib.request
 from pathlib import Path
 
 from PIL import ImageFont
+from fontTools.subset import Options, Subsetter
+from fontTools.ttLib import TTFont
 
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
@@ -86,6 +90,7 @@ LIGHT = dict(
 
 class Block:
     def __init__(self, height, label, pal, frame=True):
+        self.W = W
         self.h = height
         self.label = label
         self.p = pal
@@ -116,8 +121,9 @@ class Block:
         t = t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
         wd = tw(t.replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">"),
                 fam, size, weight, ls)
+        lim = getattr(self, "W", W)
         lo = {"start": x, "middle": x - wd / 2, "end": x - wd}[anchor]
-        assert lo >= 2 and lo + wd <= W - 2, f"overflow {W}px: {t!r} ({lo:.0f}..{lo + wd:.0f})"
+        assert lo >= 2 and lo + wd <= lim - 2, f"overflow {lim}px: {t!r} ({lo:.0f}..{lo + wd:.0f})"
         if maxw:
             assert wd <= maxw + 0.5, f"text wider than {maxw}: {t!r} {wd:.0f}"
         a = "" if anchor == "start" else f' text-anchor="{anchor}"'
@@ -181,6 +187,78 @@ def save(name, blk):
     (ASSETS / name).write_text(blk.render(), encoding="utf-8")
 
 
+# ================================================================ PIECES
+# An SVG shown through <img> on GitHub cannot carry a link, so every card that links
+# somewhere is its own image, wrapped in <a> in the README. readme_html() prints the
+# markup those files need, so the README never has to be hand-assembled.
+
+GUT = 6            # transparent gutter baked round each card, so a grid spaces itself
+
+
+class Piece(Block):
+    """one card or chip: no page frame, its own size, its own subset of glyphs."""
+
+    def __init__(self, w, h, label, pal):
+        self.W = w
+        self.h = h
+        self.label = label
+        self.p = pal
+        self.parts = []
+
+    def render(self):
+        return (
+            "<?xml version='1.0' encoding='UTF-8'?>\n"
+            f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.W:g}" height="{self.h:g}" '
+            f'viewBox="0 0 {self.W:g} {self.h:g}" role="img" aria-label="{esc_attr(self.label)}">\n'
+            f"<title>{esc_text(self.label)}</title>\n<style>\n{FACES}\n</style>\n"
+            + "\n".join(self.parts)
+            + "\n</svg>\n"
+        )
+
+
+_SUBSET_CACHE = {}
+
+
+def _subset(b64, chars):
+    """the same face, cut down to the glyphs one file draws."""
+    key = (hashlib.sha1(b64.encode()).hexdigest(), "".join(sorted(chars)))
+    if key in _SUBSET_CACHE:
+        return _SUBSET_CACHE[key]
+    font = TTFont(io.BytesIO(base64.b64decode(b64)))
+    opt = Options()
+    opt.layout_features = []          # no kerning/ligature tables: they are most of a small file
+    opt.hinting = False
+    opt.desubroutinize = True
+    opt.name_IDs = ["*"]
+    opt.name_legacy = True
+    opt.notdef_outline = True
+    opt.drop_tables += ["GSUB", "GPOS", "GDEF", "MATH", "BASE", "DSIG", "VORG", "EBDT", "EBLC",
+                        "EBSC", "SVG ", "PCLT", "VDMX", "hdmx", "LTSH", "gasp"]
+    sub = Subsetter(options=opt)
+    sub.populate(unicodes=[ord(c) for c in chars])
+    sub.subset(font)
+    buf = io.BytesIO()
+    font.save(buf)
+    out = base64.b64encode(buf.getvalue()).decode()
+    _SUBSET_CACHE[key] = out
+    return out
+
+
+def shrink(svg):
+    chars = set("".join(re.findall(r">([^<>]*)</text>", svg))) | {" "}
+    faces = "\n".join(
+        f"@font-face{{font-family:'{fam}';font-style:normal;font-weight:{wt};"
+        f"src:url(data:font/ttf;base64,{_subset(b64, chars)}) format('truetype');}}"
+        for (fam, wt), b64 in _BLOBS.items()
+    )
+    return re.sub(r"<style>\n.*?\n</style>", "<style>\n" + faces + "\n</style>", svg, flags=re.S)
+
+
+def save_piece(name, piece):
+    (ASSETS / name).write_text(shrink(piece.render()), encoding="utf-8")
+    return name
+
+
 # ================================================================ PROJECTS
 # (eyebrow, repo, description, result) - the cards the README shows, in order.
 PROJECTS = [
@@ -207,82 +285,36 @@ PROJECTS = [
      None),
 ]
 
-CARD_H = 219
-CARD_GAP = 13
-DESC_W = 377      # measured against the approved six-card block, so the breaks hold
+PROJ_W, PROJ_H = 409.5, 219
+DESC_W = 377
 RESULT_W = 365
 
 
-class CardBlock(Block):
-    """the projects block carries no font-weight attributes and keeps letter-spacing on
-    every run; match it exactly so a card count change moves nothing else."""
-
-    def rect(self, x, y, w, h, fill, rx=14, stroke=None, sw=1, opacity=None):
-        o = f' opacity="{opacity}"' if opacity is not None else ""
-        self.parts.append(
-            f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" '
-            f'rx="{rx}" fill="{fill}" stroke="{stroke or "none"}" stroke-width="{sw}"{o}/>'
-        )
-
-    def text(self, x, y, t, fam="IBM Plex Sans", size=12, color=None, weight=400,
-             ls=0.0, anchor="start", maxw=None):
-        color = color or self.p["body"]
-        t = t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-        wd = tw(t.replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">"),
-                fam, size, weight, ls)
-        lo = {"start": x, "middle": x - wd / 2, "end": x - wd}[anchor]
-        assert lo >= 2 and lo + wd <= W - 2, f"overflow {W}px: {t!r} ({lo:.0f}..{lo + wd:.0f})"
-        a = "" if anchor == "start" else f' text-anchor="{anchor}"'
-        self.parts.append(
-            f'<text x="{x:.1f}" y="{y:.1f}" font-family="{fam}" font-size="{size}" '
-            f'fill="{color}" letter-spacing="{ls}"{a}>{t}</text>'
-        )
-        return wd
-
-
-WORDS = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six", 7: "Seven", 8: "Eight"}
-
-
-def projects(pal):
-    cw = (CARD_W - CARD_GAP) / 2
-    rows = (len(PROJECTS) + 1) // 2
-    height = PAD + rows * CARD_H + (rows - 1) * CARD_GAP + PAD
-    b = CardBlock(height, f"{WORDS[len(PROJECTS)]} projects with the result each produced: "
-                          + ", ".join(t for _e, t, _d, _r in PROJECTS) + ".", pal)
-    cards = []
-    for i, (eyebrow, title, desc, result) in enumerate(PROJECTS):
-        r, c = divmod(i, 2)
-        x = PAD + c * (cw + CARD_GAP)
-        y = PAD + r * (CARD_H + CARD_GAP)
-        dlines = wrap(desc, "IBM Plex Sans", 12, DESC_W)
-        rlines = wrap(result, "IBM Plex Sans", 12, RESULT_W) if result else []
-        ty = y + 80 + 16 * len(dlines)
-        by = ty - 16 + 20
-        link_y = by + 28 + 15 * (len(rlines) - 1) + 29 if rlines else ty - 16 + 29
-        cards.append([r, x, y, i, eyebrow, title, dlines, rlines, by, link_y])
-    # a row shares one link baseline, so a card without a result still lines up with its neighbour
-    for row in range(rows):
-        base = max(c[9] for c in cards if c[0] == row)
-        for c in cards:
-            if c[0] == row:
-                c[9] = base
-    for r, x, y, i, eyebrow, title, dlines, rlines, by, link_y in cards:
-        b.rect(x, y, cw, CARD_H, pal["card"], 14, pal["stroke"])
-        b.text(x + 16, y + 28, f"{i + 1:02d} · {eyebrow}", "IBM Plex Mono", 9, pal["muted"], 500, 1.7)
-        b.text(x + 16, y + 56, title, "Fraunces", 18, pal["ink"], 600, -0.2)
-        ty = y + 80
-        for ln in dlines:
-            b.text(x + 16, ty, ln, "IBM Plex Sans", 12, pal["body"])
-            ty += 16
-        if rlines:
-            b.rect(x + 16, by, 2, 15 * len(rlines) + 8, pal["gold"], 0)
-            b.text(x + 28, by + 10, "RESULT", "IBM Plex Mono", 8.5, pal["gold"], 500, 1.8)
-            ry = by + 28
-            for ln in rlines:
-                b.text(x + 28, ry, ln, "IBM Plex Sans", 12, pal["ink"])
-                ry += 15
-        b.text(x + 16, link_y, "github.com/elsayedelmandoh/" + title, "IBM Plex Mono", 9.5,
-               pal["link"], 500, 0.2)
+def project_card(pal, i, item):
+    eyebrow, title, desc, result = item
+    w, h = PROJ_W + 2 * GUT, PROJ_H + 2 * GUT
+    label = f"{title}: {result}" if result else f"{title}: {desc.split('.')[0]}."
+    b = Piece(w, h, label, pal)
+    x, y = GUT, GUT
+    b.rect(x, y, PROJ_W, PROJ_H, pal["card"], 14, pal["stroke"])
+    b.text(x + 16, y + 28, f"{i + 1:02d} · {eyebrow}", "IBM Plex Mono", 9, pal["muted"], 500, 1.7)
+    b.text(x + 16, y + 56, title, "Fraunces", 18, pal["ink"], 600, -0.2)
+    ty = y + 80
+    for ln in wrap(desc, "IBM Plex Sans", 12, DESC_W):
+        b.text(x + 16, ty, ln, "IBM Plex Sans", 12, pal["body"])
+        ty += 16
+    rlines = wrap(result, "IBM Plex Sans", 12, RESULT_W) if result else []
+    by = ty - 16 + 20
+    link_y = by + 28 + 15 * (len(rlines) - 1) + 29 if rlines else y + PROJ_H - 22
+    if rlines:
+        b.rect(x + 16, by, 2, 15 * len(rlines) + 8, pal["gold"], 0)
+        b.text(x + 28, by + 10, "RESULT", "IBM Plex Mono", 8.5, pal["gold"], 500, 1.8)
+        ry = by + 28
+        for ln in rlines:
+            b.text(x + 28, ry, ln, "IBM Plex Sans", 12, pal["ink"])
+            ry += 15
+    b.text(x + 16, link_y, "github.com/elsayedelmandoh/" + title, "IBM Plex Mono", 9.5,
+           pal["link"], 500, 0.2)
     return b
 
 
@@ -304,28 +336,199 @@ PRS = [
 ]
 
 
-def opensource(pal):
-    body_w = 640
-    rows, y = [], PAD + 18
-    for repo, pr, date, desc in PRS:
-        dlines = wrap(desc, "IBM Plex Sans", 11.5, body_w)
-        h = 22 + len(dlines) * 16 + 20
-        rows.append((y, h, repo, pr, date, dlines))
-        y += h
-    height = y + 14
-    b = Block(height, "Five merged pull requests: shamy-arabic-nlp #474 and #476, shamy-arqam #8, "
-                      "openhalal #64 and ofinTech-Desk #140, all merged on 13 Dec 2026.", pal)
-    b.rect(PAD, PAD, CARD_W, height - 2 * PAD, pal["card"], 14, pal["stroke"])
-    for i, (y, h, repo, pr, date, dlines) in enumerate(rows):
-        if i:
-            b.line(PAD + 18, y, PAD + CARD_W - 18, y, pal["hair"], 1)
-        b.text(PAD + 18, y + 20, repo, "Fraunces", 15, pal["ink"], 600, -0.2)
-        b.text(RIGHT, y + 19, f"{pr} · {date}", "IBM Plex Mono", 9, pal["gold"], 500, 1.5, "end")
-        ty = y + 40
-        for ln in dlines:
-            b.text(PAD + 18, ty, ln, "IBM Plex Sans", 11.5, pal["body"])
-            ty += 16
+def pr_row(pal, repo, pr, date, desc):
+    cw = W - 2 * PAD
+    dlines = wrap(desc, "IBM Plex Sans", 11.5, 640)
+    ch = 44 + 16 * len(dlines) + 10
+    b = Piece(cw, ch + 2 * GUT, f"{repo} {pr}: {desc}", pal)
+    b.rect(0, GUT, cw, ch, pal["card"], 14, pal["stroke"])
+    b.text(18, GUT + 24, repo, "Fraunces", 15, pal["ink"], 600, -0.2)
+    b.text(cw - 18, GUT + 23, f"{pr} · {date}", "IBM Plex Mono", 9, pal["gold"], 500, 1.5, "end")
+    ty = GUT + 44
+    for ln in dlines:
+        b.text(18, ty, ln, "IBM Plex Sans", 11.5, pal["body"])
+        ty += 16
     return b
+
+
+# ================================================================ CONNECT
+LINKS = [
+    ("GITHUB", "elsayedelmandoh", "Repositories and the daily commits",
+     "https://github.com/elsayedelmandoh"),
+    ("LINKEDIN", "elsayed-elmandoh", "The full professional record",
+     "https://www.linkedin.com/in/elsayed-elmandoh-b5849a1b8/"),
+    ("EMAIL", "elsayedelmandoh7@gmail.com", "The fastest way to reach him",
+     "mailto:elsayedelmandoh7@gmail.com"),
+    ("X", "aangparker", "Notes on what he is building", "https://x.com/aangparker"),
+    ("HUGGING FACE", "elsayedelmandoh", "Spaces and live demos",
+     "https://huggingface.co/elsayedelmandoh"),
+    ("KAGGLE", "elsayedelmandoh", "Datasets and notebooks",
+     "https://www.kaggle.com/elsayedelmandoh"),
+    ("HACKERRANK", "elsayedelmandoh7", "Problem solving",
+     "https://www.hackerrank.com/profile/elsayedelmandoh7"),
+    ("LEETCODE", "elsayedelmandoh7", "Problem solving",
+     "https://leetcode.com/u/elsayedelmandoh7/"),
+    ("SPOTIFY", "elsayedelmandoh", "What plays while he works",
+     "https://open.spotify.com/user/t8vsvtmgjc583xv7d6dyxh2rb"),
+]
+
+MARK = 16          # brand mark inside a badge
+BADGE_H = 34
+BADGE_PAD_L, BADGE_GAP, BADGE_PAD_R = 12, 8, 14
+
+
+def account_badge(pal, label):
+    """one account as a pill: the mark, then its name. The name is the platform, not the
+    handle - nine handles of "elsayedelmandoh" side by side say nothing the mark does not."""
+    lw = tw(label, "IBM Plex Mono", 9, 500, 1.6)
+    bw = BADGE_PAD_L + MARK + BADGE_GAP + lw + BADGE_PAD_R
+    b = Piece(bw + 8, BADGE_H + 8, f"{label}", pal)
+    b.rect(4, 4, bw, BADGE_H, "none", BADGE_H / 2, pal["chip"], 1)
+    if label in LOGOS:
+        d, vb = LOGOS[label]
+        b.mark(4 + BADGE_PAD_L, 4 + (BADGE_H - MARK) / 2, d, MARK, pal["gold"], vb)
+    b.text(4 + BADGE_PAD_L + MARK + BADGE_GAP, 4 + BADGE_H / 2 + 3.2, label, "IBM Plex Mono", 9,
+           pal["ink"], 500, 1.6)
+    return b
+
+
+# ================================================================ CHIPS
+# (slug, label, url) - the secondary links, as one pill each.
+CHIPS = [
+    ("russ", "RUSS", "https://github.com/elsayedelmandoh/csai810-russ-rag-tutor"),
+    ("atari-rl", "ATARI RL", "https://github.com/elsayedelmandoh/cisc856-atari-rl-benchmarking"),
+    ("cloud-chatbot", "CLOUD CHATBOT",
+     "https://github.com/elsayedelmandoh/cisc886-cloud-conversational-chatbot"),
+    ("instructor", "INSTRUCTOR",
+     "https://github.com/elsayedelmandoh/csai810-instructor-for-agentic-ai"),
+    ("sentiment-sleuth", "SENTIMENT-SLEUTH",
+     "https://github.com/elsayedelmandoh/csai801-sentiment-sleuth"),
+    ("tiny-voca-demo", "TINY-VOCA DEMO", "https://elsayedelmandoh-egyptian-tts-tiny-voca.hf.space/"),
+    ("sentiment-demo", "SENTIMENT DEMO", "https://elsayedelmandoh-sentiment-sleuth.hf.space/"),
+    ("egyptian-samples", "EGYPTIAN SAMPLES",
+     "https://github.com/elsayedelmandoh/egyptian-dialect-agent/tree/main/samples"),
+    ("deep-ml", "DEEP-ML PRACTICE", "https://github.com/elsayedelmandoh/deep-ml"),
+]
+
+MORE_CHIPS = [
+    ("portfolio", "PORTFOLIO", "https://elsayedelmandoh.github.io/"),
+    ("repositories", "ALL REPOSITORIES",
+     "https://github.com/elsayedelmandoh/elsayedelmandoh/tree/main/repos"),
+]
+
+
+def chip(pal, label):
+    cwid = tw(label, "IBM Plex Mono", 8.5, 500, 1.4) + 28
+    b = Piece(cwid + 8, 28 + 8, label, pal)
+    b.chip(4, 4, label, 28, 8.5, 14)
+    return b
+
+
+# ================================================================ README MARKUP
+def picture(src_dark, src_light, alt, width=None):
+    w = f' width="{width}"' if width else ""
+    txt = html.escape(alt[0], quote=True)
+    return (f'<a href="{alt[1]}"><picture>'
+            f'<source media="(prefers-color-scheme: dark)" srcset="{src_dark}">'
+            f'<img{w} alt="{txt}" src="{src_light}"></picture></a>')
+
+
+def readme_html():
+    """the markup the pieces need; the README carries this, generated from the data above."""
+    out = []
+
+    out.append("<p align=\"center\">")
+    rows = [PROJECTS[i:i + 2] for i in range(0, len(PROJECTS), 2)]
+    for r, row in enumerate(rows):
+        if r:
+            out.append("</p>\n\n<p align=\"center\">")
+        out.append("".join(
+            picture(f"assets/card-{p[1]}-dark.svg", f"assets/card-{p[1]}-light.svg",
+                    (f"{p[1]}: {p[3]}" if p[3] else f"{p[1]}: {p[2].split('.')[0]}",
+                     f"https://github.com/elsayedelmandoh/{p[1]}"),
+                    "48%")
+            for p in row))
+    out.append("</p>")
+    out.append("")
+    for r, row in enumerate((CHIPS[:5], CHIPS[5:])):
+        out.append("<p align=\"center\">" if not r else "</p>\n\n<p align=\"center\">")
+        out.append(" ".join(
+            picture(f"assets/chip-{slug}-dark.svg", f"assets/chip-{slug}-light.svg", (label, url))
+            for slug, label, url in row))
+    out.append("</p>")
+    projects = "\n".join(out)
+
+    out = ["<p align=\"center\">"]
+    out.append("<br>\n".join(
+        picture(f"assets/pr-{slugify(r)}-{pr.lstrip('#')}-dark.svg",
+                f"assets/pr-{slugify(r)}-{pr.lstrip('#')}-light.svg",
+                (f"{r} {pr}: {d}", f"https://github.com/{pr_url(r, pr)}"), "100%")
+        for r, pr, _dt, d in PRS))
+    out.append("</p>")
+    opensource = "\n".join(out)
+
+    out = ["<p align=\"center\">"]
+    rows = [LINKS[:5], LINKS[5:]]
+    for r, row in enumerate(rows):
+        if r:
+            out.append("</p>\n\n<p align=\"center\">")
+        out.append(" ".join(
+            picture(f"assets/badge-{slugify(l[0])}-dark.svg", f"assets/badge-{slugify(l[0])}-light.svg",
+                    (f"{l[0]}: {l[2]}", l[3]))
+            for l in row))
+    out.append("</p>")
+    out.append("")
+    out.append("<p align=\"center\">")
+    out.append(" ".join(
+        picture(f"assets/chip-{slug}-dark.svg", f"assets/chip-{slug}-light.svg", (label, url))
+        for slug, label, url in MORE_CHIPS))
+    out.append("</p>")
+    connect = "\n".join(out)
+
+    return projects, opensource, connect
+
+
+def slugify(t):
+    return re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
+
+
+PR_URLS = {
+    ("shamy-arabic-nlp", "#474"): "omarelshamy25x/shamy-arabic-nlp/pull/474",
+    ("shamy-arabic-nlp", "#476"): "omarelshamy25x/shamy-arabic-nlp/pull/476",
+    ("shamy-arqam", "#8"): "omarelshamy25x/shamy-arqam/pull/8",
+    ("openhalal", "#64"): "sTUNTOW/openhalal/pull/64",
+    ("ofinTech-Desk", "#140"): "OfinTech/ofinTech-Desk/pull/140",
+}
+
+
+def pr_url(repo, pr):
+    return PR_URLS[(repo, pr)]
+
+
+
+
+# ================================================================ LOGOS
+# 24x24 path data, inline because the block renders as an <img> on GitHub and fetches nothing.
+# source: Simple Icons (CC0 path data), simple-icons/simple-icons@bdb4f106 icons/<slug>.svg,
+# except LinkedIn, which current Simple Icons no longer ships: that path is from tag v13.0.0.
+# brand marks: inline path data, because this block renders as an <img> on GitHub and fetches
+# nothing. Simple Icons (CC0), simple-icons/simple-icons@bdb4f106 icons/<slug>.svg, except:
+#   LINKEDIN - current Simple Icons no longer ships it; path from tag v13.0.0.
+#   KAGGLE   - Simple Icons only has the wordmark, illegible at this size; the K mark is
+#              Font Awesome Free 6.7.2 (CC BY 4.0, fontawesome.com/license/free).
+LOGOS = {
+    "GITHUB": ("M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12", None),
+    "LINKEDIN": ("M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z", None),
+    "EMAIL": ("M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z", None),
+    "X": ("M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z", None),
+    "HUGGING FACE": ("M12.025 1.13c-5.77 0-10.449 4.647-10.449 10.378 0 1.112.178 2.181.503 3.185.064-.222.203-.444.416-.577a.96.96 0 0 1 .524-.15c.293 0 .584.124.84.284.278.173.48.408.71.694.226.282.458.611.684.951v-.014c.017-.324.106-.622.264-.874s.403-.487.762-.543c.3-.047.596.06.787.203s.31.313.4.467c.15.257.212.468.233.542.01.026.653 1.552 1.657 2.54.616.605 1.01 1.223 1.082 1.912.055.537-.096 1.059-.38 1.572.637.121 1.294.187 1.967.187.657 0 1.298-.063 1.921-.178-.287-.517-.44-1.041-.384-1.581.07-.69.465-1.307 1.081-1.913 1.004-.987 1.647-2.513 1.657-2.539.021-.074.083-.285.233-.542.09-.154.208-.323.4-.467a1.08 1.08 0 0 1 .787-.203c.359.056.604.29.762.543s.247.55.265.874v.015c.225-.34.457-.67.683-.952.23-.286.432-.52.71-.694.257-.16.547-.284.84-.285a.97.97 0 0 1 .524.151c.228.143.373.388.43.625l.006.04a10.3 10.3 0 0 0 .534-3.273c0-5.731-4.678-10.378-10.449-10.378M8.327 6.583a1.5 1.5 0 0 1 .713.174 1.487 1.487 0 0 1 .617 2.013c-.183.343-.762-.214-1.102-.094-.38.134-.532.914-.917.71a1.487 1.487 0 0 1 .69-2.803m7.486 0a1.487 1.487 0 0 1 .689 2.803c-.385.204-.536-.576-.916-.71-.34-.12-.92.437-1.103.094a1.487 1.487 0 0 1 .617-2.013 1.5 1.5 0 0 1 .713-.174m-10.68 1.55a.96.96 0 1 1 0 1.921.96.96 0 0 1 0-1.92m13.838 0a.96.96 0 1 1 0 1.92.96.96 0 0 1 0-1.92M8.489 11.458c.588.01 1.965 1.157 3.572 1.164 1.607-.007 2.984-1.155 3.572-1.164.196-.003.305.12.305.454 0 .886-.424 2.328-1.563 3.202-.22-.756-1.396-1.366-1.63-1.32q-.011.001-.02.006l-.044.026-.01.008-.03.024q-.018.017-.035.036l-.032.04a1 1 0 0 0-.058.09l-.014.025q-.049.088-.11.19a1 1 0 0 1-.083.116 1.2 1.2 0 0 1-.173.18q-.035.029-.075.058a1.3 1.3 0 0 1-.251-.243 1 1 0 0 1-.076-.107c-.124-.193-.177-.363-.337-.444-.034-.016-.104-.008-.2.022q-.094.03-.216.087-.06.028-.125.063l-.13.074q-.067.04-.136.086a3 3 0 0 0-.135.096 3 3 0 0 0-.26.219 2 2 0 0 0-.12.121 2 2 0 0 0-.106.128l-.002.002a2 2 0 0 0-.09.132l-.001.001a1.2 1.2 0 0 0-.105.212q-.013.036-.024.073c-1.139-.875-1.563-2.317-1.563-3.203 0-.334.109-.457.305-.454m.836 10.354c.824-1.19.766-2.082-.365-3.194-1.13-1.112-1.789-2.738-1.789-2.738s-.246-.945-.806-.858-.97 1.499.202 2.362c1.173.864-.233 1.45-.685.64-.45-.812-1.683-2.896-2.322-3.295s-1.089-.175-.938.647 2.822 2.813 2.562 3.244-1.176-.506-1.176-.506-2.866-2.567-3.49-1.898.473 1.23 2.037 2.16c1.564.932 1.686 1.178 1.464 1.53s-3.675-2.511-4-1.297c-.323 1.214 3.524 1.567 3.287 2.405-.238.839-2.71-1.587-3.216-.642-.506.946 3.49 2.056 3.522 2.064 1.29.33 4.568 1.028 5.713-.624m5.349 0c-.824-1.19-.766-2.082.365-3.194 1.13-1.112 1.789-2.738 1.789-2.738s.246-.945.806-.858.97 1.499-.202 2.362c-1.173.864.233 1.45.685.64.451-.812 1.683-2.896 2.322-3.295s1.089-.175.938.647-2.822 2.813-2.562 3.244 1.176-.506 1.176-.506 2.866-2.567 3.49-1.898-.473 1.23-2.037 2.16c-1.564.932-1.686 1.178-1.464 1.53s3.675-2.511 4-1.297c.323 1.214-3.524 1.567-3.287 2.405.238.839 2.71-1.587 3.216-.642.506.946-3.49 2.056-3.522 2.064-1.29.33-4.568 1.028-5.713-.624", None),
+    "KAGGLE": ("M304.2 501.5L158.4 320.3 298.2 185c2.6-2.7 1.7-10.5-5.3-10.5h-69.2c-3.5 0-7 1.8-10.5 5.3L80.9 313.5V7.5q0-7.5-7.5-7.5H21.5Q14 0 14 7.5v497q0 7.5 7.5 7.5h51.9q7.5 0 7.5-7.5v-109l30.8-29.3 110.5 140.6c3 3.5 6.5 5.3 10.5 5.3h66.9q5.25 0 6-3z", (0, 0, 320, 512)),
+    "HACKERRANK": ("M0 0v24h24V0zm9.95 8.002h1.805c.061 0 .111.05.111.111v7.767c0 .061-.05.111-.11.111H9.95c-.061 0-.111-.05-.111-.11v-2.87H7.894v2.87c0 .06-.05.11-.11.11H5.976a.11.11 0 01-.11-.11V8.112c0-.06.05-.11.11-.11h1.806c.061 0 .11.05.11.11v2.869H9.84v-2.87c0-.06.05-.11.11-.11zm2.999 0h5.778c.061 0 .111.05.111.11v7.767a.11.11 0 01-.11.112h-5.78a.11.11 0 01-.11-.11V8.111c0-.06.05-.11.11-.11z", None),
+    "LEETCODE": ("M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z", None),
+    "SPOTIFY": ("M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z", None),
+}
+
+
 
 
 # ================================================================ TOOLBOX
@@ -453,67 +656,6 @@ def toolbox(pal):
     return b
 
 
-# ================================================================ LOGOS
-# 24x24 path data, inline because the block renders as an <img> on GitHub and fetches nothing.
-# source: Simple Icons (CC0 path data), simple-icons/simple-icons@bdb4f106 icons/<slug>.svg,
-# except LinkedIn, which current Simple Icons no longer ships: that path is from tag v13.0.0.
-# brand marks: inline path data, because this block renders as an <img> on GitHub and fetches
-# nothing. Simple Icons (CC0), simple-icons/simple-icons@bdb4f106 icons/<slug>.svg, except:
-#   LINKEDIN - current Simple Icons no longer ships it; path from tag v13.0.0.
-#   KAGGLE   - Simple Icons only has the wordmark, illegible at this size; the K mark is
-#              Font Awesome Free 6.7.2 (CC BY 4.0, fontawesome.com/license/free).
-LOGOS = {
-    "GITHUB": ("M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12", None),
-    "LINKEDIN": ("M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z", None),
-    "EMAIL": ("M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z", None),
-    "X": ("M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z", None),
-    "HUGGING FACE": ("M12.025 1.13c-5.77 0-10.449 4.647-10.449 10.378 0 1.112.178 2.181.503 3.185.064-.222.203-.444.416-.577a.96.96 0 0 1 .524-.15c.293 0 .584.124.84.284.278.173.48.408.71.694.226.282.458.611.684.951v-.014c.017-.324.106-.622.264-.874s.403-.487.762-.543c.3-.047.596.06.787.203s.31.313.4.467c.15.257.212.468.233.542.01.026.653 1.552 1.657 2.54.616.605 1.01 1.223 1.082 1.912.055.537-.096 1.059-.38 1.572.637.121 1.294.187 1.967.187.657 0 1.298-.063 1.921-.178-.287-.517-.44-1.041-.384-1.581.07-.69.465-1.307 1.081-1.913 1.004-.987 1.647-2.513 1.657-2.539.021-.074.083-.285.233-.542.09-.154.208-.323.4-.467a1.08 1.08 0 0 1 .787-.203c.359.056.604.29.762.543s.247.55.265.874v.015c.225-.34.457-.67.683-.952.23-.286.432-.52.71-.694.257-.16.547-.284.84-.285a.97.97 0 0 1 .524.151c.228.143.373.388.43.625l.006.04a10.3 10.3 0 0 0 .534-3.273c0-5.731-4.678-10.378-10.449-10.378M8.327 6.583a1.5 1.5 0 0 1 .713.174 1.487 1.487 0 0 1 .617 2.013c-.183.343-.762-.214-1.102-.094-.38.134-.532.914-.917.71a1.487 1.487 0 0 1 .69-2.803m7.486 0a1.487 1.487 0 0 1 .689 2.803c-.385.204-.536-.576-.916-.71-.34-.12-.92.437-1.103.094a1.487 1.487 0 0 1 .617-2.013 1.5 1.5 0 0 1 .713-.174m-10.68 1.55a.96.96 0 1 1 0 1.921.96.96 0 0 1 0-1.92m13.838 0a.96.96 0 1 1 0 1.92.96.96 0 0 1 0-1.92M8.489 11.458c.588.01 1.965 1.157 3.572 1.164 1.607-.007 2.984-1.155 3.572-1.164.196-.003.305.12.305.454 0 .886-.424 2.328-1.563 3.202-.22-.756-1.396-1.366-1.63-1.32q-.011.001-.02.006l-.044.026-.01.008-.03.024q-.018.017-.035.036l-.032.04a1 1 0 0 0-.058.09l-.014.025q-.049.088-.11.19a1 1 0 0 1-.083.116 1.2 1.2 0 0 1-.173.18q-.035.029-.075.058a1.3 1.3 0 0 1-.251-.243 1 1 0 0 1-.076-.107c-.124-.193-.177-.363-.337-.444-.034-.016-.104-.008-.2.022q-.094.03-.216.087-.06.028-.125.063l-.13.074q-.067.04-.136.086a3 3 0 0 0-.135.096 3 3 0 0 0-.26.219 2 2 0 0 0-.12.121 2 2 0 0 0-.106.128l-.002.002a2 2 0 0 0-.09.132l-.001.001a1.2 1.2 0 0 0-.105.212q-.013.036-.024.073c-1.139-.875-1.563-2.317-1.563-3.203 0-.334.109-.457.305-.454m.836 10.354c.824-1.19.766-2.082-.365-3.194-1.13-1.112-1.789-2.738-1.789-2.738s-.246-.945-.806-.858-.97 1.499.202 2.362c1.173.864-.233 1.45-.685.64-.45-.812-1.683-2.896-2.322-3.295s-1.089-.175-.938.647 2.822 2.813 2.562 3.244-1.176-.506-1.176-.506-2.866-2.567-3.49-1.898.473 1.23 2.037 2.16c1.564.932 1.686 1.178 1.464 1.53s-3.675-2.511-4-1.297c-.323 1.214 3.524 1.567 3.287 2.405-.238.839-2.71-1.587-3.216-.642-.506.946 3.49 2.056 3.522 2.064 1.29.33 4.568 1.028 5.713-.624m5.349 0c-.824-1.19-.766-2.082.365-3.194 1.13-1.112 1.789-2.738 1.789-2.738s.246-.945.806-.858.97 1.499-.202 2.362c-1.173.864.233 1.45.685.64.451-.812 1.683-2.896 2.322-3.295s1.089-.175.938.647-2.822 2.813-2.562 3.244 1.176-.506 1.176-.506 2.866-2.567 3.49-1.898-.473 1.23-2.037 2.16c-1.564.932-1.686 1.178-1.464 1.53s3.675-2.511 4-1.297c.323 1.214-3.524 1.567-3.287 2.405.238.839 2.71-1.587 3.216-.642.506.946-3.49 2.056-3.522 2.064-1.29.33-4.568 1.028-5.713-.624", None),
-    "KAGGLE": ("M304.2 501.5L158.4 320.3 298.2 185c2.6-2.7 1.7-10.5-5.3-10.5h-69.2c-3.5 0-7 1.8-10.5 5.3L80.9 313.5V7.5q0-7.5-7.5-7.5H21.5Q14 0 14 7.5v497q0 7.5 7.5 7.5h51.9q7.5 0 7.5-7.5v-109l30.8-29.3 110.5 140.6c3 3.5 6.5 5.3 10.5 5.3h66.9q5.25 0 6-3z", (0, 0, 320, 512)),
-    "HACKERRANK": ("M0 0v24h24V0zm9.95 8.002h1.805c.061 0 .111.05.111.111v7.767c0 .061-.05.111-.11.111H9.95c-.061 0-.111-.05-.111-.11v-2.87H7.894v2.87c0 .06-.05.11-.11.11H5.976a.11.11 0 01-.11-.11V8.112c0-.06.05-.11.11-.11h1.806c.061 0 .11.05.11.11v2.869H9.84v-2.87c0-.06.05-.11.11-.11zm2.999 0h5.778c.061 0 .111.05.111.11v7.767a.11.11 0 01-.11.112h-5.78a.11.11 0 01-.11-.11V8.111c0-.06.05-.11.11-.11z", None),
-    "LEETCODE": ("M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z", None),
-    "SPOTIFY": ("M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z", None),
-}
-
-
-# ================================================================ CONNECT
-LINKS = [
-    ("GITHUB", "elsayedelmandoh", "Repositories and the daily commits"),
-    ("LINKEDIN", "elsayed-elmandoh", "The full professional record"),
-    ("EMAIL", "elsayedelmandoh7@gmail.com", "The fastest way to reach him"),
-    ("X", "aangparker", "Notes on what he is building"),
-    ("HUGGING FACE", "elsayedelmandoh", "Spaces and live demos"),
-    ("KAGGLE", "elsayedelmandoh", "Datasets and notebooks"),
-    ("HACKERRANK", "elsayedelmandoh7", "Problem solving"),
-    ("LEETCODE", "elsayedelmandoh7", "Problem solving"),
-    ("SPOTIFY", "elsayedelmandoh", "What plays while he works"),
-]
-
-
-MARK = 18          # brand mark, sitting level with the eyebrow label
-
-
-def connect(pal):
-    cols = 3
-    cw = (CARD_W - 2 * 11) / cols
-    ch = 96
-    rows = (len(LINKS) + cols - 1) // cols
-    height = PAD + rows * ch + (rows - 1) * 11 + PAD
-    b = Block(height, "Nine ways to reach Elsayed: GitHub, LinkedIn, email, X, Hugging Face, Kaggle, "
-                      "HackerRank, LeetCode and Spotify.", pal)
-    for i, (label, handle, note) in enumerate(LINKS):
-        r, c = divmod(i, cols)
-        x = PAD + c * (cw + 11)
-        y = PAD + r * (ch + 11)
-        b.rect(x, y, cw, ch, pal["card"], 14, pal["stroke"])
-        b.eyebrow(x + 16, y + 24, label)
-        if label in LOGOS:
-            d, vb = LOGOS[label]
-            b.mark(x + cw - 16 - MARK, y + 12, d, MARK, pal["gold"], vb)
-        hs = 13 if tw(handle, "Fraunces", 13, 600) <= cw - 32 else 11
-        b.text(x + 16, y + 50, handle, "Fraunces", hs, pal["ink"], 600, -0.2, maxw=cw - 32)
-        b.text(x + 16, y + 72, note, "IBM Plex Sans", 10.5, pal["body"], maxw=cw - 32)
-    return b
-
 
 # ================================================================ FOOTER
 def footer(pal):
@@ -530,12 +672,20 @@ def footer(pal):
     return b
 
 
+
+# ================================================================ MAIN
 def main():
     for suffix, pal in (("dark", DARK), ("light", LIGHT)):
-        save(f"readme-projects-{suffix}.svg", projects(pal))
-        save(f"readme-opensource-{suffix}.svg", opensource(pal))
+        for i, p in enumerate(PROJECTS):
+            save_piece(f"card-{p[1]}-{suffix}.svg", project_card(pal, i, p))
+        for repo, pr, date, desc in PRS:
+            save_piece(f"pr-{slugify(repo)}-{pr.lstrip('#')}-{suffix}.svg",
+                       pr_row(pal, repo, pr, date, desc))
+        for label, _handle, _note, _url in LINKS:
+            save_piece(f"badge-{slugify(label)}-{suffix}.svg", account_badge(pal, label))
+        for slug, label, _url in CHIPS + MORE_CHIPS:
+            save_piece(f"chip-{slug}-{suffix}.svg", chip(pal, label))
         save(f"readme-toolbox-{suffix}.svg", toolbox(pal))
-        save(f"readme-connect-{suffix}.svg", connect(pal))
         save(f"readme-footer-{suffix}.svg", footer(pal))
     print("blocks written")
 
