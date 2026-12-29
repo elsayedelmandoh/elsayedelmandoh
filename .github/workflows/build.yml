@@ -23,6 +23,9 @@ jobs:
         env:
           ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
         run: pip install -r requirements.txt && python today.py
+      - name: Follow the ledger
+        if: env.HAS_TOKEN == 'true'
+        run: python3 tools/sync_numbers.py --write
       # NOTE: this snake step could not be tested offline; verify on the first workflow run.
       - name: Generate snake
         uses: Platane/snk/svg-only@v3
@@ -36,7 +39,7 @@ jobs:
       - name: Commit changes
         if: env.HAS_TOKEN == 'true'
         run: |
-          git add dark_mode.svg light_mode.svg assets/generated
+          git add dark_mode.svg light_mode.svg assets/generated repos/README.md assets/readme-hero-light.svg assets/readme-hero-dark.svg
           if git diff --cached --quiet; then
             echo "no changes"; exit 0
           fi

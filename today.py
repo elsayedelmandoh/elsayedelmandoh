@@ -336,9 +336,24 @@ def repo_index():
 HERO_URL = ("https://raw.githubusercontent.com/elsayedelmandoh/"
             "elsayedelmandoh.github.io/main/index.html")
 
+LEDGER_URL = ("https://raw.githubusercontent.com/elsayedelmandoh/"
+              "elsayedelmandoh.github.io/main/data/ledger.json")
+
 
 def problems_solved(fallback=None):
-    """The problems-solved figure the site hero shows, so the card cannot drift from it."""
+    """The problems-solved figure the published ledger carries, so the card cannot drift from it.
+
+    The site repo reads the three platforms and publishes data/ledger.json once a
+    day; this reads that file first, and only falls back to the hero strip when the
+    ledger is unreachable.
+    """
+    try:
+        led = _req("GET", LEDGER_URL).json()
+        total = (led.get("problems") or {}).get("total")
+        if total:
+            return int(total)
+    except Exception:
+        pass
     try:
         html = _req("GET", HERO_URL).text
     except Exception:
