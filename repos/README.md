@@ -4,7 +4,7 @@ Newest first, in every section: every table and list in this file runs from the 
 
 Every repository on this account that is not a fork: 108 in total, 102 public and 6 private, grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. The eight forks on the account are not rows here and are not counted. One row, minimal-lm, links a private repository in the MinimalLM organisation; it carries the badge `private organisation` and is outside the repository count, so the tables hold 124 rows: 108 repositories, 11 pull requests, 4 open-source todos and that one organisation repository.
 
-Every row carries a Type with five values: Project, Coursework, Fork, Profile or Idea. Notes and learning rows are Coursework, client deliveries are Project, forks and open pull requests are Fork, and merged pull requests are Project. By Type: 97 Project, 14 Coursework, 9 Fork, 3 Idea and 1 Profile. The hero figure of 97 projects is the 91 repository rows typed Project plus the 6 merged pull requests.
+Every row carries a Type with five values: Project, Coursework, Fork, Profile or Idea. Notes and learning rows are Coursework, client deliveries are Project, forks and open pull requests are Fork, and merged pull requests are Project. By Type: 98 Project, 14 Coursework, 9 Fork, 2 Idea and 1 Profile. The hero figure of 98 projects is the 92 repository rows typed Project plus the 6 merged pull requests.
 
 ## Contents
 
@@ -20,14 +20,14 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
   - [Master's deliverables · 17](#masters-deliverables-17-projects)
   - [Bachelor's deliverables · 19](#bachelors-deliverables-19-projects)
 - [Certificates · 10](#certificates-10-coursework)
-- [Awards · 14](#awards-13-projects--1-idea)
+- [Awards · 14](#awards-14-projects)
 - [Contact · 4](#contact-1-project--2-ideas--1-profile)
 
 ## The Engineer (1 coursework)
 
 **Numbers on the site.** Every figure in the hero strip, with the line it is counted from:
 
-- **97 projects** = the 91 repository rows typed Project in this file plus the 6 rows under [Open-source contributions, merged](#open-source-contributions-merged-6-projects). That is every Project row here, and it is not the 108 repositories.
+- **98 projects** = the 92 repository rows typed Project in this file plus the 6 rows under [Open-source contributions, merged](#open-source-contributions-merged-6-projects). That is every Project row here, and it is not the 108 repositories.
 - **230 students taught AI** = 200 at IMSSG as Head of AI, 2024-2025, plus 30 at Huawei ICT Academy, Dec 2022 - Feb 2023; both numbers sit on that line of the strip.
 - **277 problems solved** = 123 on [LeetCode](https://leetcode.com/u/elsayedelmandoh7/) plus 108 on [HackerRank](https://www.hackerrank.com/profile/elsayedelmandoh7) plus 46 on [Deep-ML](https://github.com/elsayedelmandoh/deep-ml).
 - **52 certificates** = the 52 certificate rows in Plate 06 of index.html: 52 entries and 56 image files, because a few certificates run to more than one page.
@@ -133,7 +133,7 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 
 | Repo | Type | Description |
 | --- | --- | --- |
-| **[small-business-whatsapp-bot](https://github.com/elsayedelmandoh/small-business-whatsapp-bot)** `private` | Project | Arabic WhatsApp bot for small businesses — an education centre, a beauty centre, a gym and a clinic on one config-driven engine, with a browser demo. |
+| **[small-business-whatsapp-bot](https://github.com/elsayedelmandoh/small-business-whatsapp-bot)** `private` | Project | Arabic WhatsApp bot for small businesses: an education centre, a beauty centre, a gym and a clinic on one config-driven engine, with a browser demo. |
 | **[service-provider-assistant](https://github.com/elsayedelmandoh/service-provider-assistant)** | Project | Arabic WhatsApp assistant for service providers who visit clients at home: bookings, voice notes and a real calendar. Pilot. |
 | **[lord-fit](https://github.com/elsayedelmandoh/lord-fit)** | Project | lord.fit, a subscription coaching platform for fitness trainers with three levels (platform owner, coach, client): workout plans, nutrition programs, a video library and subscription management, each coach's workspace isolated. No signup and no server. |
 | **[storefront-concierge](https://github.com/elsayedelmandoh/storefront-concierge)** | Project | Arabic product-enquiry assistant for an online beauty store: answers from the shop's own catalog and policies, shows the source under every reply, and abstains instead of guessing. Ships twice: PyTorch with multilingual-e5-small on Gradio, and the same retrieval in the browser through Pyodide. |
@@ -203,7 +203,7 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 | **[explority-data-analysis](https://github.com/elsayedelmandoh/explority-data-analysis)** | Coursework | Exploratory data analysis notebooks: techniques for finding structure in a dataset. |
 | **[python](https://github.com/elsayedelmandoh/python)** | Coursework | Python scripts and examples, from beginner exercises upward. |
 
-## Awards (13 projects & 1 idea)
+## Awards (14 projects)
 
 | Repo | Type | Description |
 | --- | --- | --- |
@@ -216,7 +216,7 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 | **[spaceeye-geoai](https://github.com/elsayedelmandoh/spaceeye-geoai)** | Project | Ranks 12 coded R7 compounds for an inspection committee from free satellite data, with a Streamlit dashboard and a hybrid RAG chatbot. |
 | **[ammit-agent-sentinel](https://github.com/elsayedelmandoh/ammit-agent-sentinel)** | Project | The written design of an ITC 2026 entry, plus the sentinel protocol built and measured: 5 of 5 injections caught at the first reasoning step, 3 killed automatically, 0 of the 5 clean documents flagged. |
 | **[egyptian-dialect-asr](https://github.com/elsayedelmandoh/egyptian-dialect-asr)** | Project | Entry abstract for the 8th Military Technical College competition (AIC-2) on Arabic speech recognition for the Egyptian dialect in noisy, overlapping audio. The abstract and the competition's own forms are kept, beside a separate implementation: Whisper tiny adapted on the MGB-3 Egyptian Arabic mirror, scored on clean, noise and overlap conditions. |
-| **[smart-farming](https://github.com/elsayedelmandoh/smart-farming)** | Idea | ADC 2023 entry (project 359): zero-pesticide farming with free electricity. The repository holds the 2023 entry's proposal and README; the implementation is being built. |
+| **[smart-farming](https://github.com/elsayedelmandoh/smart-farming)** | Project | ADC 2023 entry (project 359) built out as software that runs: saliency proposals feed a nine-class insect classifier on a frozen ResNet-18 embedding, 0.678 held-out accuracy and 0.661 macro-F1 with a 0.926 pest-versus-non-target AUC, then camera-to-head geometry for the laser angles, 2.82 mm rms aim error at 0.62 m. The threshold sweep, the Gradio app and the demo video report where it fails at field scale. |
 | **[detect-terrorists](https://github.com/elsayedelmandoh/detect-terrorists)** | Project | YOLOv8x model that separates civilians from armed individuals and detects weapons. Air Defense College competition. |
 | **[military-news-sentiment](https://github.com/elsayedelmandoh/military-news-sentiment)** | Project | The ITC 2023 proposal, plus a pipeline over public news: 126 headlines sorted into politics-only and military, scored with VADER, with a hand-labelled precision and recall check. |
 | **[arabic-summarization-mt5](https://github.com/elsayedelmandoh/arabic-summarization-mt5)** | Project | Fine-tuned mT5-base for Arabic abstractive summarization, run from the command line on a CPU with no GPU and no API key: a paragraph in, a short summary out, scored with ROUGE on the competition validation set (R-1 0.10, R-2 0.02, R-L 0.08). |
