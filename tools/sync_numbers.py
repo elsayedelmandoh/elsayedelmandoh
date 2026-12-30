@@ -106,7 +106,8 @@ def rewrite_hero(svg, problems, warn):
     if len(old) != len(new):
         warn(f"hero svg: {old} -> {new} changes the pill width, needs a rebuild of the block")
         return out
-    return out.replace(m.group(0), m.group(1) + new + m.group(3), 1)
+    out = out.replace(m.group(0), m.group(1) + new + m.group(3), 1)
+    return re.sub(r"\d+ problems solved", f"{new} problems solved", out)
 
 
 def main():
