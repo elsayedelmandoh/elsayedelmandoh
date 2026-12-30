@@ -14,8 +14,8 @@
 <text x="22.0" y="86.0" font-family="IBM Plex Sans" font-size="12" fill="#3B4A46">An Arabic negation exception, so "contains no pork" and</text>
 <text x="22.0" y="102.0" font-family="IBM Plex Sans" font-size="12" fill="#3B4A46">"alcohol-free" stop raising alarms. Credited in the project's README</text>
 <text x="22.0" y="118.0" font-family="IBM Plex Sans" font-size="12" fill="#3B4A46">and changelog.</text>
-<rect x="22.0" y="141.0" width="2.0" height="38.0" rx="0" fill="#8A6618"/>
-<text x="34.0" y="151.0" font-family="IBM Plex Mono" font-size="8.5" font-weight="500" fill="#8A6618" letter-spacing="1.8">PULL REQUEST</text>
+<rect x="22.0" y="141.0" width="2.0" height="38.0" rx="0" fill="#0A6B0A"/>
+<text x="34.0" y="151.0" font-family="IBM Plex Mono" font-size="8.5" font-weight="500" fill="#0A6B0A" letter-spacing="1.8">PULL REQUEST</text>
 <text x="34.0" y="169.0" font-family="IBM Plex Mono" font-size="11" font-weight="500" fill="#16211F" letter-spacing="0.6">#64 · 13 DEC 2026</text>
-<text x="22.0" y="203.0" font-family="IBM Plex Mono" font-size="9" font-weight="500" fill="#7A5A12" letter-spacing="0.2">github.com/sTUNTOW/openhalal/pull/64</text>
+<text x="22.0" y="203.0" font-family="IBM Plex Mono" font-size="9" font-weight="500" fill="#0A6B0A" letter-spacing="0.2">github.com/sTUNTOW/openhalal/pull/64</text>
 </svg>

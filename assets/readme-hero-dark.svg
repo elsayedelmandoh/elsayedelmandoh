@@ -18,19 +18,19 @@
 <text x="764.2" y="47.0" font-family="IBM Plex Mono" font-size="10" fill="#F4EFE4" letter-spacing="1.2">LET’S TALK</text>
 <text x="34.0" y="112.0" font-family="IBM Plex Mono" font-size="10.5" fill="#9A9282" letter-spacing="3.1">HEY THERE, I’M</text>
 <text x="34.0" y="172.0" font-family="Fraunces" font-size="60" fill="#F4EFE4" letter-spacing="-1.2">ELSAYED ELMANDOH</text>
-<text x="34.0" y="202.0" font-family="IBM Plex Mono" font-size="11" fill="#D2A75A" letter-spacing="2.2">AI ENGINEER · NLP · LLM · RAG · AGENTIC AI</text>
-<text x="34.0" y="236.0" font-family="IBM Plex Mono" font-size="15" fill="#D2A75A" letter-spacing="0.0">&gt;</text>
+<text x="34.0" y="202.0" font-family="IBM Plex Mono" font-size="11" fill="#00FF00" letter-spacing="2.2">AI ENGINEER · NLP · LLM · RAG · AGENTIC AI</text>
+<text x="34.0" y="236.0" font-family="IBM Plex Mono" font-size="15" fill="#00FF00" letter-spacing="0.0">&gt;</text>
 <text x="52.0" y="236.0" font-family="IBM Plex Sans" font-size="16.5" fill="#F4EFE4" letter-spacing="0.0">Machine learning and NLP systems that ship in production.</text>
 <rect x="34.0" y="262.0" width="118.2" height="42.0" rx="21" fill="#0B0B12" stroke="rgba(244,239,228,0.28)" stroke-width="1"/>
-<text x="48.0" y="289.0" font-family="Fraunces" font-size="18" fill="#D2A75A" letter-spacing="0.0">2</text>
+<text x="48.0" y="289.0" font-family="Fraunces" font-size="18" fill="#00FF00" letter-spacing="0.0">2</text>
 <text x="66.1" y="288.0" font-family="IBM Plex Sans" font-size="11.5" fill="#CFC7B6" letter-spacing="0.0">years building</text>
 <rect x="161.2" y="262.0" width="124.6" height="42.0" rx="21" fill="#0B0B12" stroke="rgba(244,239,228,0.28)" stroke-width="1"/>
-<text x="175.2" y="289.0" font-family="Fraunces" font-size="18" fill="#D2A75A" letter-spacing="0.0">116</text>
+<text x="175.2" y="289.0" font-family="Fraunces" font-size="18" fill="#00FF00" letter-spacing="0.0">116</text>
 <text x="210.2" y="288.0" font-family="IBM Plex Sans" font-size="11.5" fill="#CFC7B6" letter-spacing="0.0">repositories</text>
 <rect x="294.8" y="262.0" width="153.5" height="42.0" rx="21" fill="#0B0B12" stroke="rgba(244,239,228,0.28)" stroke-width="1"/>
-<text x="308.8" y="289.0" font-family="Fraunces" font-size="18" fill="#D2A75A" letter-spacing="0.0">283</text>
+<text x="308.8" y="289.0" font-family="Fraunces" font-size="18" fill="#00FF00" letter-spacing="0.0">283</text>
 <text x="348.7" y="288.0" font-family="IBM Plex Sans" font-size="11.5" fill="#CFC7B6" letter-spacing="0.0">problems solved</text>
 <rect x="457.3" y="262.0" width="149.8" height="42.0" rx="21" fill="#0B0B12" stroke="rgba(244,239,228,0.28)" stroke-width="1"/>
-<text x="471.3" y="289.0" font-family="Fraunces" font-size="18" fill="#D2A75A" letter-spacing="0.0">230</text>
+<text x="471.3" y="289.0" font-family="Fraunces" font-size="18" fill="#00FF00" letter-spacing="0.0">230</text>
 <text x="511.7" y="288.0" font-family="IBM Plex Sans" font-size="11.5" fill="#CFC7B6" letter-spacing="0.0">students taught</text>
 </svg>

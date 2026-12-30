@@ -1,7 +1,7 @@
 """writes the designed readme section blocks into assets/ (stdlib + PIL for measuring only).
 
 one block per section, 880 wide, dark and light variants, same tokens as
-readme-hero / readme-about / readme-projects: Fraunces + IBM Plex, gold #D2A75A,
+readme-hero / readme-about / readme-projects: Fraunces + IBM Plex, green #00FF00 (dark) / #0A6B0A (light),
 card borders rgba(244,239,228,.12), rx 22 frame, rx 14 cards.
 
 the fonts are the exact @font-face blobs already embedded in readme-hero-dark.svg,
@@ -78,13 +78,13 @@ def wrap(t, fam, size, maxw, weight=400, ls=0.0):
 # ---------------------------------------------------------------- palettes
 DARK = dict(
     page="#0E0D0A", card="#15130E", stroke="rgba(244,239,228,0.12)",
-    ink="#F4EFE4", muted="#9A9282", body="#CFC7B6", gold="#D2A75A",
-    link="#E4C185", chip="rgba(244,239,228,0.28)", hair="rgba(244,239,228,0.10)",
+    ink="#F4EFE4", muted="#9A9282", body="#CFC7B6", gold="#00FF00",
+    link="#00FF00", chip="rgba(244,239,228,0.28)", hair="rgba(244,239,228,0.10)",
 )
 LIGHT = dict(
     page="#F7F2E6", card="#FCF9F1", stroke="rgba(22,33,31,0.16)",
-    ink="#16211F", muted="#6C7A75", body="#3B4A46", gold="#8A6618",
-    link="#7A5A12", chip="rgba(22,33,31,0.28)", hair="rgba(22,33,31,0.12)",
+    ink="#16211F", muted="#6C7A75", body="#3B4A46", gold="#0A6B0A",
+    link="#0A6B0A", chip="rgba(22,33,31,0.28)", hair="rgba(22,33,31,0.12)",
 )
 
 

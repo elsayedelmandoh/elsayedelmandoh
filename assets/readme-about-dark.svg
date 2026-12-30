@@ -11,31 +11,31 @@
 <rect x="0.5" y="0.5" width="879.0" height="472.5" rx="22" fill="#0E0D0A" stroke="rgba(244,239,228,0.12)" stroke-width="1"/>
 <rect x="24.0" y="24.0" width="270.0" height="188.5" rx="14" fill="#15130E" stroke="rgba(244,239,228,0.12)" stroke-width="1"/>
 <text x="278.0" y="50.0" font-family="IBM Plex Mono" font-size="10" fill="#9A9282" letter-spacing="1.4" text-anchor="end">01</text>
-<rect x="40.0" y="42.0" width="34.0" height="2.0" rx="0" fill="#D2A75A" stroke="none" stroke-width="1"/>
-<text x="40.0" y="86.0" font-family="IBM Plex Mono" font-size="9" fill="#D2A75A" letter-spacing="2.0">CURRENTLY BUILDING</text>
+<rect x="40.0" y="42.0" width="34.0" height="2.0" rx="0" fill="#00FF00" stroke="none" stroke-width="1"/>
+<text x="40.0" y="86.0" font-family="IBM Plex Mono" font-size="9" fill="#00FF00" letter-spacing="2.0">CURRENTLY BUILDING</text>
 <text x="40.0" y="116.0" font-family="Fraunces" font-size="19" fill="#F4EFE4" letter-spacing="-0.2">RAG &amp; agents</text>
 <text x="40.0" y="143.0" font-family="IBM Plex Sans" font-size="12" fill="#CFC7B6" letter-spacing="0.0">Hybrid retrieval and agent loops over</text>
 <text x="40.0" y="159.5" font-family="IBM Plex Sans" font-size="12" fill="#CFC7B6" letter-spacing="0.0">private documents, and Arabic WhatsApp</text>
 <text x="40.0" y="176.0" font-family="IBM Plex Sans" font-size="12" fill="#CFC7B6" letter-spacing="0.0">bots for small businesses.</text>
 <rect x="305.0" y="24.0" width="270.0" height="188.5" rx="14" fill="#15130E" stroke="rgba(244,239,228,0.12)" stroke-width="1"/>
 <text x="559.0" y="50.0" font-family="IBM Plex Mono" font-size="10" fill="#9A9282" letter-spacing="1.4" text-anchor="end">02</text>
-<rect x="321.0" y="42.0" width="34.0" height="2.0" rx="0" fill="#D2A75A" stroke="none" stroke-width="1"/>
-<text x="321.0" y="86.0" font-family="IBM Plex Mono" font-size="9" fill="#D2A75A" letter-spacing="2.0">EDUCATION</text>
+<rect x="321.0" y="42.0" width="34.0" height="2.0" rx="0" fill="#00FF00" stroke="none" stroke-width="1"/>
+<text x="321.0" y="86.0" font-family="IBM Plex Mono" font-size="9" fill="#00FF00" letter-spacing="2.0">EDUCATION</text>
 <text x="321.0" y="112.0" font-family="Fraunces" font-size="19" fill="#F4EFE4" letter-spacing="-0.2">M.Sc. · Queen’s</text>
 <text x="321.0" y="132.0" font-family="Fraunces" font-size="19" fill="#F4EFE4" letter-spacing="-0.2">University, Canada</text>
 <text x="321.0" y="158.0" font-family="IBM Plex Sans" font-size="12" fill="#CFC7B6" letter-spacing="0.0">AI &amp; Data Science, Dec 2026. CGPA 4.03 /</text>
 <text x="321.0" y="174.5" font-family="IBM Plex Sans" font-size="12" fill="#CFC7B6" letter-spacing="0.0">4.30, Excellent with Honors.</text>
 <rect x="586.0" y="24.0" width="270.0" height="188.5" rx="14" fill="#15130E" stroke="rgba(244,239,228,0.12)" stroke-width="1"/>
 <text x="840.0" y="50.0" font-family="IBM Plex Mono" font-size="10" fill="#9A9282" letter-spacing="1.4" text-anchor="end">03</text>
-<rect x="602.0" y="42.0" width="34.0" height="2.0" rx="0" fill="#D2A75A" stroke="none" stroke-width="1"/>
-<text x="602.0" y="86.0" font-family="IBM Plex Mono" font-size="9" fill="#D2A75A" letter-spacing="2.0">RESEARCH</text>
+<rect x="602.0" y="42.0" width="34.0" height="2.0" rx="0" fill="#00FF00" stroke="none" stroke-width="1"/>
+<text x="602.0" y="86.0" font-family="IBM Plex Mono" font-size="9" fill="#00FF00" letter-spacing="2.0">RESEARCH</text>
 <text x="602.0" y="116.0" font-family="Fraunces" font-size="19" fill="#F4EFE4" letter-spacing="-0.2">MinimalLM</text>
 <text x="602.0" y="143.0" font-family="IBM Plex Sans" font-size="12" fill="#CFC7B6" letter-spacing="0.0">A training-free decoder that cuts output</text>
 <text x="602.0" y="159.5" font-family="IBM Plex Sans" font-size="12" fill="#CFC7B6" letter-spacing="0.0">tokens and holds quality. Thesis, Dec 2026.</text>
 <rect x="24.0" y="223.5" width="270.0" height="226.0" rx="14" fill="#15130E" stroke="rgba(244,239,228,0.12)" stroke-width="1"/>
 <text x="278.0" y="249.5" font-family="IBM Plex Mono" font-size="10" fill="#9A9282" letter-spacing="1.4" text-anchor="end">04</text>
-<rect x="40.0" y="241.5" width="34.0" height="2.0" rx="0" fill="#D2A75A" stroke="none" stroke-width="1"/>
-<text x="40.0" y="285.5" font-family="IBM Plex Mono" font-size="9" fill="#D2A75A" letter-spacing="2.0">BUILT</text>
+<rect x="40.0" y="241.5" width="34.0" height="2.0" rx="0" fill="#00FF00" stroke="none" stroke-width="1"/>
+<text x="40.0" y="285.5" font-family="IBM Plex Mono" font-size="9" fill="#00FF00" letter-spacing="2.0">BUILT</text>
 <text x="40.0" y="315.5" font-family="Fraunces" font-size="19" fill="#F4EFE4" letter-spacing="-0.2">Arabic RAG and voice</text>
 <text x="40.0" y="336.5" font-family="Fraunces" font-size="19" fill="#F4EFE4" letter-spacing="-0.2">agents</text>
 <text x="40.0" y="363.5" font-family="IBM Plex Sans" font-size="12" fill="#CFC7B6" letter-spacing="0.0">Arabic retrieval with BM25, bge-m3 and a</text>
@@ -44,16 +44,16 @@
 <text x="40.0" y="413.0" font-family="IBM Plex Sans" font-size="12" fill="#CFC7B6" letter-spacing="0.0">to speech out.</text>
 <rect x="305.0" y="223.5" width="270.0" height="226.0" rx="14" fill="#15130E" stroke="rgba(244,239,228,0.12)" stroke-width="1"/>
 <text x="559.0" y="249.5" font-family="IBM Plex Mono" font-size="10" fill="#9A9282" letter-spacing="1.4" text-anchor="end">05</text>
-<rect x="321.0" y="241.5" width="34.0" height="2.0" rx="0" fill="#D2A75A" stroke="none" stroke-width="1"/>
-<text x="321.0" y="285.5" font-family="IBM Plex Mono" font-size="9" fill="#D2A75A" letter-spacing="2.0">OPEN SOURCE</text>
+<rect x="321.0" y="241.5" width="34.0" height="2.0" rx="0" fill="#00FF00" stroke="none" stroke-width="1"/>
+<text x="321.0" y="285.5" font-family="IBM Plex Mono" font-size="9" fill="#00FF00" letter-spacing="2.0">OPEN SOURCE</text>
 <text x="321.0" y="315.5" font-family="Fraunces" font-size="19" fill="#F4EFE4" letter-spacing="-0.2">6 merged PRs</text>
 <text x="321.0" y="342.5" font-family="IBM Plex Sans" font-size="12" fill="#CFC7B6" letter-spacing="0.0">Arabic NLP, halal screening and search</text>
 <text x="321.0" y="359.0" font-family="IBM Plex Sans" font-size="12" fill="#CFC7B6" letter-spacing="0.0">normalisation, all merged upstream in Dec</text>
 <text x="321.0" y="375.5" font-family="IBM Plex Sans" font-size="12" fill="#CFC7B6" letter-spacing="0.0">2026.</text>
 <rect x="586.0" y="223.5" width="270.0" height="226.0" rx="14" fill="#15130E" stroke="rgba(244,239,228,0.12)" stroke-width="1"/>
 <text x="840.0" y="249.5" font-family="IBM Plex Mono" font-size="10" fill="#9A9282" letter-spacing="1.4" text-anchor="end">06</text>
-<rect x="602.0" y="241.5" width="34.0" height="2.0" rx="0" fill="#D2A75A" stroke="none" stroke-width="1"/>
-<text x="602.0" y="285.5" font-family="IBM Plex Mono" font-size="9" fill="#D2A75A" letter-spacing="2.0">FREELANCE</text>
+<rect x="602.0" y="241.5" width="34.0" height="2.0" rx="0" fill="#00FF00" stroke="none" stroke-width="1"/>
+<text x="602.0" y="285.5" font-family="IBM Plex Mono" font-size="9" fill="#00FF00" letter-spacing="2.0">FREELANCE</text>
 <text x="602.0" y="315.5" font-family="Fraunces" font-size="19" fill="#F4EFE4" letter-spacing="-0.2">10 builds delivered</text>
 <text x="602.0" y="342.5" font-family="IBM Plex Sans" font-size="12" fill="#CFC7B6" letter-spacing="0.0">WhatsApp bots for small businesses, a</text>
 <text x="602.0" y="359.0" font-family="IBM Plex Sans" font-size="12" fill="#CFC7B6" letter-spacing="0.0">care-provider assistant, an Arabic store</text>

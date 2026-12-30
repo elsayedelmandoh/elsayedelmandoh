@@ -13,9 +13,9 @@
 <text x="22.0" y="62.0" font-family="Fraunces" font-size="18" font-weight="600" fill="#16211F" letter-spacing="-0.2">arabic-multidialect-tts</text>
 <text x="22.0" y="86.0" font-family="IBM Plex Sans" font-size="12" fill="#3B4A46">An Arabic text-to-speech benchmark across dialects: the same fixed</text>
 <text x="22.0" y="102.0" font-family="IBM Plex Sans" font-size="12" fill="#3B4A46">line set run through 30+ models over seven Arabic varieties.</text>
-<rect x="22.0" y="122.0" width="2.0" height="38.0" rx="0" fill="#8A6618"/>
-<text x="34.0" y="132.0" font-family="IBM Plex Mono" font-size="8.5" font-weight="500" fill="#8A6618" letter-spacing="1.8">RESULT</text>
+<rect x="22.0" y="122.0" width="2.0" height="38.0" rx="0" fill="#0A6B0A"/>
+<text x="34.0" y="132.0" font-family="IBM Plex Mono" font-size="8.5" font-weight="500" fill="#0A6B0A" letter-spacing="1.8">RESULT</text>
 <text x="34.0" y="150.0" font-family="IBM Plex Sans" font-size="12" fill="#16211F">30+ models, a fixed 84-line set over 7 Arabic varieties, per-dialect</text>
 <text x="34.0" y="165.0" font-family="IBM Plex Sans" font-size="12" fill="#16211F">CER, WER and RTF</text>
-<text x="22.0" y="194.0" font-family="IBM Plex Mono" font-size="9.5" font-weight="500" fill="#7A5A12" letter-spacing="0.2">github.com/elsayedelmandoh/arabic-multidialect-tts</text>
+<text x="22.0" y="194.0" font-family="IBM Plex Mono" font-size="9.5" font-weight="500" fill="#0A6B0A" letter-spacing="0.2">github.com/elsayedelmandoh/arabic-multidialect-tts</text>
 </svg>

@@ -14,9 +14,9 @@
 <text x="22.0" y="86.0" font-family="IBM Plex Sans" font-size="12" fill="#3B4A46">Bilingual Arabic retrieval: BM25 and bge-m3 fused with RRF, a</text>
 <text x="22.0" y="102.0" font-family="IBM Plex Sans" font-size="12" fill="#3B4A46">cross-encoder reranker and an abstention gate, then ALLaM-7B</text>
 <text x="22.0" y="118.0" font-family="IBM Plex Sans" font-size="12" fill="#3B4A46">answering with numbered citations.</text>
-<rect x="22.0" y="138.0" width="2.0" height="38.0" rx="0" fill="#8A6618"/>
-<text x="34.0" y="148.0" font-family="IBM Plex Mono" font-size="8.5" font-weight="500" fill="#8A6618" letter-spacing="1.8">RESULT</text>
+<rect x="22.0" y="138.0" width="2.0" height="38.0" rx="0" fill="#0A6B0A"/>
+<text x="34.0" y="148.0" font-family="IBM Plex Mono" font-size="8.5" font-weight="500" fill="#0A6B0A" letter-spacing="1.8">RESULT</text>
 <text x="34.0" y="166.0" font-family="IBM Plex Sans" font-size="12" fill="#16211F">Recall@5 0.875 with reranking against 0.844 for BM25 alone,</text>
 <text x="34.0" y="181.0" font-family="IBM Plex Sans" font-size="12" fill="#16211F">abstention 1.000 on unanswerable questions</text>
-<text x="22.0" y="210.0" font-family="IBM Plex Mono" font-size="9.5" font-weight="500" fill="#7A5A12" letter-spacing="0.2">github.com/elsayedelmandoh/arabic-hybrid-rag</text>
+<text x="22.0" y="210.0" font-family="IBM Plex Mono" font-size="9.5" font-weight="500" fill="#0A6B0A" letter-spacing="0.2">github.com/elsayedelmandoh/arabic-hybrid-rag</text>
 </svg>

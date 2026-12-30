@@ -13,8 +13,8 @@
 <text x="22.0" y="62.0" font-family="Fraunces" font-size="18" font-weight="600" fill="#16211F" letter-spacing="-0.2">shamy-arqam</text>
 <text x="22.0" y="86.0" font-family="IBM Plex Sans" font-size="12" fill="#3B4A46">find_digits() returns every digit in a string with its position and digit</text>
 <text x="22.0" y="102.0" font-family="IBM Plex Sans" font-size="12" fill="#3B4A46">system, and digit_style() is rebuilt on top of it.</text>
-<rect x="22.0" y="141.0" width="2.0" height="38.0" rx="0" fill="#8A6618"/>
-<text x="34.0" y="151.0" font-family="IBM Plex Mono" font-size="8.5" font-weight="500" fill="#8A6618" letter-spacing="1.8">PULL REQUEST</text>
+<rect x="22.0" y="141.0" width="2.0" height="38.0" rx="0" fill="#0A6B0A"/>
+<text x="34.0" y="151.0" font-family="IBM Plex Mono" font-size="8.5" font-weight="500" fill="#0A6B0A" letter-spacing="1.8">PULL REQUEST</text>
 <text x="34.0" y="169.0" font-family="IBM Plex Mono" font-size="11" font-weight="500" fill="#16211F" letter-spacing="0.6">#8 · 13 DEC 2026</text>
-<text x="22.0" y="203.0" font-family="IBM Plex Mono" font-size="9" font-weight="500" fill="#7A5A12" letter-spacing="0.2">github.com/omarelshamy25x/shamy-arqam/pull/8</text>
+<text x="22.0" y="203.0" font-family="IBM Plex Mono" font-size="9" font-weight="500" fill="#0A6B0A" letter-spacing="0.2">github.com/omarelshamy25x/shamy-arqam/pull/8</text>
 </svg>
