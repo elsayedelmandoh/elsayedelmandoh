@@ -32,8 +32,8 @@ jobs:
         with:
           github_user_name: elsayedelmandoh
           outputs: |
-            assets/generated/snake.svg?color_snake=%238A6618&color_dots=%23E9E1D0,%23DCC69B,%23C4A56C,%23A6803F,%238A6618
-            assets/generated/snake-dark.svg?color_snake=%23D2A75A&color_dots=%231A1710,%233A2E17,%236B5222,%239C7638,%23D2A75A
+            assets/generated/snake.svg?color_snake=%230A6B0A&color_dots=%23EDF3E8,%23C6E3B8,%2393CB80,%234E9F38,%230A6B0A
+            assets/generated/snake-dark.svg?color_snake=%2300FF00&color_dots=%23131A10,%23004200,%23006C00,%23009B00,%2300FF00
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit changes
