@@ -379,22 +379,23 @@ def uptime():
 # ---------- svg rendering ----------
 # the generated cards carry the same tokens as tools/build_readme_blocks.py, so
 # they sit inside the designed GitHub section instead of looking like github's
-# defaults: page #0E0D0A, card #15130E, gold #D2A75A, 10% ink hairlines,
+# defaults: page #0E0D0A, card #15130E, green #00FF00, 10% ink hairlines,
 # Fraunces for the numbers and IBM Plex Mono for the labels.
 DARK = dict(page="#0E0D0A", card="#15130E", stroke="rgba(244,239,228,0.12)",
-            ink="#F4EFE4", muted="#9A9282", body="#CFC7B6", gold="#D2A75A",
+            ink="#F4EFE4", muted="#9A9282", body="#CFC7B6", gold="#00FF00",
             hair="rgba(244,239,228,0.10)")
 LIGHT = dict(page="#F7F2E6", card="#FCF9F1", stroke="rgba(22,33,31,0.16)",
-             ink="#16211F", muted="#6C7A75", body="#3B4A46", gold="#8A6618",
+             ink="#16211F", muted="#6C7A75", body="#3B4A46", gold="#0A6B0A",
              hair="rgba(22,33,31,0.12)")
 THEMES = {"dark_mode": DARK, "light_mode": LIGHT}
 
-# gold ramp for the contribution grid, empty cell first
-HEAT = {"dark_mode": ["#1A1710", "#3A2E17", "#6B5222", "#9C7638", "#D2A75A"],
-        "light_mode": ["#E9E1D0", "#DCC69B", "#C4A56C", "#A6803F", "#8A6618"]}
-# gold family for the language bars, biggest share first; the last entry is "Other"
-LANGS_RAMP = {"dark_mode": ["#E4C185", "#D2A75A", "#B98E48", "#9E763B", "#83602E", "#684B24", "#9A9282"],
-              "light_mode": ["#6E4F10", "#8A6618", "#A47E2A", "#BB973F", "#CDAE5C", "#DCC480", "#6C7A75"]}
+# one green ramp for the contribution grid, empty cell first: near-background
+# at the empty end, #00FF00 at the top step, four steps spaced by luminance
+HEAT = {"dark_mode": ["#131A10", "#004200", "#006C00", "#009B00", "#00FF00"],
+        "light_mode": ["#EDF3E8", "#C6E3B8", "#93CB80", "#4E9F38", "#0A6B0A"]}
+# steps of the same green for the language bars, biggest share first; the last entry is "Other"
+LANGS_RAMP = {"dark_mode": ["#00FF00", "#00D000", "#00A200", "#007800", "#005600", "#004000", "#9A9282"],
+              "light_mode": ["#0A6B0A", "#22861A", "#3FA32E", "#63B857", "#8CCB82", "#B8DDB0", "#6C7A75"]}
 RAMP_N = 7
 
 esc = escape
