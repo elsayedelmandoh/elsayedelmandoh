@@ -2,9 +2,9 @@
 
 Newest first, in every section: every table and list in this file runs from the newest item at the top to the oldest at the bottom.
 
-Every repository on this account that is not a fork: 108 in total, 102 public and 6 private, grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. The eight forks on the account are not rows here and are not counted. One row, minimal-lm, links a private repository in the MinimalLM organisation; it carries the badge `private organisation` and is outside the repository count, so the tables hold 124 rows: 108 repositories, 11 pull requests, 4 open-source todos and that one organisation repository.
+Every repository on this account that is not a fork: 109 in total, 102 public and 7 private, grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. The 8 forks on the account are not rows here and are not counted. One row, minimal-lm, links a private repository in the MinimalLM organisation; it carries the badge `private organisation` and is outside the repository count, so the tables hold 125 rows: 109 repositories, 11 pull requests, 4 open-source todos and that one organisation repository.
 
-Every row carries a Type with five values: Project, Coursework, Fork, Profile or Idea. Notes and learning rows are Coursework, client deliveries are Project, forks and open pull requests are Fork, and merged pull requests are Project. By Type: 98 Project, 14 Coursework, 9 Fork, 2 Idea and 1 Profile. The hero figure of 98 projects is the 92 repository rows typed Project plus the 6 merged pull requests.
+Every row carries a Type with five values: Project, Coursework, Fork, Profile or Idea. Notes and learning rows are Coursework, client deliveries are Project, forks and open pull requests are Fork, and merged pull requests are Project. By Type: 98 Project, 15 Coursework, 9 Fork, 2 Idea and 1 Profile. The hero figure of 98 projects is the 92 repository rows typed Project plus the 6 merged pull requests.
 
 ## Contents
 
@@ -16,9 +16,9 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
   - [Open-source contributions, open · 5](#open-source-contributions-open-5-forks)
   - [Open-source contributions, planned · 4](#open-source-contributions-planned-4-forks)
 - [Services · 7](#services-6-projects--1-coursework)
-- [Education · 36](#education-36-projects)
+- [Education · 37](#education-36-projects--1-coursework)
   - [Master's deliverables · 17](#masters-deliverables-17-projects)
-  - [Bachelor's deliverables · 19](#bachelors-deliverables-19-projects)
+  - [Bachelor's deliverables · 20](#bachelors-deliverables-19-projects--1-coursework)
 - [Certificates · 10](#certificates-10-coursework)
 - [Awards · 14](#awards-14-projects)
 - [Contact · 4](#contact-1-project--2-ideas--1-profile)
@@ -27,7 +27,7 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
 
 **Numbers on the site.** Every figure in the hero strip, with the line it is counted from:
 
-- **98 projects** = the 92 repository rows typed Project in this file plus the 6 rows under [Open-source contributions, merged](#open-source-contributions-merged-6-projects). That is every Project row here, and it is not the 108 repositories.
+- **98 projects** = the 92 repository rows typed Project in this file plus the 6 rows under [Open-source contributions, merged](#open-source-contributions-merged-6-projects). That is every Project row here, and it is not the 109 repositories.
 - **230 students taught AI** = 200 at IMSSG as Head of AI, 2024-2025, plus 30 at Huawei ICT Academy, Dec 2022 - Feb 2023; both numbers sit on that line of the strip.
 - **291 problems solved** = 128 on [LeetCode](https://leetcode.com/u/elsayedelmandoh7/) plus 114 on [HackerRank](https://www.hackerrank.com/profile/elsayedelmandoh7) plus 49 on [Deep-ML](https://github.com/elsayedelmandoh/deep-ml).
 - **52 certificates** = the 52 certificate rows in Plate 06 of index.html: 52 entries and 56 image files, because a few certificates run to more than one page.
@@ -69,21 +69,21 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
 | Repo | Type | Description |
 | --- | --- | --- |
 | **[arabic-multidialect-tts](https://github.com/elsayedelmandoh/arabic-multidialect-tts)** | Project | Arabic multi-dialect text-to-speech: dialect coverage, model and licence mapping, with measured CER per dialect. |
-| **[scenario-to-production-pipeline](https://github.com/elsayedelmandoh/scenario-to-production-pipeline)** `private` | Project | Private client delivery: a fully local, offline AI platform taken from scenario to production. |
+| **scenario-to-production-pipeline** `private` | Project | Private client delivery: a fully local, offline AI platform taken from scenario to production. |
 | **[egyptian-tts-tiny-voca](https://github.com/elsayedelmandoh/egyptian-tts-tiny-voca)** | Project | Egyptian Arabic and MSA text to speech on the CPU through ONNX Runtime, with samples and measured speed. |
 | **[egyptian-dialect-agent](https://github.com/elsayedelmandoh/egyptian-dialect-agent)** | Project | Voice agent on a CPU: faster-whisper hears the question, Jais-3-7B or Karnak-6B answers, tiny-voca speaks it back. |
 | **[arabic-meeting-interpreter](https://github.com/elsayedelmandoh/arabic-meeting-interpreter)** | Project | Live interpreter in both directions: Arabic speech to English voice in the meeting, and the meeting's English audio back to Arabic text and speech. |
 | **[arabic-hybrid-rag](https://github.com/elsayedelmandoh/arabic-hybrid-rag)** | Project | Hybrid retrieval over Arabic text: BM25 + bge-m3 + reranker feeding ALLaM-7B, with a Langfuse/LangSmith observability guide. |
 | **[passive-recon-orchestrator](https://github.com/elsayedelmandoh/passive-recon-orchestrator)** | Project | The orchestration slice of a multi-agent reconnaissance system, built and run: scope validator, DNS, certificate transparency and RDAP agents, and the cross-check between sources. Two public targets in 2.39 s. |
 | **[rag-in-production-from-prototype-to-deployment](https://github.com/elsayedelmandoh/rag-in-production-from-prototype-to-deployment)** | Project | Six research notebooks that build a RAG pipeline piece by piece, then the package they feed. |
-| **[red-blue-campaign-sim](https://github.com/elsayedelmandoh/red-blue-campaign-sim)** `private` | Project | Horus implementation: a red team that runs a watermarked campaign in four phases from a few controlled accounts, and a blue team that scores coordination from text similarity, posting timing and the interaction graph, with account profiling and DFIR forensics, on Arabic and English text. `loop` runs both sides round after round, each adapting to the other. |
+| **red-blue-campaign-sim** `private` | Project | Horus implementation: a red team that runs a watermarked campaign in four phases from a few controlled accounts, and a blue team that scores coordination from text similarity, posting timing and the interaction graph, with account profiling and DFIR forensics, on Arabic and English text. `loop` runs both sides round after round, each adapting to the other. |
 | **[friend-recommender](https://github.com/elsayedelmandoh/friend-recommender)** | Project | Seven recommender models on the public Last.fm Asia graph, evaluated against each other, with the figures and the sources in the repository. |
 | **[instagram-media-scraper](https://github.com/elsayedelmandoh/instagram-media-scraper)** | Project | Scripts that pull media off Instagram: a single-reel downloader that takes a session id, and a Selenium flow that searches a handle or keyword and collects each post's images and videos. Needs your own logged-in session. |
 | **[childcare-vision-notebooks](https://github.com/elsayedelmandoh/childcare-vision-notebooks)** | Project | Four computer-vision tasks around watching over a child: activity recognition, facial expression, clothing segmentation with a similarity pass, and child and caregiver detection with YOLOv8. The notebooks are the record; `src/childcare_vision` is the part that runs, one entry point per task. |
 | **[sdn-dos-detection](https://github.com/elsayedelmandoh/sdn-dos-detection)** | Project | Paper on denial-of-service attacks. |
 | **[qatar-events-scraper](https://github.com/elsayedelmandoh/qatar-events-scraper)** | Project | Scraper for the Visit Qatar events calendar: 20 cards parsed into 10 unique events with venue, coordinates and dates, written to JSON and SQLite, plus a report on the four other sites. |
 | **[medical-intent-chatbot](https://github.com/elsayedelmandoh/medical-intent-chatbot)** | Project | Medical Q&A bot over 19 intents: a bag-of-words sentence, a three-layer PyTorch classifier, a reply from the matched intent's list, and a 0.75 confidence gate that says it does not understand instead of guessing. |
-| **[horus](https://github.com/elsayedelmandoh/horus)** `private` | Project | Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation. |
+| **horus** `private` | Project | Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation. |
 
 ### Open-source contributions, merged (6 projects)
 
@@ -133,7 +133,7 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 
 | Repo | Type | Description |
 | --- | --- | --- |
-| **[small-business-whatsapp-bot](https://github.com/elsayedelmandoh/small-business-whatsapp-bot)** `private` | Project | Arabic WhatsApp bot for small businesses: an education centre, a beauty centre, a gym and a clinic on one config-driven engine, with a browser demo. |
+| **small-business-whatsapp-bot** `private` | Project | Arabic WhatsApp bot for small businesses: an education centre, a beauty centre, a gym and a clinic on one config-driven engine, with a browser demo. |
 | **[service-provider-assistant](https://github.com/elsayedelmandoh/service-provider-assistant)** | Project | Arabic WhatsApp assistant for service providers who visit clients at home: bookings, voice notes and a real calendar. Pilot. |
 | **[lord-fit](https://github.com/elsayedelmandoh/lord-fit)** | Project | lord.fit, a subscription coaching platform for fitness trainers with three levels (platform owner, coach, client): workout plans, nutrition programs, a video library and subscription management, each coach's workspace isolated. No signup and no server. |
 | **[storefront-concierge](https://github.com/elsayedelmandoh/storefront-concierge)** | Project | Arabic product-enquiry assistant for an online beauty store: answers from the shop's own catalog and policies, shows the source under every reply, and abstains instead of guessing. Ships twice: PyTorch with multilingual-e5-small on Gradio, and the same retrieval in the browser through Pyodide. |
@@ -141,7 +141,7 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 | **[python-crash-course](https://github.com/elsayedelmandoh/python-crash-course)** | Coursework | Hands-On, Project-Based Introduction to Programming by Eric Matthes. |
 | **[bilingual-intent-chatbot](https://github.com/elsayedelmandoh/bilingual-intent-chatbot)** | Project | Intent chatbot over a small set of service and repair questions, in the browser or the terminal with no API keys: the bundled Keras model was trained on English only, and Arabic messages are matched against the Arabic intent patterns and return the paired reply. Keeps the original review-sentiment notebooks, including a bidirectional LSTM. |
 
-## Education (36 projects)
+## Education (36 projects & 1 coursework)
 
 ### Master's deliverables (17 projects)
 
@@ -165,10 +165,11 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 | **[csai810-multimodal-chatbot](https://github.com/elsayedelmandoh/csai810-multimodal-chatbot)** | Project | CSAI-810 course project: a chatbot that takes text and images together and reasons over the visual content. |
 | **[csai810-instructor-for-agentic-ai](https://github.com/elsayedelmandoh/csai810-instructor-for-agentic-ai)** | Project | CSAI-810 course project: an AI instructor for agentic AI, built with the Groq API and Gradio. |
 
-### Bachelor's deliverables (19 projects)
+### Bachelor's deliverables (19 projects & 1 coursework)
 
 | Repo | Type | Description |
 | --- | --- | --- |
+| **face-recognition-attendance-system** `private` | Coursework | Webcam face-recognition attendance, in a single notebook. |
 | **[academic-linkedup](https://github.com/elsayedelmandoh/academic-linkedup)** | Project | An academic networking platform for the Egyptian education sector: Django REST API, skill profiles, and cosine-similarity matching with an explained score for every match. Graduation project, 2024. |
 | **[hospital-management-system](https://github.com/elsayedelmandoh/hospital-management-system)** | Project | Hospital database schema with a Tkinter desktop front end. |
 | **[offline-mental-health-companion](https://github.com/elsayedelmandoh/offline-mental-health-companion)** | Project | An offline mental-health companion with sign-language accessibility: a safety screen first, then emotion-aware support, 28 coping exercises, and sign gloss and lessons. No account, no server, nothing leaves the device. |
@@ -226,8 +227,8 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 
 | Repo | Type | Description |
 | --- | --- | --- |
-| **[blueprint](https://github.com/elsayedelmandoh/blueprint)** `private` | Idea | Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own. |
-| **[elevenone](https://github.com/elsayedelmandoh/elevenone)** `private` | Idea | Working record for the Eleven One brand as it stood on 12 December 2026: the decisions and the checks behind them, the questions still open, and the logo and palette artwork the identity was chosen from. Not a finished brand book. |
+| **blueprint** `private` | Idea | Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own. |
+| **eleven-one** `private` | Idea | Working record for the Eleven One brand as it stood on 12 December 2026: the decisions and the checks behind them, the questions still open, and the logo and palette artwork the identity was chosen from. Not a finished brand book. |
 | **[elsayedelmandoh.github.io](https://github.com/elsayedelmandoh/elsayedelmandoh.github.io)** | Project | Portfolio site, served on GitHub Pages. |
 | **[elsayedelmandoh](https://github.com/elsayedelmandoh/elsayedelmandoh)** | Profile | Profile README. |
 
