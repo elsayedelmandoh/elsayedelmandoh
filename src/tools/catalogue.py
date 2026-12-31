@@ -73,8 +73,8 @@ def cross_check(data):
     groups them by plate and leaves the forks out, the page groups them by
     language. Anything else disagreeing means one surface was edited alone.
     """
-    site = {r["name"]: r for r in data["repos"] if r.get("site") and not r.get("fork")}
-    doc = {r["name"]: r for t, r in md_rows(data) if row_kind(r, t) == "repo"}
+    site = {r["name"]: r for r in data["repos"] if r.get("site")}
+    doc = {r["name"]: r for t, r in md_rows(data) if row_kind(r, t) in ("repo", "fork")}
     if set(site) != set(doc):
         only_site = sorted(set(site) - set(doc))
         only_doc = sorted(set(doc) - set(site))
@@ -123,8 +123,7 @@ def compute_counts(data):
     pr = [r for r, k in zip(rows, kinds) if k == "pr"]
     todos = [r for r, k in zip(rows, kinds) if k == "todo"]
     org = [r for r in rows if r.get("badge") == "private organisation"]
-    repos = [r for r, k in zip(rows, kinds) if k == "repo"]
-    fork_rows_md = [r for r, k in zip(rows, kinds) if k == "fork"]
+    repos = [r for r, k in zip(rows, kinds) if k in ("repo", "fork")]
     by_type = {}
     for r in rows:
         by_type[r["type"]] = by_type.get(r["type"], 0) + 1
@@ -171,7 +170,7 @@ def compute_counts(data):
     fork_rows = [r for r in public_rows if r.get("fork")]
     doc = [r for _t, r in md_rows(data)]
     kinds = [row_kind(r, t) for t, r in md_rows(data)]
-    repo_rows = [r for r, k in zip(doc, kinds) if k == "repo"]
+    repo_rows = [r for r, k in zip(doc, kinds) if k in ("repo", "fork")]
     c["repo_total"] = len(repo_rows)
     c["repo_public"] = sum(1 for r in repo_rows if not r.get("private"))
     c["repo_private"] = sum(1 for r in repo_rows if r.get("private"))
@@ -180,6 +179,9 @@ def compute_counts(data):
     c["todos_total"] = kinds.count("todo")
     c["md_fork_rows"] = kinds.count("fork")
     c["fork_total"] = len(fork_rows)
+    c["counts_line"] = (f'{c["repo_total"]} repositories: {c["repo_public"]} public '
+                        f'({c["repo_public"] - c["fork_total"]} of them not forks, {c["fork_total"]} forks) '
+                        f'and {c["repo_private"]} private')
     c["site_total"] = len(public_rows)
     c["site_public"] = len(public_rows) - len(fork_rows)
     c["site_forks"] = len(fork_rows)
@@ -249,8 +251,9 @@ def render_site(data, c):
     for r in rows:
         groups.setdefault(r["site"]["group"], []).append(r)
 
-    lede = (f'<p class="lede"><b>{c["site_total"]}</b> repositories: <b>{c["site_public"]}</b> public '
-            f'and <b>{c["site_forks"]}</b> forks across them. '
+    lede = (f'<p class="lede"><b>{c["repo_total"]}</b> repositories: <b>{c["repo_public"]}</b> public '
+            f'(<b>{c["repo_public"] - c["fork_total"]}</b> of them not forks, <b>{c["fork_total"]}</b> forks) '
+            f'and <b>{c["repo_private"]}</b> private. '
             'The private ones are client work, so the name is here and the code is not.</p>')
 
     body = []
