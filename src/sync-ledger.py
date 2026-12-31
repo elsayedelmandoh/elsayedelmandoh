@@ -442,7 +442,8 @@ def main():
         print("nothing to commit in the site")
         return 0
 
-    subprocess.run(["git", "add", "index.html", "data/elsayed-profile.json", "js/ask-bot.js"],
+    subprocess.run(["git", "add", "index.html", "data/elsayed-profile.json", "js/ask-bot.js",
+                    "repos/index.html"],
                    cwd=SITE, check=True)
     subprocess.run(["git", "-c", "user.name=Elsayed Elmandoh", "-c", "user.email=elsayedelmandoh7@gmail.com",
                     "commit", "-m",
