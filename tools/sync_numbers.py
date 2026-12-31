@@ -1,15 +1,19 @@
 #!/usr/bin/env python3
-"""Follow the published ledger: the numbers in this repo are never typed by hand.
+"""Follow the ledger: the numbers in this repo are never typed by hand.
 
-The site repo reads the three platforms once a day and publishes data/ledger.json.
-This script reads that file and rewrites the numbers here:
+One script reads the three platforms and publishes data/ledger.json in the site
+repo; the profile job runs that script, then runs this one against the file it
+just wrote (--ledger site/data/ledger.json). Every number here comes from that
+one file:
 
   repos/README.md          the type counts, the project figure, the problems figure
   assets/readme-hero-*.svg the problems chip in the profile hero
+  README.md                the hero image's alt text, which repeats the figure
 
-It only rewrites a number it recognises, never guesses, and it refuses to change a
-figure whose digit count would move the pill it sits in (that needs a rebuild of
-the designed block, not a swap).
+It only rewrites a number it recognises, never guesses. A figure whose digit
+count would move the pill it sits in needs a rebuild of the designed block, not
+a swap, so that case stops the run instead of quietly leaving the old number in
+place: a stale number is the bug this whole chain exists to kill.
 
   python3 tools/sync_numbers.py            # dry run, prints what would change
   python3 tools/sync_numbers.py --write    # writes the files
@@ -24,6 +28,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "repos" / "README.md"
+PROFILE_README = ROOT / "README.md"
 HEROES = [ROOT / "assets" / "readme-hero-light.svg", ROOT / "assets" / "readme-hero-dark.svg"]
 LEDGER_URL = ("https://raw.githubusercontent.com/elsayedelmandoh/"
               "elsayedelmandoh.github.io/main/data/ledger.json")
@@ -104,8 +109,8 @@ def rewrite_hero(svg, problems, warn):
         return out
     old, new = m.group(2), str(problems["total"])
     if len(old) != len(new):
-        warn(f"hero svg: {old} -> {new} changes the pill width, needs a rebuild of the block")
-        return out
+        raise SystemExit(f"hero svg: {old} -> {new} changes the pill width; the block needs a "
+                         "rebuild, not a swap. Nothing was written.")
     out = out.replace(m.group(0), m.group(1) + new + m.group(3), 1)
     return re.sub(r"\d+ problems solved", f"{new} problems solved", out)
 
@@ -133,6 +138,12 @@ def main():
     print(f"ledger: problems {problems} projects {projects} ({repositories} + {merged})")
     print(f"repos/README.md: {'changed' if new_text != text else 'unchanged'}")
 
+    alt_before = PROFILE_README.read_text(encoding="utf-8")
+    alt_after, alt_n = re.subn(r"\d+ problems solved", f"{problems['total']} problems solved", alt_before)
+    if not alt_n:
+        warn("README.md: no 'problems solved' figure in the hero alt text, left alone")
+    print(f"README.md: {'changed' if alt_after != alt_before else 'unchanged'}")
+
     hero_changes = {}
     for path in HEROES:
         svg = path.read_text(encoding="utf-8")
@@ -147,6 +158,8 @@ def main():
     if args.write:
         if new_text != text:
             README.write_text(new_text, encoding="utf-8")
+        if alt_after != alt_before:
+            PROFILE_README.write_text(alt_after, encoding="utf-8")
         for path, svg in hero_changes.items():
             path.write_text(svg, encoding="utf-8")
         print("written")
