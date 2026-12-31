@@ -1,0 +1,32 @@
+name: move
+
+# One-off tidy: the code goes into src/, the repo index under docs/, the card
+# files under assets/. Deleted once it has run.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  move:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Move the files, keeping their history
+        run: |
+          mkdir -p docs/repos src/tools
+          git mv repos/README.md docs/repos/README.md
+          git mv tools/build_assets.py src/tools/build_assets.py
+          git mv tools/build_readme_blocks.py src/tools/build_readme_blocks.py
+          git mv tools/svgkit.py src/tools/svgkit.py
+          git mv tools/sync_numbers.py src/tools/sync_numbers.py
+          git mv today.py src/today.py
+          git mv ascii.txt assets/ascii.txt
+          git mv dark_mode.svg assets/dark_mode.svg
+          git mv light_mode.svg assets/light_mode.svg
+          git config user.name "Elsayed Elmandoh"
+          git config user.email "elsayedelmandoh7@gmail.com"
+          git commit -m "Tidy the root: code in src/, repo index under docs/, card files under assets/"
+          git push
