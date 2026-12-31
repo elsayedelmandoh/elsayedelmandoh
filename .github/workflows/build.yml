@@ -2,17 +2,20 @@ name: update profile card
 
 # One job, one read of the platforms, both surfaces.
 #
-# The site repo holds the fetcher (scripts/sync-ledger.py): it reads LeetCode,
-# HackerRank and Deep-ML once, publishes data/ledger.json and rewrites the site
-# hero, then this job reads that same ledger file from the checkout and rewrites
-# the profile. Running both here, in order, is what stops the two surfaces from
-# drifting apart: the profile used to run first and trail the site by a day.
+# This repository holds the ledger: scripts/sync-ledger.py reads LeetCode,
+# HackerRank and Deep-ML once and writes data/ledger.json here. The site is a
+# consumer: the job checks it out, the script patches its hero, bot answers and
+# corpus and pushes that commit there, then this workflow rewrites the profile
+# card and the repository index from the same file and commits it here.
+#
+# Running both in one job is what stops the two surfaces from drifting apart: the
+# profile used to run first and trail the site by a day.
 #
 # If a platform cannot be read the fetch step fails, this job stops, and nothing
 # is published: both surfaces keep their last number rather than one moving.
 #
-# The site's own workflow no longer runs on a schedule; this is the only
-# scheduled writer. It can still be dispatched by hand from either repo.
+# The site carries no ledger code and no scheduled job any more; it only receives
+# the number. This is the only scheduled writer.
 
 on:
   schedule:
@@ -32,10 +35,10 @@ jobs:
     env:
       HAS_TOKEN: ${{ secrets.ACCESS_TOKEN != '' }}
     steps:
-      - name: Check out the profile
+      - name: Check out the profile, where the ledger lives
         uses: actions/checkout@v4
 
-      - name: Check out the site, where the platforms are read
+      - name: Check out the site, the surface it writes to
         if: env.HAS_TOKEN == 'true'
         uses: actions/checkout@v4
         with:
@@ -47,22 +50,23 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Read the platforms and publish the ledger (site)
+      - name: Read the platforms, write the ledger, push the site
         if: env.HAS_TOKEN == 'true'
         env:
+          SITE_PATH: site
           GITHUB_TOKEN: ${{ secrets.ACCESS_TOKEN }}
-        run: python3 site/scripts/sync-ledger.py --push
+        run: python3 scripts/sync-ledger.py --push
 
       - name: Generate cards from the same ledger
         if: env.HAS_TOKEN == 'true'
         env:
           ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
-          LEDGER_PATH: site/data/ledger.json
+          LEDGER_PATH: data/ledger.json
         run: pip install -r requirements.txt && python today.py
 
       - name: Follow the ledger
         if: env.HAS_TOKEN == 'true'
-        run: python3 tools/sync_numbers.py --write --ledger site/data/ledger.json
+        run: python3 tools/sync_numbers.py --write --ledger data/ledger.json
 
       - name: Generate snake
         uses: Platane/snk/svg-only@v3
@@ -77,7 +81,7 @@ jobs:
       - name: Commit changes
         if: env.HAS_TOKEN == 'true'
         run: |
-          git add README.md dark_mode.svg light_mode.svg assets/generated repos/README.md \
+          git add data/ledger.json README.md dark_mode.svg light_mode.svg assets/generated repos/README.md \
                   assets/readme-hero-light.svg assets/readme-hero-dark.svg
           if git diff --cached --quiet; then
             echo "no changes"; exit 0
@@ -91,7 +95,7 @@ jobs:
           # on top of whatever arrived.
           for attempt in 1 2 3; do
             if git push; then exit 0; fi
-            echo "push rejected (attempt $attempt); rebasing on the remote and retrying"
+            echo "push rejected (attempt $attempt); merging the remote and retrying"
             git pull --no-rebase --no-edit -X ours origin main
           done
           echo "could not push the card after three attempts"; exit 1
