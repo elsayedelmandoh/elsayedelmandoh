@@ -211,7 +211,7 @@
       },
       {
        "name": "scenario-to-production-pipeline",
-       "url": null,
+       "url": "https://github.com/elsayedelmandoh/scenario-to-production-pipeline",
        "type": "Project",
        "description": "Private client delivery: a fully local, offline AI platform taken from scenario to production.",
        "private": true,
@@ -267,7 +267,7 @@
       },
       {
        "name": "red-blue-campaign-sim",
-       "url": null,
+       "url": "https://github.com/elsayedelmandoh/red-blue-campaign-sim",
        "type": "Project",
        "description": "Horus implementation: a red team that runs a watermarked campaign in four phases from a few controlled accounts, and a blue team that scores coordination from text similarity, posting timing and the interaction graph, with account profiling and DFIR forensics, on Arabic and English text. `loop` runs both sides round after round, each adapting to the other.",
        "private": true,
@@ -323,7 +323,7 @@
       },
       {
        "name": "horus",
-       "url": null,
+       "url": "https://github.com/elsayedelmandoh/horus",
        "type": "Project",
        "description": "Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation.",
        "private": true,
@@ -551,7 +551,7 @@
    "rows": [
     {
      "name": "small-business-whatsapp-bot",
-     "url": null,
+     "url": "https://github.com/elsayedelmandoh/small-business-whatsapp-bot",
      "type": "Project",
      "description": "Arabic WhatsApp bot for small businesses: an education centre, a beauty centre, a gym and a clinic on one config-driven engine, with a browser demo.",
      "private": true,
@@ -760,7 +760,7 @@
      "rows": [
       {
        "name": "face-recognition-attendance-system",
-       "url": null,
+       "url": "https://github.com/elsayedelmandoh/face-recognition-attendance-system",
        "type": "Coursework",
        "private": true,
        "badge": null,
@@ -1131,7 +1131,7 @@
    "rows": [
     {
      "name": "blueprint",
-     "url": null,
+     "url": "https://github.com/elsayedelmandoh/blueprint",
      "type": "Idea",
      "description": "Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own.",
      "private": true,
@@ -1139,7 +1139,7 @@
     },
     {
      "name": "eleven-one",
-     "url": null,
+     "url": "https://github.com/elsayedelmandoh/eleven-one",
      "type": "Idea",
      "description": "Working record for the Eleven One brand as it stood on 12 December 2026: the decisions and the checks behind them, the questions still open, and the logo and palette artwork the identity was chosen from. Not a finished brand book.",
      "private": true,
