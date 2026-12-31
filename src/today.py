@@ -22,7 +22,7 @@ LINKEDIN = "elsayed-elmandoh-b5849a1b8"
 W = 60                               # char width of the right column
 # ----------------------------------------
 
-ROOT = Path(__file__).parent
+ROOT = Path(__file__).resolve().parent.parent          # the repository root
 API = "https://api.github.com/graphql"
 
 
@@ -289,13 +289,13 @@ def fetch_stats():
 
 
 def repo_index():
-    """Counts from repos/README.md, the hand-kept index.
+    """Counts from docs/repos/README.md, the hand-kept index.
 
     Returns the (N) declared on each heading, the tally of the Type column, and
     the problem total the index states, for example
     {"Projects": 14, "Project": 66, "Course": 32, "Problems solved": 259}.
     """
-    path = ROOT / "repos" / "README.md"
+    path = ROOT / "docs" / "repos" / "README.md"
     try:
         text = path.read_text(encoding="utf-8")
     except FileNotFoundError:
@@ -583,7 +583,7 @@ def build(theme, s):
                              (f'{n(s["add"])}++', "add"), (", ", "text"),
                              (f'{n(s["dele"])}--', "dele"), (" )", "text")]),
     ]
-    ascii_lines = (ROOT / "ascii.txt").read_text().splitlines()
+    ascii_lines = (ROOT / "assets" / "ascii.txt").read_text().splitlines()
     c = THEMES[theme]
     size = min(12, 360 / max(0.62 * max((len(l) for l in ascii_lines), default=1), 1))
     height = max(len(rows) * 20, len(ascii_lines) * size * 1.17) + 50
@@ -769,6 +769,6 @@ if __name__ == "__main__":
     (GEN / "stats.svg").write_text(build_stats(stats), encoding="utf-8")
     (GEN / "langs.svg").write_text(build_langs(stats), encoding="utf-8")
     for theme in THEMES:
-        (ROOT / f"{theme}.svg").write_text(build(theme, stats), encoding="utf-8")
+        (ROOT / "assets" / f"{theme}.svg").write_text(build(theme, stats), encoding="utf-8")
         HEAT_FILES[theme].write_text(build_heatmap(theme, stats), encoding="utf-8")
     print("done:", {k: v for k, v in stats.items() if k not in ("calendar", "langs")})
