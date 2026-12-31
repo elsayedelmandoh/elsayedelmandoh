@@ -11,7 +11,7 @@ the badge svgs are fetched from shields.io once and cached in a temp dir.
 
 needs Pillow for text measurement: pip install Pillow
 
-usage: python3 tools/build_readme_blocks.py   # writes the 12 blocks the README uses
+usage: python3 src/tools/build_readme_blocks.py   # writes the 12 blocks the README uses
 """
 
 import base64
@@ -425,7 +425,7 @@ def account_badge(pal, label):
 MORE_CHIPS = [
     ("portfolio", "PORTFOLIO", "https://elsayedelmandoh.github.io/"),
     ("repositories", "ALL REPOSITORIES",
-     "https://github.com/elsayedelmandoh/elsayedelmandoh/tree/main/repos"),
+     "https://github.com/elsayedelmandoh/elsayedelmandoh/blob/main/docs/repos.md"),
 ]
 
 
