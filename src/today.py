@@ -289,13 +289,13 @@ def fetch_stats():
 
 
 def repo_index():
-    """Counts from docs/repos/README.md, the hand-kept index.
+    """Counts from docs/repos.md, the hand-kept index.
 
     Returns the (N) declared on each heading, the tally of the Type column, and
     the problem total the index states, for example
     {"Projects": 14, "Project": 66, "Course": 32, "Problems solved": 259}.
     """
-    path = ROOT / "docs" / "repos" / "README.md"
+    path = ROOT / "docs" / "repos.md"
     try:
         text = path.read_text(encoding="utf-8")
     except FileNotFoundError:
