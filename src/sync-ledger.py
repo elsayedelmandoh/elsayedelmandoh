@@ -9,7 +9,7 @@ from that file in the same run:
   data/ledger.json                        the published ledger (source of truth, this repo)
   <site>/docs/index.html                  the hero strip: projects and problems
   <site>/docs/data/elsayed-profile.json   the bot answers that carry a number
-  <site>/js/ask-bot.js                    the ?v= on the corpus, bumped so Pages serves it
+  <site>/docs/js/ask-bot.js               the ?v= on the corpus, bumped so Pages serves it
 
 The site is a consumer: the profile job checks it out (SITE_PATH), this script
 patches it and pushes the commit there, and the workflow commits data/ledger.json
