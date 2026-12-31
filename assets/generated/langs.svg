@@ -18,8 +18,8 @@ text{font-family:'IBM Plex Sans',-apple-system,'Segoe UI',Helvetica,Arial,sans-s
 <text x="28" y="30" font-size="9" class="gold m" letter-spacing="1.6">TOP LANGUAGES</text>
 <text x="124.94" y="30" font-size="9" class="mu m" letter-spacing="1.5">BY BYTES ACROSS MY REPOSITORIES</text>
 <rect x="28" y="46" width="1144" height="12" rx="6" fill="var(--hair)"/><clipPath id="bc"><rect x="28" y="46" width="1144" height="12" rx="6"/></clipPath><g clip-path="url(#bc)">
-<rect x="28.00" y="46" width="727.75" height="12" class="l0"/>
-<rect x="755.75" y="46" width="287.73" height="12" class="l1"/>
+<rect x="28.00" y="46" width="727.74" height="12" class="l0"/>
+<rect x="755.74" y="46" width="287.73" height="12" class="l1"/>
 <rect x="1043.47" y="46" width="46.41" height="12" class="l2"/>
 <rect x="1089.88" y="46" width="45.71" height="12" class="l3"/>
 <rect x="1135.59" y="46" width="26.26" height="12" class="l4"/>
