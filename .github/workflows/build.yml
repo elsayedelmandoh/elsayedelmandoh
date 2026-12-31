@@ -81,7 +81,21 @@ jobs:
         env:
           ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
           LEDGER_PATH: data/ledger.json
-        run: pip install -r requirements.txt && python src/today.py
+        # Same reason as the ledger step: the failure has to be readable from
+        # the run summary, not only from the log viewer.
+        run: |
+          set +e
+          pip install -r requirements.txt > /tmp/pip.log 2>&1 && python src/today.py > /tmp/cards.log 2>&1
+          code=$?
+          {
+            echo "### cards step: exit $code"
+            echo '```'
+            tail -30 /tmp/pip.log
+            tail -40 /tmp/cards.log 2>/dev/null
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          tail -40 /tmp/cards.log 2>/dev/null
+          exit $code
 
       - name: Follow the ledger
         if: env.HAS_TOKEN == 'true'
