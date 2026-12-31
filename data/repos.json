@@ -1,7 +1,7 @@
 {
  "preamble": [
   "Newest first, in every section: every table and list in this file runs from the newest item at the top to the oldest at the bottom.",
-  "Every repository on this account that is not a fork: {repo_total} in total, {repo_public} public and {repo_private} private, grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. The {fork_total} forks on the account are not rows here and are not counted. One row, minimal-lm, links a private repository in the MinimalLM organisation; it carries the badge `private organisation` and is outside the repository count, so the tables hold {rows_total} rows: {repo_total} repositories, {pr_total} pull requests, {todos_total} open-source todos and that one organisation repository.",
+  "Every repository on this account that is not a fork: {repo_total} in total, {repo_public} public and {repo_private} private, grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. The {fork_total} forks on the account are listed at the end, each labelled Fork, and are outside the repository count. One row, minimal-lm, links a private repository in the MinimalLM organisation; it carries the badge `private organisation` and is outside the repository count, so the tables hold {rows_total} rows: {repo_total} repositories, {pr_total} pull requests, {todos_total} open-source todos and that one organisation repository.",
   "Every row carries a Type with five values: Project, Coursework, Fork, Profile or Idea. Notes and learning rows are Coursework, client deliveries are Project, forks and open pull requests are Fork, and merged pull requests are Project. By Type: {project} Project, {coursework} Coursework, {fork} Fork, {idea} Idea and {profile} Profile. The hero figure of {projects_hero} projects is the {repo_project_rows} repository rows typed Project plus the {merged} merged pull requests."
  ],
  "sections": [
@@ -1092,6 +1092,77 @@
     }
    ],
    "blank_before": true
+  },
+  {
+   "title": "Forks",
+   "rows": [
+    {
+     "name": "openhalal",
+     "url": "https://github.com/elsayedelmandoh/openhalal",
+     "type": "Fork",
+     "private": false,
+     "badge": null,
+     "description": "Fork of sTUNTOW/openhalal: explainable halal screening of food ingredient lists in 9 languages, open rules in Python and JavaScript, which never says halal without a stated rule. His pull request on Arabic false alarms, \"contains no pork\" and \"alcohol-free\", is open (#64)."
+    },
+    {
+     "name": "shamy-arqam",
+     "url": "https://github.com/elsayedelmandoh/shamy-arqam",
+     "type": "Fork",
+     "private": false,
+     "badge": null,
+     "description": "Fork of omarelshamy25x/shamy-arqam: Arabic digits and separators, number parsing, and numbers written out in Egyptian Arabic, in pure Python. His pull request adding `find_digits()` and building `digit_style()` on it is merged (#8)."
+    },
+    {
+     "name": "shamy-arabic-nlp",
+     "url": "https://github.com/elsayedelmandoh/shamy-arabic-nlp",
+     "type": "Fork",
+     "private": false,
+     "badge": null,
+     "description": "Fork of omarelshamy25x/shamy-arabic-nlp: Arabic text normalization, Arabizi (Latin chat Arabic) to Arabic script, and a dialect-classifier baseline, in pure Python. Two of his lexicon pull requests are merged: six everyday Egyptian words (#474) and six everyday words (#476)."
+    },
+    {
+     "name": "camel_tools",
+     "url": "https://github.com/elsayedelmandoh/camel_tools",
+     "type": "Fork",
+     "private": false,
+     "badge": null,
+     "description": "Fork of CAMeL-Lab/camel_tools, the CAMeL Lab's suite of Arabic NLP tools. His pull request documenting the Analyzer backoff modes is open (#179)."
+    },
+    {
+     "name": "Maha",
+     "url": "https://github.com/elsayedelmandoh/Maha",
+     "type": "Fork",
+     "private": false,
+     "badge": null,
+     "description": "Fork of TRoboto/Maha, an Arabic text-processing library. Two pull requests of his are open: raising the typing-extensions constraint (#110) and bumping retired action pins so CI runs again (#111)."
+    },
+    {
+     "name": "ofinTech-Desk",
+     "url": "https://github.com/elsayedelmandoh/ofinTech-Desk",
+     "type": "Fork",
+     "private": false,
+     "badge": null,
+     "description": "A fork of OfinTech's desk project. My pull request folds Arabic once before the search runs, so a word is found however it was written; merged as #140."
+    },
+    {
+     "name": "mishkal",
+     "url": "https://github.com/elsayedelmandoh/mishkal",
+     "type": "Fork",
+     "private": false,
+     "badge": null,
+     "description": "Mishkal is an arabic text vocalization software"
+    },
+    {
+     "name": "markitdown",
+     "url": "https://github.com/elsayedelmandoh/markitdown",
+     "type": "Fork",
+     "private": false,
+     "badge": null,
+     "description": "Python tool for converting files and office documents to Markdown."
+    }
+   ],
+   "blank_before": true,
+   "notes": "Forks of other people's repositories, kept for the contributions made in them. Each is labelled Fork, its description is the upstream project's own, and none of them is counted in the repository figure above."
   }
  ],
  "footer": "Portfolio: https://elsayedelmandoh.github.io/ · LinkedIn: https://www.linkedin.com/in/elsayed-elmandoh-b5849a1b8/ · elsayedelmandoh7@gmail.com",
