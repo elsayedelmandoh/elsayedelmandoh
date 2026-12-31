@@ -1,4 +1,4 @@
-"""tiny svg helper shared by tools/build_assets.py and today.py (stdlib only).
+"""tiny svg helper shared by src/tools/build_assets.py and src/today.py (stdlib only).
 one file per asset: css variables = light by default, dark via prefers-color-scheme."""
 from html import escape as esc
 
