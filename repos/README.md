@@ -113,7 +113,7 @@ An open pull request is typed Fork: it is work offered against someone else's re
 | **[mishkal #75](https://github.com/linuxscout/mishkal/pull/75)** | Fork | Document the Flask web interface so the README's run instructions work, and log inside the web directory when the configured path is missing (issue #66). Open. |
 | **[Maha #111](https://github.com/TRoboto/Maha/pull/111)** | Fork | Bump retired action pins so CI can run again. Open. |
 | **[camel_tools #179](https://github.com/CAMeL-Lab/camel_tools/pull/179)** | Fork | Document Analyzer backoff modes (fixes #49). Open. |
-| **[camel_tools #189](https://github.com/CAMeL-Lab/camel_tools/pull/189)** | Fork | Move the deep learning dependencies into a `dl` extra, so installing camel-tools for the character utilities no longer pulls torch and its CUDA wheels (#173). Open. |
+| **[camel_tools #189](https://github.com/CAMeL-Lab/camel_tools/pull/189)** | Fork | Move the deep learning dependencies into a `dl` extra, so installing camel-tools for the character utilities no longer pulls torch and its CUDA wheels (#173). Open. Progress 2026-12-31: added direct tests for `raise_dl_import_error` (both branches) and covered `dill`, the eighth `dl` dependency the tests had left out (commit 4606c50). |
 | **[Maha #110](https://github.com/TRoboto/Maha/pull/110)** | Fork | Raise typing-extensions constraint to ^4.0.0 (fixes #108). Open. |
 
 ### Open-source contributions, planned (4 forks)
