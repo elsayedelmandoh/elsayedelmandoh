@@ -2,7 +2,7 @@ name: update profile card
 
 # One job, one read of the platforms, both surfaces.
 #
-# This repository holds the ledger: scripts/sync-ledger.py reads LeetCode,
+# This repository holds the ledger: src/sync-ledger.py reads LeetCode,
 # HackerRank and Deep-ML once and writes data/ledger.json here. The site is a
 # consumer: the job checks it out, the script patches its hero, bot answers and
 # corpus and pushes that commit there, then this workflow rewrites the profile
@@ -55,7 +55,7 @@ jobs:
         env:
           SITE_PATH: site
           GITHUB_TOKEN: ${{ secrets.ACCESS_TOKEN }}
-        run: python3 scripts/sync-ledger.py --push
+        run: python3 src/sync-ledger.py --push
 
       - name: Generate cards from the same ledger
         if: env.HAS_TOKEN == 'true'
