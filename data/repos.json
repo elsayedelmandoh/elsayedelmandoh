@@ -234,6 +234,14 @@
        "badge": null
       },
       {
+       "name": "elsayedelmandoh.github.io",
+       "url": "https://github.com/elsayedelmandoh/elsayedelmandoh.github.io",
+       "type": "Project",
+       "description": "Portfolio site, served on GitHub Pages.",
+       "private": false,
+       "badge": null
+      },
+      {
        "name": "arabic-meeting-interpreter",
        "url": "https://github.com/elsayedelmandoh/arabic-meeting-interpreter",
        "type": "Project",
@@ -1135,14 +1143,6 @@
      "type": "Idea",
      "description": "Working record for the Eleven One brand as it stood on 12 December 2026: the decisions and the checks behind them, the questions still open, and the logo and palette artwork the identity was chosen from. Not a finished brand book.",
      "private": true,
-     "badge": null
-    },
-    {
-     "name": "elsayedelmandoh.github.io",
-     "url": "https://github.com/elsayedelmandoh/elsayedelmandoh.github.io",
-     "type": "Project",
-     "description": "Portfolio site, served on GitHub Pages.",
-     "private": false,
      "badge": null
     },
     {
