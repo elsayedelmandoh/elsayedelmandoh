@@ -46,9 +46,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent          # this repo: the ledger lives here
 SITE = Path(os.environ.get("SITE_PATH") or ROOT / "site").resolve()   # the site checkout
 LEDGER = ROOT / "data" / "ledger.json"
-INDEX = SITE / "index.html"
-CORPUS = SITE / "data" / "elsayed-profile.json"
-BOT = SITE / "js" / "ask-bot.js"
+INDEX = SITE / "docs" / "index.html"
+CORPUS = SITE / "docs" / "data" / "elsayed-profile.json"
+BOT = SITE / "docs" / "js" / "ask-bot.js"
 
 LEETCODE_USER = "elsayedelmandoh7"
 HACKERRANK_USER = "elsayedelmandoh7"
@@ -167,27 +167,25 @@ def hackerrank():
 
 
 def profile_index():
-    """Project rows and merged pull requests, from docs/repos.md, the hand-kept index."""
+    """Project rows and merged pull requests, from data/repos.json.
+
+    The catalogue's structured file is the one place these rows live, so the
+    figure is counted from it rather than parsed back out of the rendered doc:
+    a row with no link (a private repository) is still a row.
+    """
     owner, repo = PROFILE_REPO
-    raw = http(f"https://raw.githubusercontent.com/{owner}/{repo}/main/docs/repos.md")
+    data = json.loads(http(f"https://raw.githubusercontent.com/{owner}/{repo}/main/data/repos.json"))
     repositories = merged = 0
-    in_contributions = False
-    for line in raw.splitlines():
-        if line.startswith("#"):
-            if "open-source contributions" in line.lower():
-                in_contributions = True
-            elif line.startswith("## "):
-                in_contributions = False
-            continue
-        if not line.startswith("| **["):
-            continue
-        cells = [c.strip() for c in line.strip().strip("|").split("|")]
-        if len(cells) < 2 or cells[1] != "Project":
-            continue
-        if in_contributions:
-            merged += 1
-        else:
-            repositories += 1
+    for section in data["sections"]:
+        for block in [section] + section.get("children", []):
+            is_merged = block["title"].lower().startswith("open-source contributions, merged")
+            for row in block["rows"]:
+                if row.get("type") != "Project":
+                    continue
+                if is_merged:
+                    merged += 1
+                else:
+                    repositories += 1
     return {"repositories": repositories, "merged": merged, "total": repositories + merged}
 
 
@@ -441,8 +439,8 @@ def main():
     # The site also carries pages this script did not render (the repos page is
     # rendered from data/repos.json before this runs), so the decision to commit
     # is what git has staged, not this script's own list of changed files.
-    subprocess.run(["git", "add", "index.html", "data/elsayed-profile.json", "js/ask-bot.js",
-                    "repos/index.html"],
+    subprocess.run(["git", "add", "docs/index.html", "docs/data/elsayed-profile.json",
+                    "docs/js/ask-bot.js", "docs/repos/index.html"],
                    cwd=SITE, check=True)
     if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=SITE).returncode == 0:
         print("nothing to commit in the site")
