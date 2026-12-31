@@ -83,4 +83,13 @@ jobs:
           git config user.name "Elsayed Elmandoh"
           git config user.email "elsayedelmandoh7@gmail.com"
           git commit -m "chore: update profile card"
-          git push
+          # Another writer can land a commit while the card is building, and a
+          # plain push then fails. Every file in this commit is generated, so on
+          # a conflict the freshly generated copy wins and the commit is replayed
+          # on top of whatever arrived.
+          for attempt in 1 2 3; do
+            if git push; then exit 0; fi
+            echo "push rejected (attempt $attempt); rebasing on the remote and retrying"
+            git pull --no-rebase --no-edit -X ours origin main
+          done
+          echo "could not push the card after three attempts"; exit 1
