@@ -5,8 +5,8 @@ platform cannot be read.
 
 ## One read, every surface
 
-`scripts/sync-ledger.py` in this repository reads LeetCode, HackerRank and Deep-ML
-once, writes `data/ledger.json` next to it, and patches the site: the hero strip,
+`src/sync-ledger.py` in this repository reads LeetCode, HackerRank and Deep-ML
+once, writes `data/ledger.json` in this repository, and patches the site: the hero strip,
 the answers the site's bot gives, and the corpus version that makes Pages serve
 the new file.
 
@@ -39,8 +39,8 @@ date next to the number only tells a visitor the number is old.
 
 ## Running it by hand
 
-    python3 scripts/sync-ledger.py                                  # dry run: prints what would change
-    SITE_PATH=../elsayedelmandoh.github.io python3 scripts/sync-ledger.py --push
+    python3 src/sync-ledger.py                                      # dry run: prints what would change
+    SITE_PATH=../elsayedelmandoh.github.io python3 src/sync-ledger.py --push
 
 `.github/workflows/build.yml` is the only scheduled writer, because it is the one
 job that can write both surfaces. The site repository holds no ledger code and no
