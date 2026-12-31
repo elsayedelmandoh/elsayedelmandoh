@@ -337,7 +337,7 @@ HERO_URL = ("https://raw.githubusercontent.com/elsayedelmandoh/"
             "elsayedelmandoh.github.io/main/index.html")
 
 LEDGER_URL = ("https://raw.githubusercontent.com/elsayedelmandoh/"
-              "elsayedelmandoh.github.io/main/data/ledger.json")
+              "elsayedelmandoh/main/data/ledger.json")
 
 # The profile job runs the ledger fetch itself and hands this script the file it
 # just wrote, so the card is drawn from the same read as the site hero. Without
