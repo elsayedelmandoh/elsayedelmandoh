@@ -2,9 +2,9 @@
 
 Newest first, in every section: every table and list in this file runs from the newest item at the top to the oldest at the bottom.
 
-This index covers the account's 117 repositories: 110 public (102 of them not forks, 8 forks) and 7 private. They are grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. The 8 forks are listed under Projects, each labelled Fork, and their descriptions are the upstream project's own. One row, minimal-lm, links a private repository in the MinimalLM organisation; it carries the badge `private organisation` and is outside the count, so the tables hold 133 rows: 117 repositories, 11 pull requests, 4 open-source todos and that one organisation repository.
+This index covers the account's 116 repositories: 110 public (102 of them not forks, 8 forks) and 6 private. They are grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. The 8 forks are listed under Projects, each labelled Fork, and their descriptions are the upstream project's own. One row, minimal-lm, links a private repository in the MinimalLM organisation; it carries the badge `private organisation` and is outside the count, so the tables hold 132 rows: 116 repositories, 11 pull requests, 4 open-source todos and that one organisation repository.
 
-Every row carries a Type with five values: Project, Coursework, Fork, Profile or Idea. Notes and learning rows are Coursework, client deliveries are Project, forks and open pull requests are Fork, and merged pull requests are Project. By Type: 98 Project, 15 Coursework, 17 Fork, 2 Idea and 1 Profile. The hero figure of 98 projects is the 92 repository rows typed Project plus the 6 merged pull requests.
+Every row carries a Type with five values: Project, Coursework, Fork, Profile or Idea. Notes and learning rows are Coursework, client deliveries are Project, forks and open pull requests are Fork, and merged pull requests are Project. By Type: 98 Project, 14 Coursework, 17 Fork, 2 Idea and 1 Profile. The hero figure of 98 projects is the 92 repository rows typed Project plus the 6 merged pull requests.
 
 ## Contents
 
@@ -17,9 +17,9 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
   - [Open-source contributions, planned · 4](#open-source-contributions-planned-4-forks)
   - [Forks · 8](#forks-8-forks)
 - [Services · 7](#services-6-projects--1-coursework)
-- [Education · 37](#education-36-projects--1-coursework)
+- [Education · 36](#education-36-projects)
   - [Master's deliverables · 17](#masters-deliverables-17-projects)
-  - [Bachelor's deliverables · 20](#bachelors-deliverables-19-projects--1-coursework)
+  - [Bachelor's deliverables · 19](#bachelors-deliverables-19-projects)
 - [Certificates · 10](#certificates-10-coursework)
 - [Awards · 14](#awards-14-projects)
 - [Contact · 4](#contact-1-project--2-ideas--1-profile)
@@ -28,7 +28,7 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
 
 **Numbers on the site.** Every figure in the hero strip, with the line it is counted from:
 
-- **98 projects** = the 92 repository rows typed Project in this file plus the 6 rows under [Open-source contributions, merged](#open-source-contributions-merged-6-projects). That is every Project row here, and it is not the 117 repositories.
+- **98 projects** = the 92 repository rows typed Project in this file plus the 6 rows under [Open-source contributions, merged](#open-source-contributions-merged-6-projects). That is every Project row here, and it is not the 116 repositories.
 - **230 students taught AI** = 200 at IMSSG as Head of AI, 2024-2025, plus 30 at Huawei ICT Academy, Dec 2022 - Feb 2023; both numbers sit on that line of the strip.
 - **291 problems solved** = 128 on [LeetCode](https://leetcode.com/u/elsayedelmandoh7/) plus 114 on [HackerRank](https://www.hackerrank.com/profile/elsayedelmandoh7) plus 49 on [Deep-ML](https://github.com/elsayedelmandoh/deep-ml).
 - **52 certificates** = the 52 certificate rows in Plate 06 of docs/index.html: 52 entries and 56 image files, because a few certificates run to more than one page.
@@ -157,7 +157,7 @@ Forks of other people's repositories, kept for the contributions made in them. E
 | **[python-crash-course](https://github.com/elsayedelmandoh/python-crash-course)** | Coursework | Hands-On, Project-Based Introduction to Programming by Eric Matthes. |
 | **[bilingual-intent-chatbot](https://github.com/elsayedelmandoh/bilingual-intent-chatbot)** | Project | Intent chatbot over a small set of service and repair questions, in the browser or the terminal with no API keys: the bundled Keras model was trained on English only, and Arabic messages are matched against the Arabic intent patterns and return the paired reply. Keeps the original review-sentiment notebooks, including a bidirectional LSTM. |
 
-## Education (36 projects & 1 coursework)
+## Education (36 projects)
 
 ### Master's deliverables (17 projects)
 
@@ -181,11 +181,10 @@ Forks of other people's repositories, kept for the contributions made in them. E
 | **[csai810-multimodal-chatbot](https://github.com/elsayedelmandoh/csai810-multimodal-chatbot)** | Project | CSAI-810 course project: a chatbot that takes text and images together and reasons over the visual content. |
 | **[csai810-instructor-for-agentic-ai](https://github.com/elsayedelmandoh/csai810-instructor-for-agentic-ai)** | Project | CSAI-810 course project: an AI instructor for agentic AI, built with the Groq API and Gradio. |
 
-### Bachelor's deliverables (19 projects & 1 coursework)
+### Bachelor's deliverables (19 projects)
 
 | Repo | Type | Description |
 | --- | --- | --- |
-| **[face-recognition-attendance-system](https://github.com/elsayedelmandoh/face-recognition-attendance-system)** `private` | Coursework | Webcam face-recognition attendance, in a single notebook. |
 | **[academic-linkedup](https://github.com/elsayedelmandoh/academic-linkedup)** | Project | An academic networking platform for the Egyptian education sector: Django REST API, skill profiles, and cosine-similarity matching with an explained score for every match. Graduation project, 2024. |
 | **[hospital-management-system](https://github.com/elsayedelmandoh/hospital-management-system)** | Project | Hospital database schema with a Tkinter desktop front end. |
 | **[offline-mental-health-companion](https://github.com/elsayedelmandoh/offline-mental-health-companion)** | Project | An offline mental-health companion with sign-language accessibility: a safety screen first, then emotion-aware support, 28 coping exercises, and sign gloss and lessons. No account, no server, nothing leaves the device. |
