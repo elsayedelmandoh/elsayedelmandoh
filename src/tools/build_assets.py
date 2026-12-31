@@ -1,5 +1,5 @@
 """writes the static readme svgs into assets/ (stdlib only, offline, re-runnable).
-usage: python3 tools/build_assets.py"""
+usage: python3 src/tools/build_assets.py"""
 
 import sys
 import textwrap
@@ -8,7 +8,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from svgkit import Svg, text_width  # noqa: E402
 
-OUT = Path(__file__).resolve().parent.parent / "assets"
+OUT = Path(__file__).resolve().parents[2] / "assets"
 W = 1200
 REPO = "https://github.com/elsayedelmandoh/"
 
