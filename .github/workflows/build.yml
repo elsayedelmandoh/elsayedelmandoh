@@ -50,6 +50,12 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Render the repository catalogue from data/repos.json
+        if: env.HAS_TOKEN == 'true'
+        env:
+          SITE_PATH: site
+        run: python3 src/tools/catalogue.py --write
+
       - name: Read the platforms, write the ledger, push the site
         if: env.HAS_TOKEN == 'true'
         env:
@@ -81,8 +87,8 @@ jobs:
       - name: Commit changes
         if: env.HAS_TOKEN == 'true'
         run: |
-          git add data/ledger.json README.md assets/dark_mode.svg assets/light_mode.svg assets/generated \
-                  docs/repos.md assets/readme-hero-light.svg assets/readme-hero-dark.svg
+          git add data/ledger.json data/repos.json README.md assets/dark_mode.svg assets/light_mode.svg \
+                  assets/generated docs/repos.md assets/readme-hero-light.svg assets/readme-hero-dark.svg
           if git diff --cached --quiet; then
             echo "no changes"; exit 0
           fi
