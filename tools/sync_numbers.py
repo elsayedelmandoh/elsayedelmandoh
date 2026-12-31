@@ -31,7 +31,7 @@ README = ROOT / "repos" / "README.md"
 PROFILE_README = ROOT / "README.md"
 HEROES = [ROOT / "assets" / "readme-hero-light.svg", ROOT / "assets" / "readme-hero-dark.svg"]
 LEDGER_URL = ("https://raw.githubusercontent.com/elsayedelmandoh/"
-              "elsayedelmandoh.github.io/main/data/ledger.json")
+              "elsayedelmandoh/main/data/ledger.json")
 
 
 def ledger(path=None):
