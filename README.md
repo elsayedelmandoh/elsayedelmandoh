@@ -86,7 +86,7 @@
  <a href="https://www.superprof.com/engineer-with-two-years-experience-and-msc-teaches-python-machine-learning-and-data-analysis-students-and-beginners.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-superprof-dark.svg"><img alt="SUPERPROF: Tutoring profile" src="assets/badge-superprof-light.svg"></picture></a></p>
 
 <p align="center">
-<a href="https://elsayedelmandoh.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-portfolio-dark.svg"><img alt="PORTFOLIO" src="assets/chip-portfolio-light.svg"></picture></a> <a href="https://github.com/elsayedelmandoh/elsayedelmandoh/tree/main/repos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-repositories-dark.svg"><img alt="ALL REPOSITORIES" src="assets/chip-repositories-light.svg"></picture></a>
+<a href="https://elsayedelmandoh.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-portfolio-dark.svg"><img alt="PORTFOLIO" src="assets/chip-portfolio-light.svg"></picture></a> <a href="https://github.com/elsayedelmandoh/elsayedelmandoh/tree/main/docs/repos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-repositories-dark.svg"><img alt="ALL REPOSITORIES" src="assets/chip-repositories-light.svg"></picture></a>
 </p>
 
 <div align="center">
