@@ -1094,10 +1094,11 @@
    "description": "AI healthcare platform for faster diagnosis and remote consultation. 16th UGRF Competition.",
    "private": false,
    "site": {
-    "order": 0,
+    "order": 1,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "arabic-hybrid-rag",
@@ -1105,10 +1106,11 @@
    "description": "Hybrid retrieval over Arabic text: BM25 + bge-m3 + reranker feeding ALLaM-7B, with a Langfuse/LangSmith observability guide.",
    "private": false,
    "site": {
-    "order": 1,
+    "order": 2,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "cisc867-lightweight-speech-emotion-recognition",
@@ -1116,11 +1118,12 @@
    "description": "CISC 867 course project: six-class speech emotion recognition on RAVDESS, a 150k-parameter 1D CNN against an MFCC and SVM baseline.",
    "private": false,
    "site": {
-    "order": 2,
+    "order": 3,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
    },
-   "site_description": "CISC 867 project: six-class speech emotion recognition on RAVDESS, a 150k-parameter 1D CNN against an MFCC and SVM baseline."
+   "site_description": "CISC 867 project: six-class speech emotion recognition on RAVDESS, a 150k-parameter 1D CNN against an MFCC and SVM baseline.",
+   "fork": false
   },
   {
    "name": "cisc886-cloud-conversational-chatbot",
@@ -1128,11 +1131,12 @@
    "description": "CISC 886 course project: cloud-based conversational chatbot on AWS (EC2, EMR, S3), QLoRA fine-tuning with PySpark, served with Ollama and Open WebUI.",
    "private": false,
    "site": {
-    "order": 3,
+    "order": 4,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
    },
-   "site_description": "Cloud-based conversational chatbot on AWS (EC2, EMR, S3): QLoRA fine-tuning with PySpark, served with Ollama and Open WebUI."
+   "site_description": "Cloud-based conversational chatbot on AWS (EC2, EMR, S3): QLoRA fine-tuning with PySpark, served with Ollama and Open WebUI.",
+   "fork": false
   },
   {
    "name": "csai801-bike-availability-ensembles",
@@ -1140,11 +1144,12 @@
    "description": "CSAI-801 course project: predicting, one hour ahead, whether a Toronto bike-share station will be usable: available, at risk, or empty.",
    "private": false,
    "site": {
-    "order": 4,
+    "order": 5,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
    },
-   "site_description": "Predicting, one hour ahead, whether a Toronto bike-share station will be usable: available, at risk, or empty."
+   "site_description": "Predicting, one hour ahead, whether a Toronto bike-share station will be usable: available, at risk, or empty.",
+   "fork": false
   },
   {
    "name": "csai801-sentiment-sleuth",
@@ -1152,11 +1157,12 @@
    "description": "CSAI-801 course project: whether classical ML still holds up for sentiment, an SGD pipeline at 0.89 accuracy, built to run cheap.",
    "private": false,
    "site": {
-    "order": 5,
+    "order": 6,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
    },
-   "site_description": "Tests whether classical ML still holds up for sentiment: an SGD pipeline at 0.89 accuracy, built to run cheap."
+   "site_description": "Tests whether classical ML still holds up for sentiment: an SGD pipeline at 0.89 accuracy, built to run cheap.",
+   "fork": false
   },
   {
    "name": "rag-in-production-from-prototype-to-deployment",
@@ -1164,10 +1170,11 @@
    "description": "Six research notebooks that build a RAG pipeline piece by piece, then the package they feed.",
    "private": false,
    "site": {
-    "order": 6,
+    "order": 7,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "csai810-instructor-for-agentic-ai",
@@ -1175,11 +1182,12 @@
    "description": "CSAI-810 course project: an AI instructor for agentic AI, built with the Groq API and Gradio.",
    "private": false,
    "site": {
-    "order": 7,
+    "order": 8,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
    },
-   "site_description": "AI instructor for agentic AI, built with the Groq API and Gradio."
+   "site_description": "AI instructor for agentic AI, built with the Groq API and Gradio.",
+   "fork": false
   },
   {
    "name": "evaluating-language-models-for-harmful-prompt-detection",
@@ -1187,10 +1195,11 @@
    "description": "Compares Gemini 1.5 Flash and Claude 3 Sonnet on detecting harmful prompts, with LangChain and prompt engineering.",
    "private": false,
    "site": {
-    "order": 8,
+    "order": 9,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "skin-cancer-mnist",
@@ -1198,10 +1207,11 @@
    "description": "Developed a skin cancer detection model using the VGG16 architecture and the MNIST dataset of skin cancer images. The project involved data preparation,...",
    "private": false,
    "site": {
-    "order": 9,
+    "order": 10,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "semantic-search-lsi-labse",
@@ -1209,10 +1219,11 @@
    "description": "Semantic search over movie plots with LSI and LaBSE, 87% MAP. Built during a Widebot NLP programme.",
    "private": false,
    "site": {
-    "order": 10,
+    "order": 11,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "bilingual-intent-chatbot",
@@ -1220,10 +1231,11 @@
    "description": "Intent chatbot over a small set of service and repair questions, in the browser or the terminal with no API keys: the bundled Keras model was trained on English only, and Arabic messages are matched against the Arabic intent patterns and return the paired reply. Keeps the original review-sentiment notebooks, including a bidirectional LSTM.",
    "private": false,
    "site": {
-    "order": 11,
+    "order": 12,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "instagram-media-scraper",
@@ -1231,10 +1243,11 @@
    "description": "Scripts that pull media off Instagram: a single-reel downloader that takes a session id, and a Selenium flow that searches a handle or keyword and collects each post's images and videos. Needs your own logged-in session.",
    "private": false,
    "site": {
-    "order": 12,
+    "order": 13,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "childcare-vision-notebooks",
@@ -1242,10 +1255,11 @@
    "description": "Four computer-vision tasks around watching over a child: activity recognition, facial expression, clothing segmentation with a similarity pass, and child and caregiver detection with YOLOv8. The notebooks are the record; `src/childcare_vision` is the part that runs, one entry point per task.",
    "private": false,
    "site": {
-    "order": 13,
+    "order": 14,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "ubuntu-automated-customer-service",
@@ -1253,21 +1267,23 @@
    "description": "Developed a Transformer-based model and fine-tuned GPT-2 for building an automated customer service chatbot using the Ubuntu Dialogue Corpus. The...",
    "private": false,
    "site": {
-    "order": 14,
-    "group": "Jupyter Notebook",
-    "meta": "Jupyter Notebook"
-   }
-  },
-  {
-   "name": "detection-of-denial-of-service",
-   "url": "https://github.com/elsayedelmandoh/detection-of-denial-of-service",
-   "description": "Paper on denial-of-service attacks.",
-   "private": false,
-   "site": {
     "order": 15,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
+  },
+  {
+   "name": "sdn-dos-detection",
+   "url": "https://github.com/elsayedelmandoh/sdn-dos-detection",
+   "description": "Paper on denial-of-service attacks.",
+   "private": false,
+   "site": {
+    "order": 16,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   },
+   "fork": false
   },
   {
    "name": "devices-price-classification-system-using-python",
@@ -1275,10 +1291,11 @@
    "description": "Developed a Devices Price Classification System utilizing a pipeline that incorporates StandardScaler, SelectFromModel, and RandomForestClassifier,...",
    "private": false,
    "site": {
-    "order": 16,
+    "order": 17,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "gemilla",
@@ -1286,10 +1303,11 @@
    "description": "GemiLla is a Streamlit-based project that allows two conversational agents, Gemini and LLaMA, to engage in interactive discussions. It demonstrates the...",
    "private": false,
    "site": {
-    "order": 17,
+    "order": 18,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "sentiment-analysis-amazon-reviews-lstm",
@@ -1297,10 +1315,11 @@
    "description": "Developed sentiment analysis to classify Amazon reviews into positive or negative. Utilized NLTK for text preprocessing, TF-IDF for feature extraction,...",
    "private": false,
    "site": {
-    "order": 18,
+    "order": 19,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "medical-image-analysis-with-vgg16-resnet-cnn",
@@ -1308,10 +1327,11 @@
    "description": "Developed multi-models to analyze X-ray images for detecting diseases or abnormalities. Utilized VGG16 with a training accuracy of 74% and a test accuracy...",
    "private": false,
    "site": {
-    "order": 19,
+    "order": 20,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "code-evaluator",
@@ -1319,10 +1339,11 @@
    "description": "Streamlit app that reviews submitted code for task alignment, modularity and efficiency, and flags AI-generated solutions.",
    "private": false,
    "site": {
-    "order": 20,
+    "order": 21,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "ai-generated-blog-generator",
@@ -1330,21 +1351,23 @@
    "description": "Streamlit app that writes a blog post from a title using a text model and a matching image model.",
    "private": false,
    "site": {
-    "order": 21,
-    "group": "Jupyter Notebook",
-    "meta": "Jupyter Notebook"
-   }
-  },
-  {
-   "name": "recognition-id-eru",
-   "url": "https://github.com/elsayedelmandoh/recognition-id-eru",
-   "description": "Streamlit app that reads a university ID card with Tesseract OCR and returns the student's details as a table.",
-   "private": false,
-   "site": {
     "order": 22,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
+  },
+  {
+   "name": "eru-id-card-ocr",
+   "url": "https://github.com/elsayedelmandoh/eru-id-card-ocr",
+   "description": "Streamlit app that reads a university ID card with Tesseract OCR and returns the student's details as a table.",
+   "private": false,
+   "site": {
+    "order": 23,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   },
+   "fork": false
   },
   {
    "name": "dashboard-electropi",
@@ -1352,10 +1375,11 @@
    "description": "Streamlit dashboards over an organisation's platform data: activity, subscriptions, course completion, capstone evaluation and grants.",
    "private": false,
    "site": {
-    "order": 23,
+    "order": 24,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "market-segmentation-with-a-dense-neural-network",
@@ -1363,10 +1387,11 @@
    "description": "Developed a neural network with 4 Dense layers for market segmentation using customer data. The model achieved a mean absolute error of 2.8181 on training...",
    "private": false,
    "site": {
-    "order": 24,
+    "order": 25,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "twitter-disaster-classifier",
@@ -1374,10 +1399,11 @@
    "description": "Developed a sentiment analysis pipeline to classify disaster tweets. Utilized NLTK for preprocessing, and fine-tuned the TF-IDF vectorizer and Naive Bayes...",
    "private": false,
    "site": {
-    "order": 25,
+    "order": 26,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "customer-segmentation",
@@ -1385,10 +1411,11 @@
    "description": "Developed a K-means clustering model for customer segmentation and personalization in an e-commerce context. Utilized PCA for dimensionality reduction and...",
    "private": false,
    "site": {
-    "order": 26,
+    "order": 27,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "detect-terrorists",
@@ -1396,10 +1423,11 @@
    "description": "YOLOv8x model that separates civilians from armed individuals and detects weapons. Air Defense College competition.",
    "private": false,
    "site": {
-    "order": 27,
+    "order": 28,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "airbnb-listing-eda",
@@ -1407,21 +1435,23 @@
    "description": "Performed an exploratory data analysis on the Airbnb listings dataset for Amsterdam, revealing that the highest average prices were recorded in 2023, while...",
    "private": false,
    "site": {
-    "order": 28,
-    "group": "Jupyter Notebook",
-    "meta": "Jupyter Notebook"
-   }
-  },
-  {
-   "name": "tic-tac-toc",
-   "url": "https://github.com/elsayedelmandoh/tic-tac-toc",
-   "description": "Tic-tac-toe on a 3x3 board, three in a row to win.",
-   "private": false,
-   "site": {
     "order": 29,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
+  },
+  {
+   "name": "tic-tac-toe",
+   "url": "https://github.com/elsayedelmandoh/tic-tac-toe",
+   "description": "Tic-tac-toe on a 3x3 board, three in a row to win.",
+   "private": false,
+   "site": {
+    "order": 30,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   },
+   "fork": false
   },
   {
    "name": "arabic-summarization-mt5",
@@ -1429,10 +1459,11 @@
    "description": "Fine-tuned mT5-base for Arabic abstractive summarization, run from the command line on a CPU with no GPU and no API key: a paragraph in, a short summary out, scored with ROUGE on the competition validation set (R-1 0.10, R-2 0.02, R-L 0.08).",
    "private": false,
    "site": {
-    "order": 30,
+    "order": 31,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "brazilian-e-commerce",
@@ -1440,10 +1471,11 @@
    "description": "Predicts whether a Brazilian marketplace order ends with a satisfied customer, from the order's own numbers, with a Streamlit app on top.",
    "private": false,
    "site": {
-    "order": 31,
+    "order": 32,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "personal-assistant-speech-text",
@@ -1451,11 +1483,12 @@
    "description": "Streamlit assistant that answers with Gemini (gemini-flash-latest, through its OpenAI-compatible endpoint), takes a spoken or typed question, and reads the reply back with pyttsx3.",
    "private": false,
    "site": {
-    "order": 32,
+    "order": 33,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
    },
-   "site_description": "Developed Personal Assistant using OpenAI GPT-3 integrates AI-driven text and speech interactions. This tool offers intelligent responses through both..."
+   "site_description": "Developed Personal Assistant using OpenAI GPT-3 integrates AI-driven text and speech interactions. This tool offers intelligent responses through both...",
+   "fork": false
   },
   {
    "name": "ocr-cnn",
@@ -1463,21 +1496,23 @@
    "description": "Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets.",
    "private": false,
    "site": {
-    "order": 33,
-    "group": "Jupyter Notebook",
-    "meta": "Jupyter Notebook"
-   }
-  },
-  {
-   "name": "face-recognition-attendance-system",
-   "url": "https://github.com/elsayedelmandoh/face-recognition-attendance-system",
-   "description": "Webcam face-recognition attendance, in a single notebook.",
-   "private": false,
-   "site": {
     "order": 34,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
+  },
+  {
+   "name": "face-recognition-attendance-system",
+   "url": null,
+   "description": "Webcam face-recognition attendance, in a single notebook.",
+   "private": true,
+   "site": {
+    "order": 35,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   },
+   "fork": false
   },
   {
    "name": "huawei-ict-academy-ai-instructor",
@@ -1485,10 +1520,11 @@
    "description": "Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023.",
    "private": false,
    "site": {
-    "order": 35,
+    "order": 36,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "python-crash-course",
@@ -1496,10 +1532,11 @@
    "description": "Hands-On, Project-Based Introduction to Programming by Eric Matthes.",
    "private": false,
    "site": {
-    "order": 36,
+    "order": 37,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "python-for-data-science-ai-development",
@@ -1507,10 +1544,11 @@
    "description": "Python for Data Science, AI & Development on Coursera.",
    "private": false,
    "site": {
-    "order": 37,
+    "order": 38,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "aws-ml-coding",
@@ -1518,10 +1556,11 @@
    "description": "Course work from an AWS machine-learning program, kept as notebooks: three modules, the module labs, a linear-regression lab, and a Python-for-AI set.",
    "private": false,
    "site": {
-    "order": 38,
+    "order": 39,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "deep-ml",
@@ -1529,11 +1568,12 @@
    "description": "Python problem solving: 291 solutions across LeetCode (128), HackerRank (114) and Deep-ML (49), with a full index in INDEX.md.",
    "private": false,
    "site": {
-    "order": 39,
+    "order": 40,
     "group": "Jupyter Notebook",
     "meta": "Python"
    },
-   "site_description": "Python problem solving: LeetCode, HackerRank and Deep-ML solutions, with a full index in INDEX.md."
+   "site_description": "Python problem solving: LeetCode, HackerRank and Deep-ML solutions, with a full index in INDEX.md.",
+   "fork": false
   },
   {
    "name": "natural-language-processing",
@@ -1541,10 +1581,11 @@
    "description": "NLP notebooks in Python, from the basics to advanced text processing.",
    "private": false,
    "site": {
-    "order": 40,
+    "order": 41,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "unsupervised-machine-learning",
@@ -1552,10 +1593,11 @@
    "description": "Unsupervised-learning notebooks: k-means, PCA and t-SNE.",
    "private": false,
    "site": {
-    "order": 41,
+    "order": 42,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "artificial-neural-networks",
@@ -1563,10 +1605,11 @@
    "description": "Neural networks built three ways: from scratch in NumPy, in TensorFlow and in PyTorch.",
    "private": false,
    "site": {
-    "order": 42,
+    "order": 43,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "deep-neural-networks",
@@ -1574,10 +1617,11 @@
    "description": "Deep-learning notebooks: data preparation, CNNs, LSTMs, embeddings and inference.",
    "private": false,
    "site": {
-    "order": 43,
+    "order": 44,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "computer-vision",
@@ -1585,10 +1629,11 @@
    "description": "Computer-vision notebooks in Python, from image basics to advanced processing.",
    "private": false,
    "site": {
-    "order": 44,
+    "order": 45,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "supervised-machine-learning",
@@ -1596,10 +1641,11 @@
    "description": "Supervised-learning notebooks, classification and regression, with PyCaret examples.",
    "private": false,
    "site": {
-    "order": 45,
+    "order": 46,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "explority-data-analysis",
@@ -1607,10 +1653,11 @@
    "description": "Exploratory data analysis notebooks: techniques for finding structure in a dataset.",
    "private": false,
    "site": {
-    "order": 46,
+    "order": 47,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "python",
@@ -1618,10 +1665,11 @@
    "description": "Python scripts and examples, from beginner exercises upward.",
    "private": false,
    "site": {
-    "order": 47,
+    "order": 48,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "library-db-system",
@@ -1629,10 +1677,11 @@
    "description": "Library database design: logical ERD, physical schema, class diagram and the SQL.",
    "private": false,
    "site": {
-    "order": 48,
+    "order": 49,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
-   }
+   },
+   "fork": false
   },
   {
    "name": "cisc856-sarsa-vs-q-learning",
@@ -1640,11 +1689,12 @@
    "description": "CISC 856 course project: SARSA and Q-learning on a 10x9 gridworld.",
    "private": false,
    "site": {
-    "order": 49,
+    "order": 50,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
    },
-   "site_description": "SARSA and Q-learning on a 10x9 gridworld."
+   "site_description": "SARSA and Q-learning on a 10x9 gridworld.",
+   "fork": false
   },
   {
    "name": "cisc839-review-effort-clustering-and-classification",
@@ -1652,11 +1702,12 @@
    "description": "CISC 839 course project: PR review-effort analysis with k-means and TF-IDF on the MSR 2026 mining-challenge dataset.",
    "private": false,
    "site": {
-    "order": 50,
+    "order": 51,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
    },
-   "site_description": "PR review-effort analysis with k-means and TF-IDF on the MSR 2026 mining-challenge dataset."
+   "site_description": "PR review-effort analysis with k-means and TF-IDF on the MSR 2026 mining-challenge dataset.",
+   "fork": false
   },
   {
    "name": "cisc839-merge-time-of-agentic-pull-requests",
@@ -1664,11 +1715,12 @@
    "description": "CISC 839 course project: regression and survival analysis of AI- versus human-authored pull requests, where AI PRs merge 79.5% faster.",
    "private": false,
    "site": {
-    "order": 51,
+    "order": 52,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
    },
-   "site_description": "Regression and survival analysis of AI- versus human-authored pull requests; AI PRs merge 79.5% faster."
+   "site_description": "Regression and survival analysis of AI- versus human-authored pull requests; AI PRs merge 79.5% faster.",
+   "fork": false
   },
   {
    "name": "cisc839-review-effort-agentic-vs-human-prs",
@@ -1676,11 +1728,12 @@
    "description": "CISC 839 course project: whether AI-authored pull requests need more review effort, EDA, hypothesis tests and OLS on 27,640 PRs.",
    "private": false,
    "site": {
-    "order": 52,
+    "order": 53,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
    },
-   "site_description": "Whether AI-authored pull requests need more review effort: EDA, hypothesis tests and OLS on 27,640 PRs."
+   "site_description": "Whether AI-authored pull requests need more review effort: EDA, hypothesis tests and OLS on 27,640 PRs.",
+   "fork": false
   },
   {
    "name": "personal-assistant-chatbot",
@@ -1688,11 +1741,12 @@
    "description": "Semester 6 NLP coursework.",
    "private": false,
    "site": {
-    "order": 53,
+    "order": 56,
     "group": "Python",
     "meta": "Python"
    },
-   "site_description": "A Siri-style personal assistant that runs offline: 24 intents, rule-based date parsing, a dialogue manager with slot filling and confirmations, and skills that write reminders, calendar events, drafts and notes. 82.2% held-out intent accuracy, 37/37 slot cases, 24/24 scripted dialogues, 66 tests."
+   "site_description": "A Siri-style personal assistant that runs offline: 24 intents, rule-based date parsing, a dialogue manager with slot filling and confirmations, and skills that write reminders, calendar events, drafts and notes. 82.2% held-out intent accuracy, 37/37 slot cases, 24/24 scripted dialogues, 66 tests.",
+   "fork": false
   },
   {
    "name": "dandy-walker-image-processing",
@@ -1700,11 +1754,12 @@
    "description": "Written reports on Dandy-Walker malformation and its image processing.",
    "private": false,
    "site": {
-    "order": 54,
+    "order": 57,
     "group": "Python",
     "meta": "Python"
    },
-   "site_description": "Image-processing pipeline for brain MRI: eleven denoising, deblurring, contrast and gray-level slicing steps, Otsu and multi-level Otsu segmentation, and five metrics per run, scored on 60 public slices across three degradations (1,800 runs) and worked through on a public Dandy-Walker case image."
+   "site_description": "Image-processing pipeline for brain MRI: eleven denoising, deblurring, contrast and gray-level slicing steps, Otsu and multi-level Otsu segmentation, and five metrics per run, scored on 60 public slices across three degradations (1,800 runs) and worked through on a public Dandy-Walker case image.",
+   "fork": false
   },
   {
    "name": "qatar-events-scraper",
@@ -1712,10 +1767,11 @@
    "description": "Scraper for the Visit Qatar events calendar: 20 cards parsed into 10 unique events with venue, coordinates and dates, written to JSON and SQLite, plus a report on the four other sites.",
    "private": false,
    "site": {
-    "order": 55,
+    "order": 58,
     "group": "Python",
     "meta": "Python"
-   }
+   },
+   "fork": false
   },
   {
    "name": "ammit-agent-sentinel",
@@ -1723,10 +1779,11 @@
    "description": "The written design of an ITC 2026 entry, plus the sentinel protocol built and measured: 5 of 5 injections caught at the first reasoning step, 3 killed automatically, 0 of the 5 clean documents flagged.",
    "private": false,
    "site": {
-    "order": 56,
+    "order": 59,
     "group": "Python",
     "meta": "Python"
-   }
+   },
+   "fork": false
   },
   {
    "name": "storefront-concierge",
@@ -1734,10 +1791,11 @@
    "description": "Arabic product-enquiry assistant for an online beauty store: answers from the shop's own catalog and policies, shows the source under every reply, and abstains instead of guessing. Ships twice: PyTorch with multilingual-e5-small on Gradio, and the same retrieval in the browser through Pyodide.",
    "private": false,
    "site": {
-    "order": 57,
+    "order": 60,
     "group": "Python",
     "meta": "Python"
-   }
+   },
+   "fork": false
   },
   {
    "name": "viewing-desk",
@@ -1745,10 +1803,11 @@
    "description": "Photo-aware Arabic enquiry desk for estate agencies: a buyer sends a question with a photo, the desk says in one line what the photo shows, matches the question to the agency's listings with sources, and books a viewing when one fits. Sample inventory of 25 listings.",
    "private": false,
    "site": {
-    "order": 58,
+    "order": 61,
     "group": "Python",
     "meta": "Python"
-   }
+   },
+   "fork": false
   },
   {
    "name": "rate-limiter",
@@ -1756,10 +1815,11 @@
    "description": "Thread-safe API rate limiting in Python: a sliding window per client and endpoint, and a token bucket with time-based refill, behind one interface, with a measured offered-load benchmark.",
    "private": false,
    "site": {
-    "order": 59,
+    "order": 62,
     "group": "Python",
     "meta": "Python"
-   }
+   },
+   "fork": false
   },
   {
    "name": "egyptian-tts-tiny-voca",
@@ -1767,10 +1827,11 @@
    "description": "Egyptian Arabic and MSA text to speech on the CPU through ONNX Runtime, with samples and measured speed.",
    "private": false,
    "site": {
-    "order": 60,
+    "order": 63,
     "group": "Python",
     "meta": "Python"
-   }
+   },
+   "fork": false
   },
   {
    "name": "egyptian-dialect-agent",
@@ -1778,32 +1839,35 @@
    "description": "Voice agent on a CPU: faster-whisper hears the question, Jais-3-7B or Karnak-6B answers, tiny-voca speaks it back.",
    "private": false,
    "site": {
-    "order": 61,
+    "order": 64,
     "group": "Python",
     "meta": "Python"
-   }
+   },
+   "fork": false
   },
   {
-   "name": "orchestrate-hackerrank",
-   "url": "https://github.com/elsayedelmandoh/orchestrate-hackerrank",
+   "name": "campaign-budget-agent",
+   "url": "https://github.com/elsayedelmandoh/campaign-budget-agent",
    "description": "HackerRank Orchestrate December 2026 entry: a campaign budget agent that splits each client's remaining ad budget across 30 campaigns, with its evaluator, reports and the three submission files, plus the five archived practice editions.",
    "private": false,
    "site": {
-    "order": 62,
+    "order": 65,
     "group": "Python",
     "meta": "Python"
-   }
+   },
+   "fork": false
   },
   {
-   "name": "planetx-nasa26",
-   "url": "https://github.com/elsayedelmandoh/planetx-nasa26",
+   "name": "spherex-sky-blinker",
+   "url": "https://github.com/elsayedelmandoh/spherex-sky-blinker",
    "description": "Web tool that blinks SPHEREx sky images over time, built for the 2026 NASA Space Apps Challenge.",
    "private": false,
    "site": {
-    "order": 63,
+    "order": 66,
     "group": "Python",
     "meta": "Python"
-   }
+   },
+   "fork": false
   },
   {
    "name": "spaceeye-geoai",
@@ -1811,10 +1875,11 @@
    "description": "Ranks 12 coded R7 compounds for an inspection committee from free satellite data, with a Streamlit dashboard and a hybrid RAG chatbot.",
    "private": false,
    "site": {
-    "order": 64,
+    "order": 67,
     "group": "Python",
     "meta": "Python"
-   }
+   },
+   "fork": false
   },
   {
    "name": "cisc856-atari-rl-benchmarking",
@@ -1822,11 +1887,12 @@
    "description": "CISC 856 course project: reproducible DQN, PPO and DiscreteSAC benchmarks on Atari 2600, with a proposal and a final report.",
    "private": false,
    "site": {
-    "order": 65,
+    "order": 68,
     "group": "Python",
     "meta": "Python"
    },
-   "site_description": "Reproducible DQN, PPO and DiscreteSAC benchmarks on Atari 2600, with playback, diagnostics and TensorBoard logs."
+   "site_description": "Reproducible DQN, PPO and DiscreteSAC benchmarks on Atari 2600, with playback, diagnostics and TensorBoard logs.",
+   "fork": false
   },
   {
    "name": "csai810-russ-rag-tutor",
@@ -1834,11 +1900,12 @@
    "description": "CSAI-810 course graduation project: offline RAG tutor that ingests course PDFs and answers with citations, scoped to the student's own material.",
    "private": false,
    "site": {
-    "order": 66,
+    "order": 69,
     "group": "Python",
     "meta": "Python"
    },
-   "site_description": "Offline RAG tutor that ingests course PDFs and answers with citations, scoped to the student's own material."
+   "site_description": "Offline RAG tutor that ingests course PDFs and answers with citations, scoped to the student's own material.",
+   "fork": false
   },
   {
    "name": "csai810-grounded-web-search",
@@ -1846,11 +1913,12 @@
    "description": "CSAI-810 course project: a Gradio app that combines Google Search with Gemini for grounded, contextual answers.",
    "private": false,
    "site": {
-    "order": 67,
+    "order": 70,
     "group": "Python",
     "meta": "Python"
    },
-   "site_description": "Gradio app that combines Google Search with Gemini for grounded, contextual answers."
+   "site_description": "Gradio app that combines Google Search with Gemini for grounded, contextual answers.",
+   "fork": false
   },
   {
    "name": "csai810-multimodal-chatbot",
@@ -1858,22 +1926,24 @@
    "description": "CSAI-810 course project: a chatbot that takes text and images together and reasons over the visual content.",
    "private": false,
    "site": {
-    "order": 68,
+    "order": 71,
     "group": "Python",
     "meta": "Python"
    },
-   "site_description": "Chatbot that takes text and images together and reasons over the visual content."
+   "site_description": "Chatbot that takes text and images together and reasons over the visual content.",
+   "fork": false
   },
   {
    "name": "red-blue-campaign-sim",
-   "url": "https://github.com/elsayedelmandoh/red-blue-campaign-sim",
+   "url": null,
    "description": "Horus implementation: a red team that runs a watermarked campaign in four phases from a few controlled accounts, and a blue team that scores coordination from text similarity, posting timing and the interaction graph, with account profiling and DFIR forensics, on Arabic and English text. `loop` runs both sides round after round, each adapting to the other.",
    "private": true,
    "site": {
-    "order": 69,
+    "order": 72,
     "group": "Python",
     "meta": "Python"
-   }
+   },
+   "fork": false
   },
   {
    "name": "friend-recommender",
@@ -1881,21 +1951,23 @@
    "description": "Seven recommender models on the public Last.fm Asia graph, evaluated against each other, with the figures and the sources in the repository.",
    "private": false,
    "site": {
-    "order": 70,
+    "order": 73,
     "group": "Python",
     "meta": "Python"
-   }
+   },
+   "fork": false
   },
   {
-   "name": "egyptian-dialect-asr-paper",
-   "url": "https://github.com/elsayedelmandoh/egyptian-dialect-asr-paper",
+   "name": "egyptian-dialect-asr",
+   "url": "https://github.com/elsayedelmandoh/egyptian-dialect-asr",
    "description": "Entry abstract for the 8th Military Technical College competition (AIC-2) on Arabic speech recognition for the Egyptian dialect in noisy, overlapping audio. The abstract and the competition's own forms are kept, beside a separate implementation: Whisper tiny adapted on the MGB-3 Egyptian Arabic mirror, scored on clean, noise and overlap conditions.",
    "private": false,
    "site": {
-    "order": 71,
+    "order": 74,
     "group": "Python",
     "meta": "Python"
-   }
+   },
+   "fork": false
   },
   {
    "name": "automated-ml",
@@ -1903,10 +1975,11 @@
    "description": "AutoML platform covering the whole model lifecycle for classification and regression, no code required.",
    "private": false,
    "site": {
-    "order": 72,
+    "order": 75,
     "group": "Python",
     "meta": "Python"
-   }
+   },
+   "fork": false
   },
   {
    "name": "automated-eda",
@@ -1914,10 +1987,11 @@
    "description": "AutoEDA platform that runs the full exploratory analysis lifecycle, from data acquisition to visualisation.",
    "private": false,
    "site": {
-    "order": 73,
+    "order": 76,
     "group": "Python",
     "meta": "Python"
-   }
+   },
+   "fork": false
   },
   {
    "name": "medical-intent-chatbot",
@@ -1925,10 +1999,11 @@
    "description": "Medical Q&A bot over 19 intents: a bag-of-words sentence, a three-layer PyTorch classifier, a reply from the matched intent's list, and a 0.75 confidence gate that says it does not understand instead of guessing.",
    "private": false,
    "site": {
-    "order": 74,
+    "order": 77,
     "group": "Python",
     "meta": "Python"
-   }
+   },
+   "fork": false
   },
   {
    "name": "card-match-game",
@@ -1936,11 +2011,12 @@
    "description": "Card game in two builds with the same rules: the original Tkinter window and a Gradio version that runs in a browser. 36-card deck, four cards a side, Play swaps a random card from each row, three passes end it.",
    "private": false,
    "site": {
-    "order": 75,
+    "order": 78,
     "group": "Python",
     "meta": "Python"
    },
-   "site_description": "Card-matching game in Tkinter, hand against the deck."
+   "site_description": "Card-matching game in Tkinter, hand against the deck.",
+   "fork": false
   },
   {
    "name": "attendance-management-system",
@@ -1948,10 +2024,11 @@
    "description": "Face-recognition attendance: faces are encoded, matched against a known set and logged to a sheet.",
    "private": false,
    "site": {
-    "order": 76,
+    "order": 79,
     "group": "Python",
     "meta": "Python"
-   }
+   },
+   "fork": false
   },
   {
    "name": "imssg-head-of-artificial-intelligence",
@@ -1959,10 +2036,11 @@
    "description": "Classroom material from the AI programme I ran as Head of AI at International Modern School Sayed Galal, 2024-2025.",
    "private": false,
    "site": {
-    "order": 77,
+    "order": 80,
     "group": "Python",
     "meta": "Python"
-   }
+   },
+   "fork": false
   },
   {
    "name": "hospital-management-system",
@@ -1970,10 +2048,11 @@
    "description": "Hospital database schema with a Tkinter desktop front end.",
    "private": false,
    "site": {
-    "order": 78,
+    "order": 81,
     "group": "Python",
     "meta": "Python"
-   }
+   },
+   "fork": false
   },
   {
    "name": "rio-game",
@@ -1981,10 +2060,11 @@
    "description": "Small Python game with a bot opponent.",
    "private": false,
    "site": {
-    "order": 79,
+    "order": 82,
     "group": "Python",
     "meta": "Python"
-   }
+   },
+   "fork": false
   },
   {
    "name": "cisc856-monte-carlo-control",
@@ -1992,11 +2072,12 @@
    "description": "CISC 856 course project: four Monte Carlo RL algorithms on a 3x4 gridworld, exploring starts, epsilon-greedy and off-policy weighted importance sampling.",
    "private": false,
    "site": {
-    "order": 80,
+    "order": 83,
     "group": "Python",
     "meta": "Python"
    },
-   "site_description": "Four Monte Carlo RL algorithms on a 3x4 gridworld: exploring starts, epsilon-greedy and off-policy weighted importance sampling."
+   "site_description": "Four Monte Carlo RL algorithms on a 3x4 gridworld: exploring starts, epsilon-greedy and off-policy weighted importance sampling.",
+   "fork": false
   },
   {
    "name": "cisc856-gridworld-mdp",
@@ -2004,22 +2085,24 @@
    "description": "CISC 856 course project: gridworld MDP solved with a linear system, value iteration and policy iteration.",
    "private": false,
    "site": {
-    "order": 81,
+    "order": 84,
     "group": "Python",
     "meta": "Python"
    },
-   "site_description": "Gridworld MDP solved with a linear system, value iteration and policy iteration."
+   "site_description": "Gridworld MDP solved with a linear system, value iteration and policy iteration.",
+   "fork": false
   },
   {
    "name": "blueprint",
-   "url": "https://github.com/elsayedelmandoh/blueprint",
+   "url": null,
    "description": "Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own.",
    "private": true,
    "site": {
-    "order": 82,
+    "order": 85,
     "group": "Python",
     "meta": "Python"
-   }
+   },
+   "fork": false
   },
   {
    "name": "elsayedelmandoh",
@@ -2027,10 +2110,11 @@
    "description": "Profile README.",
    "private": false,
    "site": {
-    "order": 83,
+    "order": 86,
     "group": "Python",
     "meta": "Python"
-   }
+   },
+   "fork": false
   },
   {
    "name": "military-news-sentiment",
@@ -2038,10 +2122,11 @@
    "description": "The ITC 2023 proposal, plus a pipeline over public news: 126 headlines sorted into politics-only and military, scored with VADER, with a hand-labelled precision and recall check.",
    "private": false,
    "site": {
-    "order": 84,
+    "order": 87,
     "group": "Python",
     "meta": "Python"
-   }
+   },
+   "fork": false
   },
   {
    "name": "passive-recon-orchestrator",
@@ -2049,10 +2134,11 @@
    "description": "The orchestration slice of a multi-agent reconnaissance system, built and run: scope validator, DNS, certificate transparency and RDAP agents, and the cross-check between sources. Two public targets in 2.39 s.",
    "private": false,
    "site": {
-    "order": 85,
+    "order": 88,
     "group": "Python",
     "meta": "Python"
-   }
+   },
+   "fork": false
   },
   {
    "name": "smart-farming",
@@ -2060,11 +2146,12 @@
    "description": "ADC 2023 entry (project 359) built out as software that runs: saliency proposals feed a nine-class insect classifier on a frozen ResNet-18 embedding, 0.678 held-out accuracy and 0.661 macro-F1 with a 0.926 pest-versus-non-target AUC, then camera-to-head geometry for the laser angles, 2.82 mm rms aim error at 0.62 m. The threshold sweep, the Gradio app and the demo video report where it fails at field scale.",
    "private": false,
    "site": {
-    "order": 86,
+    "order": 89,
     "group": "Python",
     "meta": "Python"
    },
-   "site_description": "ADC 2023 entry (project 359): zero-pesticide farming with free electricity."
+   "site_description": "ADC 2023 entry (project 359): zero-pesticide farming with free electricity.",
+   "fork": false
   },
   {
    "name": "space-food-3d-printing",
@@ -2072,21 +2159,23 @@
    "description": "\"Power of 3D\": a Global Sustainability Space Challenge application proposing 3D-printed food for astronauts, with a slicing and material estimate of what one printed portion would cost.",
    "private": false,
    "site": {
-    "order": 87,
+    "order": 90,
     "group": "Python",
     "meta": "Python"
-   }
+   },
+   "fork": false
   },
   {
-   "name": "laser-targeting-robot",
-   "url": "https://github.com/elsayedelmandoh/laser-targeting-robot",
+   "name": "laser-targeting-simulation",
+   "url": "https://github.com/elsayedelmandoh/laser-targeting-simulation",
    "description": "Record of entry R07, AI-Laser Weapon, for Change Makers 2023 from Egyptian Russian University: what the entry was for and the competition it was submitted to. No design material in the repository.",
    "private": false,
    "site": {
-    "order": 88,
+    "order": 93,
     "group": "No language",
     "meta": "No language"
-   }
+   },
+   "fork": false
   },
   {
    "name": "eleven-one",
@@ -2094,10 +2183,11 @@
    "description": "Working record for the Eleven One brand as it stood on 12 December 2026: the decisions and the checks behind them, the questions still open, and the logo and palette artwork the identity was chosen from. Not a finished brand book.",
    "private": true,
    "site": {
-    "order": 89,
+    "order": 94,
     "group": "No language",
     "meta": "No language"
-   }
+   },
+   "fork": false
   },
   {
    "name": "offline-mental-health-companion",
@@ -2105,10 +2195,11 @@
    "description": "An offline mental-health companion with sign-language accessibility: a safety screen first, then emotion-aware support, 28 coping exercises, and sign gloss and lessons. No account, no server, nothing leaves the device.",
    "private": false,
    "site": {
-    "order": 90,
+    "order": 95,
     "group": "No language",
     "meta": "No language"
-   }
+   },
+   "fork": false
   },
   {
    "name": "pharmacy-management-system",
@@ -2116,10 +2207,11 @@
    "description": "Pharmacy management system built from an IS202 system analysis: batch-level stock with FEFO expiry handling, orders, invoices, cash and card payments, supplier orders, payroll and daily reports, over SQLite.",
    "private": false,
    "site": {
-    "order": 91,
+    "order": 96,
     "group": "No language",
     "meta": "No language"
-   }
+   },
+   "fork": false
   },
   {
    "name": "arduino-menu",
@@ -2127,10 +2219,11 @@
    "description": "Arduino menu on a screen, scrolled and set with a rotary encoder.",
    "private": false,
    "site": {
-    "order": 92,
+    "order": 97,
     "group": "No language",
     "meta": "No language"
-   }
+   },
+   "fork": false
   },
   {
    "name": "openhalal",
@@ -2138,10 +2231,11 @@
    "description": "Fork of sTUNTOW/openhalal: explainable halal screening of food ingredient lists in 9 languages, open rules in Python and JavaScript, which never says halal without a stated rule. His pull request on Arabic false alarms, \"contains no pork\" and \"alcohol-free\", is open (#64).",
    "private": false,
    "site": {
-    "order": 93,
+    "order": 98,
     "group": "No language",
     "meta": "No language"
-   }
+   },
+   "fork": true
   },
   {
    "name": "shamy-arqam",
@@ -2149,10 +2243,11 @@
    "description": "Fork of omarelshamy25x/shamy-arqam: Arabic digits and separators, number parsing, and numbers written out in Egyptian Arabic, in pure Python. His pull request adding `find_digits()` and building `digit_style()` on it is merged (#8).",
    "private": false,
    "site": {
-    "order": 94,
+    "order": 99,
     "group": "No language",
     "meta": "No language"
-   }
+   },
+   "fork": true
   },
   {
    "name": "shamy-arabic-nlp",
@@ -2160,10 +2255,11 @@
    "description": "Fork of omarelshamy25x/shamy-arabic-nlp: Arabic text normalization, Arabizi (Latin chat Arabic) to Arabic script, and a dialect-classifier baseline, in pure Python. Two of his lexicon pull requests are merged: six everyday Egyptian words (#474) and six everyday words (#476).",
    "private": false,
    "site": {
-    "order": 95,
+    "order": 100,
     "group": "No language",
     "meta": "No language"
-   }
+   },
+   "fork": true
   },
   {
    "name": "camel_tools",
@@ -2171,10 +2267,11 @@
    "description": "Fork of CAMeL-Lab/camel_tools, the CAMeL Lab's suite of Arabic NLP tools. His pull request documenting the Analyzer backoff modes is open (#179).",
    "private": false,
    "site": {
-    "order": 96,
+    "order": 101,
     "group": "No language",
     "meta": "No language"
-   }
+   },
+   "fork": true
   },
   {
    "name": "Maha",
@@ -2182,21 +2279,23 @@
    "description": "Fork of TRoboto/Maha, an Arabic text-processing library. Two pull requests of his are open: raising the typing-extensions constraint (#110) and bumping retired action pins so CI runs again (#111).",
    "private": false,
    "site": {
-    "order": 97,
+    "order": 102,
     "group": "No language",
     "meta": "No language"
-   }
+   },
+   "fork": true
   },
   {
    "name": "horus",
-   "url": "https://github.com/elsayedelmandoh/horus",
+   "url": null,
    "description": "Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation.",
    "private": true,
    "site": {
-    "order": 98,
+    "order": 103,
     "group": "No language",
     "meta": "No language"
-   }
+   },
+   "fork": false
   },
   {
    "name": "ofinTech-Desk",
@@ -2204,10 +2303,11 @@
    "description": "A fork of OfinTech's desk project. My pull request folds Arabic once before the search runs, so a word is found however it was written; merged as #140.",
    "private": false,
    "site": {
-    "order": 99,
+    "order": 104,
     "group": "No language",
     "meta": "No language"
-   }
+   },
+   "fork": true
   },
   {
    "name": "arabic-meeting-interpreter",
@@ -2215,10 +2315,11 @@
    "description": "Live interpreter in both directions: Arabic speech to English voice in the meeting, and the meeting's English audio back to Arabic text and speech.",
    "private": false,
    "site": {
-    "order": 100,
+    "order": 105,
     "group": "HTML",
     "meta": "HTML"
-   }
+   },
+   "fork": false
   },
   {
    "name": "text-emotion-classifier",
@@ -2226,10 +2327,11 @@
    "description": "Three-way classification of short social posts into negative, neutral or positive: TF-IDF and Naive Bayes at 94% validation and 91% test, against an LSTM at 92% and 93%.",
    "private": false,
    "site": {
-    "order": 101,
+    "order": 106,
     "group": "HTML",
     "meta": "HTML"
-   }
+   },
+   "fork": false
   },
   {
    "name": "elsayedelmandoh.github.io",
@@ -2237,21 +2339,23 @@
    "description": "Portfolio site, served on GitHub Pages.",
    "private": false,
    "site": {
-    "order": 102,
+    "order": 107,
     "group": "HTML",
     "meta": "HTML"
-   }
+   },
+   "fork": false
   },
   {
-   "name": "self-driving-car",
-   "url": "https://github.com/elsayedelmandoh/self-driving-car",
+   "name": "esp8266-wifi-rover",
+   "url": "https://github.com/elsayedelmandoh/esp8266-wifi-rover",
    "description": "Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack.",
    "private": false,
    "site": {
-    "order": 103,
+    "order": 108,
     "group": "HTML",
     "meta": "HTML"
-   }
+   },
+   "fork": false
   },
   {
    "name": "lord-fit",
@@ -2259,10 +2363,11 @@
    "description": "lord.fit, a subscription coaching platform for fitness trainers with three levels (platform owner, coach, client): workout plans, nutrition programs, a video library and subscription management, each coach's workspace isolated. No signup and no server.",
    "private": false,
    "site": {
-    "order": 104,
+    "order": 109,
     "group": "TypeScript",
     "meta": "TypeScript"
-   }
+   },
+   "fork": false
   },
   {
    "name": "service-provider-assistant",
@@ -2270,11 +2375,12 @@
    "description": "Arabic WhatsApp assistant for service providers who visit clients at home: bookings, voice notes and a real calendar. Pilot.",
    "private": false,
    "site": {
-    "order": 105,
+    "order": 110,
     "group": "TypeScript",
     "meta": "TypeScript"
    },
-   "site_description": "Arabic WhatsApp Service Provider Assistant for a home-visit care provider - pilot."
+   "site_description": "Arabic WhatsApp Service Provider Assistant for a home-visit care provider - pilot.",
+   "fork": false
   },
   {
    "name": "course-registration-system",
@@ -2282,10 +2388,11 @@
    "description": "Course-enrolment website: HTML and CSS front end with a C# back end.",
    "private": false,
    "site": {
-    "order": 106,
+    "order": 111,
     "group": "JavaScript",
     "meta": "JavaScript"
-   }
+   },
+   "fork": false
   },
   {
    "name": "cisc886-lab8-cicd",
@@ -2293,11 +2400,12 @@
    "description": "CISC 886 course lab: a small tasks API built to practise CI/CD, Node and Express in front of PostgreSQL, containerised with Docker, with a GitHub Actions pipeline.",
    "private": false,
    "site": {
-    "order": 107,
+    "order": 112,
     "group": "JavaScript",
     "meta": "JavaScript"
    },
-   "site_description": "A small tasks API built to practise CI/CD: Node and Express in front of PostgreSQL, containerised with Docker, with a GitHub Actions pipeline."
+   "site_description": "A small tasks API built to practise CI/CD: Node and Express in front of PostgreSQL, containerised with Docker, with a GitHub Actions pipeline.",
+   "fork": false
   },
   {
    "name": "car-system-java",
@@ -2305,10 +2413,11 @@
    "description": "Java exercise in classes and inheritance: a car agency that rents and sells.",
    "private": false,
    "site": {
-    "order": 108,
+    "order": 113,
     "group": "Other languages",
     "meta": "Java"
-   }
+   },
+   "fork": false
   },
   {
    "name": "traffic-lights",
@@ -2316,10 +2425,71 @@
    "description": "Four-way traffic-light controller with pedestrian crossing, written in Assembly.",
    "private": false,
    "site": {
-    "order": 109,
+    "order": 114,
     "group": "Other languages",
     "meta": "Assembly"
-   }
+   },
+   "fork": false
+  },
+  {
+   "name": "kaggle-disaster-tweets-distilbert",
+   "url": "https://github.com/elsayedelmandoh/kaggle-disaster-tweets-distilbert",
+   "description": "Kaggle Disaster Tweets (nlp-getting-started): TF-IDF baseline and a fine-tuned DistilBERT, public leaderboard 0.83634, rank 203 of about 818 teams.",
+   "private": false,
+   "site": {
+    "order": 0,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   },
+   "fork": false
+  },
+  {
+   "name": "mishkal",
+   "url": "https://github.com/elsayedelmandoh/mishkal",
+   "description": "Mishkal is an arabic text vocalization software",
+   "private": false,
+   "site": {
+    "order": 92,
+    "group": "No language",
+    "meta": "No language"
+   },
+   "fork": true
+  },
+  {
+   "name": "academic-linkedup",
+   "url": "https://github.com/elsayedelmandoh/academic-linkedup",
+   "description": "Academic Linkup: academic recruitment platform for Egyptian higher education. Django REST API, skill profiles and cosine-similarity matching with an explained score for every match.",
+   "private": false,
+   "site": {
+    "order": 55,
+    "group": "Python",
+    "meta": "Python"
+   },
+   "fork": false
+  },
+  {
+   "name": "markitdown",
+   "url": "https://github.com/elsayedelmandoh/markitdown",
+   "description": "Python tool for converting files and office documents to Markdown.",
+   "private": false,
+   "site": {
+    "order": 91,
+    "group": "No language",
+    "meta": "No language"
+   },
+   "fork": true
+  },
+  {
+   "name": "arabic-multidialect-tts",
+   "url": "https://github.com/elsayedelmandoh/arabic-multidialect-tts",
+   "description": "Arabic multi-dialect TTS: model survey, per-dialect benchmark, Egyptian Cairene fine-tune, licence review.",
+   "private": false,
+   "site": {
+    "order": 54,
+    "group": "Python",
+    "meta": "Python"
+   },
+   "fork": false
   }
  ],
  "site_groups": [
@@ -2332,19 +2502,10 @@
   "Other languages"
  ],
  "site_template": "<!doctype html>\n<html lang=\"en\" dir=\"ltr\" data-theme=\"dark\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<title>Repositories — Elsayed Elmandoh</title>\n<meta name=\"description\" content=\"Every repository on Elsayed Elmandoh's GitHub: 110 in total, 106 public and 4 private.\">\n<meta name=\"author\" content=\"Elsayed Elmandoh\">\n<meta name=\"theme-color\" content=\"#0E0D0A\">\n<link rel=\"canonical\" href=\"https://elsayedelmandoh.github.io/repos/\">\n<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"../img/favicon-32.png\">\n<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n<link href=\"https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap\" rel=\"stylesheet\">\n<link rel=\"stylesheet\" href=\"../css/identity.css?v=b100057a0b\">\n<style>\n  body{background:var(--bg,#0E0D0A);color:var(--ink,#EDE7DA);}\n  .page{max-width:1180px;margin:0 auto;padding:clamp(28px,4vw,64px) clamp(20px,4vw,48px) clamp(60px,8vw,110px);}\n  .top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:14px;padding-bottom:clamp(20px,3vw,34px);border-bottom:1px solid var(--rule,rgba(237,231,218,.14));}\n  .top__eyebrow{font-family:var(--font-mono,monospace);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold,#C9A227);}\n  .top__back{font-family:var(--font-mono,monospace);font-size:11px;letter-spacing:.08em;color:var(--ink-3,#9A9284);text-decoration:none;border-bottom:1px solid transparent;}\n  .top__back:hover{color:var(--gold,#C9A227);border-bottom-color:currentColor;}\n  h1{font-family:var(--font-display,\"Fraunces\",serif);font-weight:400;font-size:clamp(2rem,5vw,3.4rem);line-height:1.05;letter-spacing:-.01em;margin:clamp(18px,2.6vw,30px) 0 0;}\n  .lede{font-size:clamp(.95rem,1.4vw,1.1rem);line-height:1.6;color:var(--ink-2,#CFC7B6);max-width:62ch;margin:14px 0 0;}\n  .lede b{color:var(--ink,#EDE7DA);font-weight:500;}\n  .rgroup{margin-top:clamp(30px,4vw,52px);}\n  .rgroup__name{font-family:var(--font-mono,monospace);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3,#9A9284);font-weight:400;margin:0 0 10px;display:flex;gap:10px;align-items:baseline;}\n  .rgroup__n{color:var(--gold,#C9A227);}\n  .rlist{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule,rgba(237,231,218,.14));}\n  .rrow{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:clamp(16px,3vw,40px);row-gap:4px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--rule,rgba(237,231,218,.14));}\n  .rrow__main{grid-column:1;grid-row:1;min-width:0;}\n  .rrow__head{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;}\n  .rrow__name{font-family:var(--font-mono,monospace);font-size:13px;letter-spacing:.02em;color:var(--ink,#EDE7DA);text-decoration:none;word-break:break-word;}\n  a.rrow__name:hover{color:var(--gold,#C9A227);}\n  .badge{display:inline-block;flex:0 0 auto;font-family:var(--font-mono,monospace);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold,#C9A227);border:1px solid rgba(201,162,39,.45);border-radius:2px;padding:2px 7px;white-space:nowrap;line-height:1.4;}\n  .rrow__desc{margin:4px 0 0;font-size:var(--fs-xs,.82rem);line-height:1.55;color:var(--ink-3,#9A9284);margin:0;max-width:78ch;}\n  .rrow__meta{grid-column:2;grid-row:1;justify-self:end;font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3,#9A9284);white-space:nowrap;}\n  @media (max-width:700px){\n    .rrow{grid-template-columns:minmax(0,1fr);}\n    .rrow__main{grid-column:1;grid-row:auto;}\n    .rrow__meta{grid-column:1;grid-row:auto;justify-self:start;margin-top:4px;}\n  }\n</style>\n</head>\n<body>\n<main class=\"page\">\n  <div class=\"top\">\n    <span class=\"top__eyebrow\">Repositories</span>\n    <a class=\"top__back\" href=\"../\">← elsayedelmandoh.github.io</a>\n  </div>\n  <h1>Everything on GitHub.</h1>\n  {lede}\n{groups}\n\n</main>\n<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"07060b7ccb024824a01cd06591976ae3\"}'></script><!-- End Cloudflare Web Analytics -->\n<script src=\"js/track.js\" defer></script>\n</body>\n</html>\n",
- "site_pads": {
-  "No language": [
-   4
-  ]
- },
  "facts": {
   "certificates": 52,
   "students": 230,
   "years": "2+",
-  "site_total": 110,
-  "site_public": 106,
-  "site_private": 4,
-  "site_forks": 6,
   "problems": 291,
   "leetcode": 128,
   "hackerrank": 114,
