@@ -759,14 +759,6 @@
      "title": "Bachelor's deliverables",
      "rows": [
       {
-       "name": "face-recognition-attendance-system",
-       "url": "https://github.com/elsayedelmandoh/face-recognition-attendance-system",
-       "type": "Coursework",
-       "private": true,
-       "badge": null,
-       "description": "Webcam face-recognition attendance, in a single notebook."
-      },
-      {
        "name": "academic-linkedup",
        "url": "https://github.com/elsayedelmandoh/academic-linkedup",
        "type": "Project",
@@ -1576,18 +1568,6 @@
    "private": false,
    "site": {
     "order": 34,
-    "group": "Jupyter Notebook",
-    "meta": "Jupyter Notebook"
-   },
-   "fork": false
-  },
-  {
-   "name": "face-recognition-attendance-system",
-   "url": null,
-   "description": "Webcam face-recognition attendance, in a single notebook.",
-   "private": true,
-   "site": {
-    "order": 35,
     "group": "Jupyter Notebook",
     "meta": "Jupyter Notebook"
    },
