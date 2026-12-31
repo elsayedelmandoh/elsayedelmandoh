@@ -455,9 +455,20 @@ def main():
     for attempt in range(1, 4):
         if subprocess.run(["git", "push", "origin", "HEAD:main"], cwd=SITE).returncode == 0:
             break
-        print(f"  site push rejected (attempt {attempt}); merging the remote and retrying")
-        subprocess.run(["git", "pull", "--no-rebase", "--no-edit", "-X", "ours", "origin", "main"],
-                       cwd=SITE, check=True)
+        print(f"  site push rejected (attempt {attempt}); rebasing on the remote and retrying")
+        # A plain pull conflicts when the remote deleted a file this checkout
+        # still has, which is what happens when someone edits the site while the
+        # job runs. Reset onto the remote and stage the generated files again:
+        # they are ours to write, and the remote's other changes are kept.
+        subprocess.run(["git", "fetch", "origin", "main"], cwd=SITE, check=True)
+        subprocess.run(["git", "reset", "--mixed", "origin/main"], cwd=SITE, check=True)
+        subprocess.run(["git", "add", "docs/index.html", "docs/data/elsayed-profile.json",
+                        "docs/js/ask-bot.js", "docs/repos/index.html"], cwd=SITE, check=True)
+        if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=SITE).returncode != 0:
+            subprocess.run(["git", "-c", "user.name=Elsayed Elmandoh",
+                            "-c", "user.email=elsayedelmandoh7@gmail.com", "commit", "-m",
+                            f"Ledger: {ledger['problems']['total']} problems, {ledger['projects']['total']} projects"],
+                           cwd=SITE, check=True)
     else:
         raise SystemExit("the site push failed three times; the site keeps its last number")
     print(f"site pushed; the ledger is at {LEDGER}, for this repo's own commit")
