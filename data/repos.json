@@ -1,8 +1,8 @@
 {
  "preamble": [
   "Newest first, in every section: every table and list in this file runs from the newest item at the top to the oldest at the bottom.",
-  "Every repository on this account that is not a fork: 108 in total, 102 public and 6 private, grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. The eight forks on the account are not rows here and are not counted. One row, minimal-lm, links a private repository in the MinimalLM organisation; it carries the badge `private organisation` and is outside the repository count, so the tables hold 124 rows: 108 repositories, 11 pull requests, 4 open-source todos and that one organisation repository.",
-  "Every row carries a Type with five values: Project, Coursework, Fork, Profile or Idea. Notes and learning rows are Coursework, client deliveries are Project, forks and open pull requests are Fork, and merged pull requests are Project. By Type: 98 Project, 14 Coursework, 9 Fork, 2 Idea and 1 Profile. The hero figure of 98 projects is the 92 repository rows typed Project plus the 6 merged pull requests."
+  "Every repository on this account that is not a fork: {repo_total} in total, {repo_public} public and {repo_private} private, grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. The {fork_total} forks on the account are not rows here and are not counted. One row, minimal-lm, links a private repository in the MinimalLM organisation; it carries the badge `private organisation` and is outside the repository count, so the tables hold {rows_total} rows: {repo_total} repositories, {pr_total} pull requests, {todos_total} open-source todos and that one organisation repository.",
+  "Every row carries a Type with five values: Project, Coursework, Fork, Profile or Idea. Notes and learning rows are Coursework, client deliveries are Project, forks and open pull requests are Fork, and merged pull requests are Project. By Type: {project} Project, {coursework} Coursework, {fork} Fork, {idea} Idea and {profile} Profile. The hero figure of {projects_hero} projects is the {repo_project_rows} repository rows typed Project plus the {merged} merged pull requests."
  ],
  "sections": [
   {
@@ -18,7 +18,7 @@
     }
    ],
    "blank_before": true,
-   "notes": "**Numbers on the site.** Every figure in the hero strip, with the line it is counted from:\n\n- **98 projects** = the 92 repository rows typed Project in this file plus the 6 rows under [Open-source contributions, merged](#open-source-contributions-merged-6-projects). That is every Project row here, and it is not the 108 repositories.\n- **230 students taught AI** = 200 at IMSSG as Head of AI, 2024-2025, plus 30 at Huawei ICT Academy, Dec 2022 - Feb 2023; both numbers sit on that line of the strip.\n- **291 problems solved** = 128 on [LeetCode](https://leetcode.com/u/elsayedelmandoh7/) plus 114 on [HackerRank](https://www.hackerrank.com/profile/elsayedelmandoh7) plus 49 on [Deep-ML](https://github.com/elsayedelmandoh/deep-ml).\n- **52 certificates** = the 52 certificate rows in Plate 06 of index.html: 52 entries and 56 image files, because a few certificates run to more than one page.\n- **2+ years** = his own figure for time in production, not counted from this file."
+   "notes": "**Numbers on the site.** Every figure in the hero strip, with the line it is counted from:\n\n- **{projects_hero} projects** = the {repo_project_rows} repository rows typed Project in this file plus the {merged} rows under [Open-source contributions, merged](#open-source-contributions-merged-{merged}-projects). That is every Project row here, and it is not the {repo_total} repositories.\n- **230 students taught AI** = 200 at IMSSG as Head of AI, 2024-2025, plus 30 at Huawei ICT Academy, Dec 2022 - Feb 2023; both numbers sit on that line of the strip.\n- **291 problems solved** = 128 on [LeetCode](https://leetcode.com/u/elsayedelmandoh7/) plus 114 on [HackerRank](https://www.hackerrank.com/profile/elsayedelmandoh7) plus 49 on [Deep-ML](https://github.com/elsayedelmandoh/deep-ml).\n- **52 certificates** = the 52 certificate rows in Plate 06 of index.html: 52 entries and 56 image files, because a few certificates run to more than one page.\n- **2+ years** = his own figure for time in production, not counted from this file."
   },
   {
    "title": "Work",
@@ -211,7 +211,7 @@
       },
       {
        "name": "scenario-to-production-pipeline",
-       "url": "https://github.com/elsayedelmandoh/scenario-to-production-pipeline",
+       "url": null,
        "type": "Project",
        "description": "Private client delivery: a fully local, offline AI platform taken from scenario to production.",
        "private": true,
@@ -267,7 +267,7 @@
       },
       {
        "name": "red-blue-campaign-sim",
-       "url": "https://github.com/elsayedelmandoh/red-blue-campaign-sim",
+       "url": null,
        "type": "Project",
        "description": "Horus implementation: a red team that runs a watermarked campaign in four phases from a few controlled accounts, and a blue team that scores coordination from text similarity, posting timing and the interaction graph, with account profiling and DFIR forensics, on Arabic and English text. `loop` runs both sides round after round, each adapting to the other.",
        "private": true,
@@ -323,7 +323,7 @@
       },
       {
        "name": "horus",
-       "url": "https://github.com/elsayedelmandoh/horus",
+       "url": null,
        "type": "Project",
        "description": "Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation.",
        "private": true,
@@ -480,7 +480,7 @@
    "rows": [
     {
      "name": "small-business-whatsapp-bot",
-     "url": "https://github.com/elsayedelmandoh/small-business-whatsapp-bot",
+     "url": null,
      "type": "Project",
      "description": "Arabic WhatsApp bot for small businesses: an education centre, a beauty centre, a gym and a clinic on one config-driven engine, with a browser demo.",
      "private": true,
@@ -687,6 +687,14 @@
     {
      "title": "Bachelor's deliverables",
      "rows": [
+      {
+       "name": "face-recognition-attendance-system",
+       "url": null,
+       "type": "Coursework",
+       "private": true,
+       "badge": null,
+       "description": "Webcam face-recognition attendance, in a single notebook."
+      },
       {
        "name": "academic-linkedup",
        "url": "https://github.com/elsayedelmandoh/academic-linkedup",
@@ -1052,15 +1060,15 @@
    "rows": [
     {
      "name": "blueprint",
-     "url": "https://github.com/elsayedelmandoh/blueprint",
+     "url": null,
      "type": "Idea",
      "description": "Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own.",
      "private": true,
      "badge": null
     },
     {
-     "name": "elevenone",
-     "url": "https://github.com/elsayedelmandoh/elevenone",
+     "name": "eleven-one",
+     "url": null,
      "type": "Idea",
      "description": "Working record for the Eleven One brand as it stood on 12 December 2026: the decisions and the checks behind them, the questions still open, and the logo and palette artwork the identity was chosen from. Not a finished brand book.",
      "private": true,
@@ -2490,6 +2498,30 @@
     "meta": "Python"
    },
    "fork": false
+  },
+  {
+   "name": "scenario-to-production-pipeline",
+   "url": null,
+   "description": "End-to-end scenario pipeline from prototype to production: the notebooks, the packaged service and the notes that carry it from one to the other.",
+   "private": true,
+   "fork": false,
+   "site": {
+    "order": 115,
+    "group": "No language",
+    "meta": "No language"
+   }
+  },
+  {
+   "name": "small-business-whatsapp-bot",
+   "url": null,
+   "description": "WhatsApp bot for a small business: catalogue, orders and replies, run against the WhatsApp Business API.",
+   "private": true,
+   "fork": false,
+   "site": {
+    "order": 116,
+    "group": "Python",
+    "meta": "Python"
+   }
   }
  ],
  "site_groups": [
