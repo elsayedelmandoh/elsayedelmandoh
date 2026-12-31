@@ -169,7 +169,7 @@ def hackerrank():
 def profile_index():
     """Project rows and merged pull requests, from repos/README.md, the hand-kept index."""
     owner, repo = PROFILE_REPO
-    raw = http(f"https://raw.githubusercontent.com/{owner}/{repo}/main/docs/repos/README.md")
+    raw = http(f"https://raw.githubusercontent.com/{owner}/{repo}/main/docs/repos.md")
     repositories = merged = 0
     in_contributions = False
     for line in raw.splitlines():
