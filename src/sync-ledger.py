@@ -420,11 +420,11 @@ def main():
     if ledger_changed:
         changed.append("data/ledger.json")
     if index_after != index_before:
-        changed.append("index.html")
+        changed.append("docs/index.html")
     if corpus_after != corpus_before:
-        changed.append("data/elsayed-profile.json")
+        changed.append("docs/data/elsayed-profile.json")
     if bot_after != bot_before:
-        changed.append("js/ask-bot.js")
+        changed.append("docs/js/ask-bot.js")
     print("changed:", ", ".join(changed) or "nothing")
 
     if not args.push:
