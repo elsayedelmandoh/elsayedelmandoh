@@ -10,8 +10,8 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
 
 - [The Engineer · 1](#the-engineer-1-coursework)
 - [Work · 21](#work-19-projects--2-coursework)
-- [Projects · 39](#projects-22-projects--17-forks)
-  - [Things I built · 16](#things-i-built-16-projects)
+- [Projects · 40](#projects-23-projects--17-forks)
+  - [Things I built · 17](#things-i-built-17-projects)
   - [Open-source contributions, merged · 6](#open-source-contributions-merged-6-projects)
   - [Open-source contributions, open · 5](#open-source-contributions-open-5-forks)
   - [Open-source contributions, planned · 4](#open-source-contributions-planned-4-forks)
@@ -22,7 +22,7 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
   - [Bachelor's deliverables · 19](#bachelors-deliverables-19-projects)
 - [Certificates · 10](#certificates-10-coursework)
 - [Awards · 14](#awards-14-projects)
-- [Contact · 4](#contact-1-project--2-ideas--1-profile)
+- [Contact · 3](#contact-2-ideas--1-profile)
 
 ## The Engineer (1 coursework)
 
@@ -63,9 +63,9 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
 | **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** | Coursework | Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023. |
 | **[ocr-cnn](https://github.com/elsayedelmandoh/ocr-cnn)** | Project | Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets. |
 
-## Projects (22 projects & 17 forks)
+## Projects (23 projects & 17 forks)
 
-### Things I built (16 projects)
+### Things I built (17 projects)
 
 | Repo | Type | Description |
 | --- | --- | --- |
@@ -73,6 +73,7 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
 | **[scenario-to-production-pipeline](https://github.com/elsayedelmandoh/scenario-to-production-pipeline)** `private` | Project | Private client delivery: a fully local, offline AI platform taken from scenario to production. |
 | **[egyptian-tts-tiny-voca](https://github.com/elsayedelmandoh/egyptian-tts-tiny-voca)** | Project | Egyptian Arabic and MSA text to speech on the CPU through ONNX Runtime, with samples and measured speed. |
 | **[egyptian-dialect-agent](https://github.com/elsayedelmandoh/egyptian-dialect-agent)** | Project | Voice agent on a CPU: faster-whisper hears the question, Jais-3-7B or Karnak-6B answers, tiny-voca speaks it back. |
+| **[elsayedelmandoh.github.io](https://github.com/elsayedelmandoh/elsayedelmandoh.github.io)** | Project | Portfolio site, served on GitHub Pages. |
 | **[arabic-meeting-interpreter](https://github.com/elsayedelmandoh/arabic-meeting-interpreter)** | Project | Live interpreter in both directions: Arabic speech to English voice in the meeting, and the meeting's English audio back to Arabic text and speech. |
 | **[arabic-hybrid-rag](https://github.com/elsayedelmandoh/arabic-hybrid-rag)** | Project | Hybrid retrieval over Arabic text: BM25 + bge-m3 + reranker feeding ALLaM-7B, with a Langfuse/LangSmith observability guide. |
 | **[passive-recon-orchestrator](https://github.com/elsayedelmandoh/passive-recon-orchestrator)** | Project | The orchestration slice of a multi-agent reconnaissance system, built and run: scope validator, DNS, certificate transparency and RDAP agents, and the cross-check between sources. Two public targets in 2.39 s. |
@@ -238,13 +239,12 @@ Forks of other people's repositories, kept for the contributions made in them. E
 | **[arabic-summarization-mt5](https://github.com/elsayedelmandoh/arabic-summarization-mt5)** | Project | Fine-tuned mT5-base for Arabic abstractive summarization, run from the command line on a CPU with no GPU and no API key: a paragraph in, a short summary out, scored with ROUGE on the competition validation set (R-1 0.10, R-2 0.02, R-L 0.08). |
 | **[space-food-3d-printing](https://github.com/elsayedelmandoh/space-food-3d-printing)** | Project | "Power of 3D": a Global Sustainability Space Challenge application proposing 3D-printed food for astronauts, with a slicing and material estimate of what one printed portion would cost. |
 
-## Contact (1 project & 2 ideas & 1 profile)
+## Contact (2 ideas & 1 profile)
 
 | Repo | Type | Description |
 | --- | --- | --- |
 | **[blueprint](https://github.com/elsayedelmandoh/blueprint)** `private` | Idea | Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own. |
 | **[eleven-one](https://github.com/elsayedelmandoh/eleven-one)** `private` | Idea | Working record for the Eleven One brand as it stood on 12 December 2026: the decisions and the checks behind them, the questions still open, and the logo and palette artwork the identity was chosen from. Not a finished brand book. |
-| **[elsayedelmandoh.github.io](https://github.com/elsayedelmandoh/elsayedelmandoh.github.io)** | Project | Portfolio site, served on GitHub Pages. |
 | **[elsayedelmandoh](https://github.com/elsayedelmandoh/elsayedelmandoh)** | Profile | Profile README. |
 
 ---
