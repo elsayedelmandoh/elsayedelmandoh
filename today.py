@@ -339,14 +339,27 @@ HERO_URL = ("https://raw.githubusercontent.com/elsayedelmandoh/"
 LEDGER_URL = ("https://raw.githubusercontent.com/elsayedelmandoh/"
               "elsayedelmandoh.github.io/main/data/ledger.json")
 
+# The profile job runs the ledger fetch itself and hands this script the file it
+# just wrote, so the card is drawn from the same read as the site hero. Without
+# it, the published ledger is read instead.
+LEDGER_PATH = os.environ.get("LEDGER_PATH")
+
 
 def problems_solved(fallback=None):
-    """The problems-solved figure the published ledger carries, so the card cannot drift from it.
+    """The problems-solved figure the ledger carries, so the card cannot drift from it.
 
-    The site repo reads the three platforms and publishes data/ledger.json once a
-    day; this reads that file first, and only falls back to the hero strip when the
-    ledger is unreachable.
+    One read of the three platforms feeds the site and this card. When the job
+    passes LEDGER_PATH, that file is the ledger for this run; otherwise the
+    published ledger is read, and the hero strip is the last resort.
     """
+    if LEDGER_PATH:
+        try:
+            led = json.loads(Path(LEDGER_PATH).read_text(encoding="utf-8"))
+            total = (led.get("problems") or {}).get("total")
+            if total:
+                return int(total)
+        except Exception:
+            pass
     try:
         led = _req("GET", LEDGER_URL).json()
         total = (led.get("problems") or {}).get("total")
