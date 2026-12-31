@@ -61,7 +61,20 @@ jobs:
         env:
           SITE_PATH: site
           GITHUB_TOKEN: ${{ secrets.ACCESS_TOKEN }}
-        run: python3 src/sync-ledger.py --push
+        # The run summary carries this step's output, so a failure can be read
+        # without opening the log viewer.
+        run: |
+          set +e
+          python3 src/sync-ledger.py --push > /tmp/ledger.log 2>&1
+          code=$?
+          {
+            echo "### ledger step: exit $code"
+            echo '```'
+            tail -40 /tmp/ledger.log
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          cat /tmp/ledger.log
+          exit $code
 
       - name: Generate cards from the same ledger
         if: env.HAS_TOKEN == 'true'
