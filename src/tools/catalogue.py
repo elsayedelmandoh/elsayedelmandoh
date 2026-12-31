@@ -42,16 +42,20 @@ def slug(text):
 
 
 def md_rows(data):
-    """Every row of the doc, in reading order, with the kind of thing it is."""
-    rows = []
+    """Every row of the doc, in reading order, as (section title, row)."""
+    out = []
     for s in data["sections"]:
-        rows += s["rows"]
+        out += [(s["title"], r) for r in s["rows"]]
         for ch in s.get("children", []):
-            rows += ch["rows"]
-    return rows
+            out += [(ch["title"], r) for r in ch["rows"]]
+    return out
 
 
-def row_kind(r):
+def row_kind(r, section_title=""):
+    if isinstance(section_title, dict):
+        section_title = section_title.get("title", "")
+    if section_title == "Forks":
+        return "fork"
     url = r.get("url") or ""
     if re.search(r"/pull/\d+", url):
         return "pr"
@@ -70,7 +74,7 @@ def cross_check(data):
     language. Anything else disagreeing means one surface was edited alone.
     """
     site = {r["name"]: r for r in data["repos"] if r.get("site") and not r.get("fork")}
-    doc = {r["name"]: r for r in md_rows(data) if row_kind(r) == "repo"}
+    doc = {r["name"]: r for t, r in md_rows(data) if row_kind(r, t) == "repo"}
     if set(site) != set(doc):
         only_site = sorted(set(site) - set(doc))
         only_doc = sorted(set(doc) - set(site))
@@ -113,12 +117,14 @@ def all_rows(data):
 
 def compute_counts(data):
     rows = [r for _s, r in all_rows(data)]
+    kinds = [row_kind(r, t) for t, r in all_rows(data)]
     # A private repository has no link, so a row is classified by what it is,
     # never by whether it carries a url.
-    pr = [r for r in rows if row_kind(r) == "pr"]
-    todos = [r for r in rows if row_kind(r) == "todo"]
+    pr = [r for r, k in zip(rows, kinds) if k == "pr"]
+    todos = [r for r, k in zip(rows, kinds) if k == "todo"]
     org = [r for r in rows if r.get("badge") == "private organisation"]
-    repos = [r for r in rows if row_kind(r) == "repo"]
+    repos = [r for r, k in zip(rows, kinds) if k == "repo"]
+    fork_rows_md = [r for r, k in zip(rows, kinds) if k == "fork"]
     by_type = {}
     for r in rows:
         by_type[r["type"]] = by_type.get(r["type"], 0) + 1
@@ -163,8 +169,8 @@ def compute_counts(data):
     site_rows = [r for r in data["repos"] if r.get("site")]
     public_rows = [r for r in site_rows if not r.get("private")]
     fork_rows = [r for r in public_rows if r.get("fork")]
-    doc = md_rows(data)
-    kinds = [row_kind(r) for r in doc]
+    doc = [r for _t, r in md_rows(data)]
+    kinds = [row_kind(r, t) for t, r in md_rows(data)]
     repo_rows = [r for r, k in zip(doc, kinds) if k == "repo"]
     c["repo_total"] = len(repo_rows)
     c["repo_public"] = sum(1 for r in repo_rows if not r.get("private"))
@@ -172,6 +178,7 @@ def compute_counts(data):
     c["rows_total"] = len(doc)
     c["pr_total"] = kinds.count("pr")
     c["todos_total"] = kinds.count("todo")
+    c["md_fork_rows"] = kinds.count("fork")
     c["fork_total"] = len(fork_rows)
     c["site_total"] = len(public_rows)
     c["site_public"] = len(public_rows) - len(fork_rows)
@@ -258,6 +265,8 @@ def render_site(data, c):
             else:
                 head = (f'<a class="rrow__name" href="{r["url"]}" target="_blank" rel="noopener">'
                         f'{r["name"]}</a>')
+            if r.get("fork"):
+                head += ' <span class="badge">fork</span>'
             desc = esc(r.get("site_description") or r["description"])
             body.append(f'            <li class="rrow"><div class="rrow__main"><p class="rrow__head">{head}</p>'
                         f'<p class="rrow__desc">{desc}</p></div>'
