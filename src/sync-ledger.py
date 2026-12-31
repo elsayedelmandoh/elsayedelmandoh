@@ -7,8 +7,8 @@ written to data/ledger.json in this repository. Everything else is rewritten
 from that file in the same run:
 
   data/ledger.json                        the published ledger (source of truth, this repo)
-  <site>/index.html                       the hero strip: projects and problems
-  <site>/data/elsayed-profile.json        the bot answers that carry a number
+  <site>/docs/index.html                  the hero strip: projects and problems
+  <site>/docs/data/elsayed-profile.json   the bot answers that carry a number
   <site>/js/ask-bot.js                    the ?v= on the corpus, bumped so Pages serves it
 
 The site is a consumer: the profile job checks it out (SITE_PATH), this script
