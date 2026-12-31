@@ -62,11 +62,11 @@ jobs:
         env:
           ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
           LEDGER_PATH: data/ledger.json
-        run: pip install -r requirements.txt && python today.py
+        run: pip install -r requirements.txt && python src/today.py
 
       - name: Follow the ledger
         if: env.HAS_TOKEN == 'true'
-        run: python3 tools/sync_numbers.py --write --ledger data/ledger.json
+        run: python3 src/tools/sync_numbers.py --write --ledger data/ledger.json
 
       - name: Generate snake
         uses: Platane/snk/svg-only@v3
@@ -81,8 +81,8 @@ jobs:
       - name: Commit changes
         if: env.HAS_TOKEN == 'true'
         run: |
-          git add data/ledger.json README.md dark_mode.svg light_mode.svg assets/generated repos/README.md \
-                  assets/readme-hero-light.svg assets/readme-hero-dark.svg
+          git add data/ledger.json README.md assets/dark_mode.svg assets/light_mode.svg assets/generated \
+                  docs/repos/README.md assets/readme-hero-light.svg assets/readme-hero-dark.svg
           if git diff --cached --quiet; then
             echo "no changes"; exit 0
           fi
