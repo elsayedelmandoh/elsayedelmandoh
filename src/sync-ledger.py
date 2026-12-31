@@ -438,13 +438,15 @@ def main():
     CORPUS.write_text(json.dumps(corpus_after, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     BOT.write_text(bot_after, encoding="utf-8")
 
-    if not changed:
-        print("nothing to commit in the site")
-        return 0
-
+    # The site also carries pages this script did not render (the repos page is
+    # rendered from data/repos.json before this runs), so the decision to commit
+    # is what git has staged, not this script's own list of changed files.
     subprocess.run(["git", "add", "index.html", "data/elsayed-profile.json", "js/ask-bot.js",
                     "repos/index.html"],
                    cwd=SITE, check=True)
+    if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=SITE).returncode == 0:
+        print("nothing to commit in the site")
+        return 0
     subprocess.run(["git", "-c", "user.name=Elsayed Elmandoh", "-c", "user.email=elsayedelmandoh7@gmail.com",
                     "commit", "-m",
                     f"Ledger: {ledger['problems']['total']} problems, {ledger['projects']['total']} projects"],
