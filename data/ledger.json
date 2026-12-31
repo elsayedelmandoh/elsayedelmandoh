@@ -1,0 +1,69 @@
+{
+  "generated_at": "2026-12-31T19:12:15+00:00",
+  "problems": {
+    "leetcode": 128,
+    "hackerrank": 114,
+    "deepml": 49,
+    "total": 291
+  },
+  "problems_detail": {
+    "leetcode": {
+      "all": 128,
+      "easy": 53,
+      "medium": 61,
+      "hard": 14
+    },
+    "deepml": {
+      "problems": 39,
+      "labs": 3,
+      "math": 4,
+      "intuition": 3,
+      "total": 49,
+      "source": "api.deep-ml.com, read every run"
+    },
+    "hackerrank": {
+      "published": 114,
+      "read": true,
+      "source": "deep-ml/INDEX.md distinct challenge slugs, read every run; hackerrank.com's solved list is the cross-check",
+      "why": "a problem solved in two languages is one problem, so the count is distinct challenge slugs, never the file count",
+      "index_slugs": 114,
+      "files": 115,
+      "live_list": 113,
+      "twice": [
+        "simple-array-sum"
+      ],
+      "badge_total": 93,
+      "badges": {
+        "problem-solving": 28,
+        "cpp": 0,
+        "java": 0,
+        "python": 62,
+        "30-days-of-code": 0,
+        "10-days-of-javascript": 0,
+        "10-days-of-statistics": 3,
+        "sql": 0,
+        "c": 0,
+        "ruby": 0
+      },
+      "note": "deep-ml/INDEX.md lists the solutions kept in the repository, some under a challenge's older slug; it is a cross-check, never the published count"
+    }
+  },
+  "projects": {
+    "repositories": 92,
+    "merged": 6,
+    "total": 98
+  },
+  "repositories": {
+    "public": 110
+  },
+  "students": {
+    "total": 230,
+    "imssg": 200,
+    "huawei": 30
+  },
+  "certificates": 52,
+  "years": {
+    "total": 2,
+    "display": "2+"
+  }
+}
