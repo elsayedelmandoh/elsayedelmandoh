@@ -309,9 +309,12 @@ def repo_index():
             # not repositories, so they never count towards the project figure.
             # Its own sub-headings (Merged, Open, Todo) keep the flag set; only
             # the next top-level section clears it.
+            # Any heading that is not a contributions heading ends that block,
+            # at whatever depth it sits: the Forks subsection lives under
+            # Projects and its rows are repositories, not pull requests.
             if "open-source contributions" in line.lower():
                 in_contributions = True
-            elif line.startswith("## "):
+            else:
                 in_contributions = False
             m = re.match(r"#{2,4}\s+(.+?)\s*\((\d+)[^)]*\)\s*$", line)
             if m:
