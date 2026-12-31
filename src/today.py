@@ -390,7 +390,7 @@ def uptime():
 
 
 # ---------- svg rendering ----------
-# the generated cards carry the same tokens as tools/build_readme_blocks.py, so
+# the generated cards carry the same tokens as src/tools/build_readme_blocks.py, so
 # they sit inside the designed GitHub section instead of looking like github's
 # defaults: page #0E0D0A, card #15130E, green #00FF00, 10% ink hairlines,
 # Fraunces for the numbers and IBM Plex Mono for the labels.
