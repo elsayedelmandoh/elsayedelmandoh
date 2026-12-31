@@ -334,7 +334,7 @@ def repo_index():
 
 
 HERO_URL = ("https://raw.githubusercontent.com/elsayedelmandoh/"
-            "elsayedelmandoh.github.io/main/index.html")
+            "elsayedelmandoh.github.io/main/docs/index.html")
 
 LEDGER_URL = ("https://raw.githubusercontent.com/elsayedelmandoh/"
               "elsayedelmandoh/main/data/ledger.json")
