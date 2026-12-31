@@ -11,7 +11,7 @@ the answers the site's bot gives, and the corpus version that makes Pages serve
 the new file.
 
 The same job (`.github/workflows/build.yml`) then rewrites the profile card, the
-profile hero, this repository's README alt text and `docs/repos/README.md` from that
+profile hero, this repository's README alt text and `docs/repos.md` from that
 same file, and commits it here. Both surfaces are written in one run, so they
 cannot show different numbers.
 
