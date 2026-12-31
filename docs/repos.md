@@ -2,19 +2,20 @@
 
 Newest first, in every section: every table and list in this file runs from the newest item at the top to the oldest at the bottom.
 
-This index covers the account's 117 repositories: 110 public (102 of them not forks, 8 forks) and 7 private. They are grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. The 8 forks are listed at the end, each labelled Fork, and their descriptions are the upstream project's own. One row, minimal-lm, links a private repository in the MinimalLM organisation; it carries the badge `private organisation` and is outside the count, so the tables hold 133 rows: 117 repositories, 11 pull requests, 4 open-source todos and that one organisation repository.
+This index covers the account's 117 repositories: 110 public (102 of them not forks, 8 forks) and 7 private. They are grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. The 8 forks are listed under Projects, each labelled Fork, and their descriptions are the upstream project's own. One row, minimal-lm, links a private repository in the MinimalLM organisation; it carries the badge `private organisation` and is outside the count, so the tables hold 133 rows: 117 repositories, 11 pull requests, 4 open-source todos and that one organisation repository.
 
-Every row carries a Type with five values: Project, Coursework, Fork, Profile or Idea. Notes and learning rows are Coursework, client deliveries are Project, forks and open pull requests are Fork, and merged pull requests are Project. By Type: 94 Project, 14 Coursework, 17 Fork, 0 Idea and 1 Profile. The hero figure of 94 projects is the 88 repository rows typed Project plus the 6 merged pull requests.
+Every row carries a Type with five values: Project, Coursework, Fork, Profile or Idea. Notes and learning rows are Coursework, client deliveries are Project, forks and open pull requests are Fork, and merged pull requests are Project. By Type: 98 Project, 15 Coursework, 17 Fork, 2 Idea and 1 Profile. The hero figure of 98 projects is the 92 repository rows typed Project plus the 6 merged pull requests.
 
 ## Contents
 
 - [The Engineer · 1](#the-engineer-1-coursework)
 - [Work · 21](#work-19-projects--2-coursework)
-- [Projects · 31](#projects-22-projects--9-forks)
+- [Projects · 39](#projects-22-projects--17-forks)
   - [Things I built · 16](#things-i-built-16-projects)
   - [Open-source contributions, merged · 6](#open-source-contributions-merged-6-projects)
   - [Open-source contributions, open · 5](#open-source-contributions-open-5-forks)
   - [Open-source contributions, planned · 4](#open-source-contributions-planned-4-forks)
+  - [Forks · 8](#forks-8-forks)
 - [Services · 7](#services-6-projects--1-coursework)
 - [Education · 37](#education-36-projects--1-coursework)
   - [Master's deliverables · 17](#masters-deliverables-17-projects)
@@ -22,13 +23,12 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
 - [Certificates · 10](#certificates-10-coursework)
 - [Awards · 14](#awards-14-projects)
 - [Contact · 4](#contact-1-project--2-ideas--1-profile)
-- [Forks · 8](#forks-8-forks)
 
 ## The Engineer (1 coursework)
 
 **Numbers on the site.** Every figure in the hero strip, with the line it is counted from:
 
-- **94 projects** = the 88 repository rows typed Project in this file plus the 6 rows under [Open-source contributions, merged](#open-source-contributions-merged-6-projects). That is every Project row here, and it is not the 117 repositories.
+- **98 projects** = the 92 repository rows typed Project in this file plus the 6 rows under [Open-source contributions, merged](#open-source-contributions-merged-6-projects). That is every Project row here, and it is not the 117 repositories.
 - **230 students taught AI** = 200 at IMSSG as Head of AI, 2024-2025, plus 30 at Huawei ICT Academy, Dec 2022 - Feb 2023; both numbers sit on that line of the strip.
 - **291 problems solved** = 128 on [LeetCode](https://leetcode.com/u/elsayedelmandoh7/) plus 114 on [HackerRank](https://www.hackerrank.com/profile/elsayedelmandoh7) plus 49 on [Deep-ML](https://github.com/elsayedelmandoh/deep-ml).
 - **52 certificates** = the 52 certificate rows in Plate 06 of docs/index.html: 52 entries and 56 image files, because a few certificates run to more than one page.
@@ -63,7 +63,7 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
 | **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** | Coursework | Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023. |
 | **[ocr-cnn](https://github.com/elsayedelmandoh/ocr-cnn)** | Project | Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets. |
 
-## Projects (22 projects & 9 forks)
+## Projects (22 projects & 17 forks)
 
 ### Things I built (16 projects)
 
@@ -129,6 +129,21 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 | **[kitab-metadata-automation #3](https://github.com/OpenITI/kitab-metadata-automation/issues/3)** | Fork | The metadata script needs validation checks. |
 | **[kitab-metadata-automation #2](https://github.com/OpenITI/kitab-metadata-automation/issues/2)** | Fork | Metadata population uses conflicting text versions. |
 | **[python-arabic-reshaper #97](https://github.com/mpcabd/python-arabic-reshaper/issues/97)** | Fork | The README image links are broken. |
+
+### Forks (8 forks)
+
+Forks of other people's repositories, kept for the contributions made in them. Each is labelled Fork, its description is the upstream project's own, and none of them is counted in the repository figure above.
+
+| Repo | Type | Description |
+| --- | --- | --- |
+| **[openhalal](https://github.com/elsayedelmandoh/openhalal)** | Fork | Fork of sTUNTOW/openhalal: explainable halal screening of food ingredient lists in 9 languages, open rules in Python and JavaScript, which never says halal without a stated rule. His pull request on Arabic false alarms, "contains no pork" and "alcohol-free", is open (#64). |
+| **[shamy-arqam](https://github.com/elsayedelmandoh/shamy-arqam)** | Fork | Fork of omarelshamy25x/shamy-arqam: Arabic digits and separators, number parsing, and numbers written out in Egyptian Arabic, in pure Python. His pull request adding `find_digits()` and building `digit_style()` on it is merged (#8). |
+| **[shamy-arabic-nlp](https://github.com/elsayedelmandoh/shamy-arabic-nlp)** | Fork | Fork of omarelshamy25x/shamy-arabic-nlp: Arabic text normalization, Arabizi (Latin chat Arabic) to Arabic script, and a dialect-classifier baseline, in pure Python. Two of his lexicon pull requests are merged: six everyday Egyptian words (#474) and six everyday words (#476). |
+| **[camel_tools](https://github.com/elsayedelmandoh/camel_tools)** | Fork | Fork of CAMeL-Lab/camel_tools, the CAMeL Lab's suite of Arabic NLP tools. His pull request documenting the Analyzer backoff modes is open (#179). |
+| **[Maha](https://github.com/elsayedelmandoh/Maha)** | Fork | Fork of TRoboto/Maha, an Arabic text-processing library. Two pull requests of his are open: raising the typing-extensions constraint (#110) and bumping retired action pins so CI runs again (#111). |
+| **[ofinTech-Desk](https://github.com/elsayedelmandoh/ofinTech-Desk)** | Fork | A fork of OfinTech's desk project. My pull request folds Arabic once before the search runs, so a word is found however it was written; merged as #140. |
+| **[mishkal](https://github.com/elsayedelmandoh/mishkal)** | Fork | Mishkal is an arabic text vocalization software |
+| **[markitdown](https://github.com/elsayedelmandoh/markitdown)** | Fork | Python tool for converting files and office documents to Markdown. |
 
 ## Services (6 projects & 1 coursework)
 
@@ -232,21 +247,6 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 | **eleven-one** `private` | Idea | Working record for the Eleven One brand as it stood on 12 December 2026: the decisions and the checks behind them, the questions still open, and the logo and palette artwork the identity was chosen from. Not a finished brand book. |
 | **[elsayedelmandoh.github.io](https://github.com/elsayedelmandoh/elsayedelmandoh.github.io)** | Project | Portfolio site, served on GitHub Pages. |
 | **[elsayedelmandoh](https://github.com/elsayedelmandoh/elsayedelmandoh)** | Profile | Profile README. |
-
-## Forks (8 forks)
-
-Forks of other people's repositories, kept for the contributions made in them. Each is labelled Fork, its description is the upstream project's own, and none of them is counted in the repository figure above.
-
-| Repo | Type | Description |
-| --- | --- | --- |
-| **[openhalal](https://github.com/elsayedelmandoh/openhalal)** | Fork | Fork of sTUNTOW/openhalal: explainable halal screening of food ingredient lists in 9 languages, open rules in Python and JavaScript, which never says halal without a stated rule. His pull request on Arabic false alarms, "contains no pork" and "alcohol-free", is open (#64). |
-| **[shamy-arqam](https://github.com/elsayedelmandoh/shamy-arqam)** | Fork | Fork of omarelshamy25x/shamy-arqam: Arabic digits and separators, number parsing, and numbers written out in Egyptian Arabic, in pure Python. His pull request adding `find_digits()` and building `digit_style()` on it is merged (#8). |
-| **[shamy-arabic-nlp](https://github.com/elsayedelmandoh/shamy-arabic-nlp)** | Fork | Fork of omarelshamy25x/shamy-arabic-nlp: Arabic text normalization, Arabizi (Latin chat Arabic) to Arabic script, and a dialect-classifier baseline, in pure Python. Two of his lexicon pull requests are merged: six everyday Egyptian words (#474) and six everyday words (#476). |
-| **[camel_tools](https://github.com/elsayedelmandoh/camel_tools)** | Fork | Fork of CAMeL-Lab/camel_tools, the CAMeL Lab's suite of Arabic NLP tools. His pull request documenting the Analyzer backoff modes is open (#179). |
-| **[Maha](https://github.com/elsayedelmandoh/Maha)** | Fork | Fork of TRoboto/Maha, an Arabic text-processing library. Two pull requests of his are open: raising the typing-extensions constraint (#110) and bumping retired action pins so CI runs again (#111). |
-| **[ofinTech-Desk](https://github.com/elsayedelmandoh/ofinTech-Desk)** | Fork | A fork of OfinTech's desk project. My pull request folds Arabic once before the search runs, so a word is found however it was written; merged as #140. |
-| **[mishkal](https://github.com/elsayedelmandoh/mishkal)** | Fork | Mishkal is an arabic text vocalization software |
-| **[markitdown](https://github.com/elsayedelmandoh/markitdown)** | Fork | Python tool for converting files and office documents to Markdown. |
 
 ---
 
