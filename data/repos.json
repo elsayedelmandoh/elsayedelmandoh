@@ -1,0 +1,2353 @@
+{
+ "preamble": [
+  "Newest first, in every section: every table and list in this file runs from the newest item at the top to the oldest at the bottom.",
+  "Every repository on this account that is not a fork: 108 in total, 102 public and 6 private, grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. The eight forks on the account are not rows here and are not counted. One row, minimal-lm, links a private repository in the MinimalLM organisation; it carries the badge `private organisation` and is outside the repository count, so the tables hold 124 rows: 108 repositories, 11 pull requests, 4 open-source todos and that one organisation repository.",
+  "Every row carries a Type with five values: Project, Coursework, Fork, Profile or Idea. Notes and learning rows are Coursework, client deliveries are Project, forks and open pull requests are Fork, and merged pull requests are Project. By Type: 98 Project, 14 Coursework, 9 Fork, 2 Idea and 1 Profile. The hero figure of 98 projects is the 92 repository rows typed Project plus the 6 merged pull requests."
+ ],
+ "sections": [
+  {
+   "title": "The Engineer",
+   "rows": [
+    {
+     "name": "deep-ml",
+     "url": "https://github.com/elsayedelmandoh/deep-ml",
+     "type": "Coursework",
+     "description": "Python problem solving: 291 solutions across LeetCode (128), HackerRank (114) and Deep-ML (49), with a full index in INDEX.md.",
+     "private": false,
+     "badge": null
+    }
+   ],
+   "blank_before": true,
+   "notes": "**Numbers on the site.** Every figure in the hero strip, with the line it is counted from:\n\n- **98 projects** = the 92 repository rows typed Project in this file plus the 6 rows under [Open-source contributions, merged](#open-source-contributions-merged-6-projects). That is every Project row here, and it is not the 108 repositories.\n- **230 students taught AI** = 200 at IMSSG as Head of AI, 2024-2025, plus 30 at Huawei ICT Academy, Dec 2022 - Feb 2023; both numbers sit on that line of the strip.\n- **291 problems solved** = 128 on [LeetCode](https://leetcode.com/u/elsayedelmandoh7/) plus 114 on [HackerRank](https://www.hackerrank.com/profile/elsayedelmandoh7) plus 49 on [Deep-ML](https://github.com/elsayedelmandoh/deep-ml).\n- **52 certificates** = the 52 certificate rows in Plate 06 of index.html: 52 entries and 56 image files, because a few certificates run to more than one page.\n- **2+ years** = his own figure for time in production, not counted from this file."
+  },
+  {
+   "title": "Work",
+   "rows": [
+    {
+     "name": "imssg-head-of-artificial-intelligence",
+     "url": "https://github.com/elsayedelmandoh/imssg-head-of-artificial-intelligence",
+     "type": "Coursework",
+     "description": "Classroom material from the AI programme I ran as Head of AI at International Modern School Sayed Galal, 2024-2025.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "evaluating-language-models-for-harmful-prompt-detection",
+     "url": "https://github.com/elsayedelmandoh/evaluating-language-models-for-harmful-prompt-detection",
+     "type": "Project",
+     "description": "Compares Gemini 1.5 Flash and Claude 3 Sonnet on detecting harmful prompts, with LangChain and prompt engineering.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "skin-cancer-mnist",
+     "url": "https://github.com/elsayedelmandoh/skin-cancer-mnist",
+     "type": "Project",
+     "description": "Developed a skin cancer detection model using the VGG16 architecture and the MNIST dataset of skin cancer images. The project involved data preparation,...",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "semantic-search-lsi-labse",
+     "url": "https://github.com/elsayedelmandoh/semantic-search-lsi-labse",
+     "type": "Project",
+     "description": "Semantic search over movie plots with LSI and LaBSE, 87% MAP. Built during a Widebot NLP programme.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "ubuntu-automated-customer-service",
+     "url": "https://github.com/elsayedelmandoh/ubuntu-automated-customer-service",
+     "type": "Project",
+     "description": "Developed a Transformer-based model and fine-tuned GPT-2 for building an automated customer service chatbot using the Ubuntu Dialogue Corpus. The...",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "devices-price-classification-system-using-python",
+     "url": "https://github.com/elsayedelmandoh/devices-price-classification-system-using-python",
+     "type": "Project",
+     "description": "Developed a Devices Price Classification System utilizing a pipeline that incorporates StandardScaler, SelectFromModel, and RandomForestClassifier,...",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "sentiment-analysis-amazon-reviews-lstm",
+     "url": "https://github.com/elsayedelmandoh/sentiment-analysis-amazon-reviews-lstm",
+     "type": "Project",
+     "description": "Developed sentiment analysis to classify Amazon reviews into positive or negative. Utilized NLTK for text preprocessing, TF-IDF for feature extraction,...",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "medical-image-analysis-with-vgg16-resnet-cnn",
+     "url": "https://github.com/elsayedelmandoh/medical-image-analysis-with-vgg16-resnet-cnn",
+     "type": "Project",
+     "description": "Developed multi-models to analyze X-ray images for detecting diseases or abnormalities. Utilized VGG16 with a training accuracy of 74% and a test accuracy...",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "code-evaluator",
+     "url": "https://github.com/elsayedelmandoh/code-evaluator",
+     "type": "Project",
+     "description": "Streamlit app that reviews submitted code for task alignment, modularity and efficiency, and flags AI-generated solutions.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "ai-generated-blog-generator",
+     "url": "https://github.com/elsayedelmandoh/ai-generated-blog-generator",
+     "type": "Project",
+     "description": "Streamlit app that writes a blog post from a title using a text model and a matching image model.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "eru-id-card-ocr",
+     "url": "https://github.com/elsayedelmandoh/eru-id-card-ocr",
+     "type": "Project",
+     "description": "Streamlit app that reads a university ID card with Tesseract OCR and returns the student's details as a table.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "dashboard-electropi",
+     "url": "https://github.com/elsayedelmandoh/dashboard-electropi",
+     "type": "Project",
+     "description": "Streamlit dashboards over an organisation's platform data: activity, subscriptions, course completion, capstone evaluation and grants.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "market-segmentation-with-a-dense-neural-network",
+     "url": "https://github.com/elsayedelmandoh/market-segmentation-with-a-dense-neural-network",
+     "type": "Project",
+     "description": "Developed a neural network with 4 Dense layers for market segmentation using customer data. The model achieved a mean absolute error of 2.8181 on training...",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "twitter-disaster-classifier",
+     "url": "https://github.com/elsayedelmandoh/twitter-disaster-classifier",
+     "type": "Project",
+     "description": "Developed a sentiment analysis pipeline to classify disaster tweets. Utilized NLTK for preprocessing, and fine-tuned the TF-IDF vectorizer and Naive Bayes...",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "customer-segmentation",
+     "url": "https://github.com/elsayedelmandoh/customer-segmentation",
+     "type": "Project",
+     "description": "Developed a K-means clustering model for customer segmentation and personalization in an e-commerce context. Utilized PCA for dimensionality reduction and...",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "automated-ml",
+     "url": "https://github.com/elsayedelmandoh/automated-ml",
+     "type": "Project",
+     "description": "AutoML platform covering the whole model lifecycle for classification and regression, no code required.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "airbnb-listing-eda",
+     "url": "https://github.com/elsayedelmandoh/airbnb-listing-eda",
+     "type": "Project",
+     "description": "Performed an exploratory data analysis on the Airbnb listings dataset for Amsterdam, revealing that the highest average prices were recorded in 2023, while...",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "automated-eda",
+     "url": "https://github.com/elsayedelmandoh/automated-eda",
+     "type": "Project",
+     "description": "AutoEDA platform that runs the full exploratory analysis lifecycle, from data acquisition to visualisation.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "tic-tac-toe",
+     "url": "https://github.com/elsayedelmandoh/tic-tac-toe",
+     "type": "Project",
+     "description": "Tic-tac-toe on a 3x3 board, three in a row to win.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "huawei-ict-academy-ai-instructor",
+     "url": "https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor",
+     "type": "Coursework",
+     "description": "Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "ocr-cnn",
+     "url": "https://github.com/elsayedelmandoh/ocr-cnn",
+     "type": "Project",
+     "description": "Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets.",
+     "private": false,
+     "badge": null
+    }
+   ]
+  },
+  {
+   "title": "Projects",
+   "rows": [],
+   "blank_before": true,
+   "children": [
+    {
+     "title": "Things I built",
+     "rows": [
+      {
+       "name": "arabic-multidialect-tts",
+       "url": "https://github.com/elsayedelmandoh/arabic-multidialect-tts",
+       "type": "Project",
+       "description": "Arabic multi-dialect text-to-speech: dialect coverage, model and licence mapping, with measured CER per dialect.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "scenario-to-production-pipeline",
+       "url": "https://github.com/elsayedelmandoh/scenario-to-production-pipeline",
+       "type": "Project",
+       "description": "Private client delivery: a fully local, offline AI platform taken from scenario to production.",
+       "private": true,
+       "badge": null
+      },
+      {
+       "name": "egyptian-tts-tiny-voca",
+       "url": "https://github.com/elsayedelmandoh/egyptian-tts-tiny-voca",
+       "type": "Project",
+       "description": "Egyptian Arabic and MSA text to speech on the CPU through ONNX Runtime, with samples and measured speed.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "egyptian-dialect-agent",
+       "url": "https://github.com/elsayedelmandoh/egyptian-dialect-agent",
+       "type": "Project",
+       "description": "Voice agent on a CPU: faster-whisper hears the question, Jais-3-7B or Karnak-6B answers, tiny-voca speaks it back.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "arabic-meeting-interpreter",
+       "url": "https://github.com/elsayedelmandoh/arabic-meeting-interpreter",
+       "type": "Project",
+       "description": "Live interpreter in both directions: Arabic speech to English voice in the meeting, and the meeting's English audio back to Arabic text and speech.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "arabic-hybrid-rag",
+       "url": "https://github.com/elsayedelmandoh/arabic-hybrid-rag",
+       "type": "Project",
+       "description": "Hybrid retrieval over Arabic text: BM25 + bge-m3 + reranker feeding ALLaM-7B, with a Langfuse/LangSmith observability guide.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "passive-recon-orchestrator",
+       "url": "https://github.com/elsayedelmandoh/passive-recon-orchestrator",
+       "type": "Project",
+       "description": "The orchestration slice of a multi-agent reconnaissance system, built and run: scope validator, DNS, certificate transparency and RDAP agents, and the cross-check between sources. Two public targets in 2.39 s.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "rag-in-production-from-prototype-to-deployment",
+       "url": "https://github.com/elsayedelmandoh/rag-in-production-from-prototype-to-deployment",
+       "type": "Project",
+       "description": "Six research notebooks that build a RAG pipeline piece by piece, then the package they feed.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "red-blue-campaign-sim",
+       "url": "https://github.com/elsayedelmandoh/red-blue-campaign-sim",
+       "type": "Project",
+       "description": "Horus implementation: a red team that runs a watermarked campaign in four phases from a few controlled accounts, and a blue team that scores coordination from text similarity, posting timing and the interaction graph, with account profiling and DFIR forensics, on Arabic and English text. `loop` runs both sides round after round, each adapting to the other.",
+       "private": true,
+       "badge": null
+      },
+      {
+       "name": "friend-recommender",
+       "url": "https://github.com/elsayedelmandoh/friend-recommender",
+       "type": "Project",
+       "description": "Seven recommender models on the public Last.fm Asia graph, evaluated against each other, with the figures and the sources in the repository.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "instagram-media-scraper",
+       "url": "https://github.com/elsayedelmandoh/instagram-media-scraper",
+       "type": "Project",
+       "description": "Scripts that pull media off Instagram: a single-reel downloader that takes a session id, and a Selenium flow that searches a handle or keyword and collects each post's images and videos. Needs your own logged-in session.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "childcare-vision-notebooks",
+       "url": "https://github.com/elsayedelmandoh/childcare-vision-notebooks",
+       "type": "Project",
+       "description": "Four computer-vision tasks around watching over a child: activity recognition, facial expression, clothing segmentation with a similarity pass, and child and caregiver detection with YOLOv8. The notebooks are the record; `src/childcare_vision` is the part that runs, one entry point per task.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "sdn-dos-detection",
+       "url": "https://github.com/elsayedelmandoh/sdn-dos-detection",
+       "type": "Project",
+       "description": "Paper on denial-of-service attacks.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "qatar-events-scraper",
+       "url": "https://github.com/elsayedelmandoh/qatar-events-scraper",
+       "type": "Project",
+       "description": "Scraper for the Visit Qatar events calendar: 20 cards parsed into 10 unique events with venue, coordinates and dates, written to JSON and SQLite, plus a report on the four other sites.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "medical-intent-chatbot",
+       "url": "https://github.com/elsayedelmandoh/medical-intent-chatbot",
+       "type": "Project",
+       "description": "Medical Q&A bot over 19 intents: a bag-of-words sentence, a three-layer PyTorch classifier, a reply from the matched intent's list, and a 0.75 confidence gate that says it does not understand instead of guessing.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "horus",
+       "url": "https://github.com/elsayedelmandoh/horus",
+       "type": "Project",
+       "description": "Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation.",
+       "private": true,
+       "badge": null
+      }
+     ],
+     "blank_before": true
+    },
+    {
+     "title": "Open-source contributions, merged",
+     "rows": [
+      {
+       "name": "openhalal #107",
+       "url": "https://github.com/sTUNTOW/openhalal/pull/107",
+       "type": "Project",
+       "description": "Arabic: find E471 written noun first and transliterated (issue #104). Merged 2026-12-16.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "ofinTech-Desk #140",
+       "url": "https://github.com/OfinTech/ofinTech-Desk/pull/140",
+       "type": "Project",
+       "description": "Arabic is folded once, so a word is found however it was written (#105). Merged 2026-12-13.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "openhalal #64",
+       "url": "https://github.com/sTUNTOW/openhalal/pull/64",
+       "type": "Project",
+       "description": "Arabic: stop false alarms on \"contains no pork\" and \"alcohol-free\" (#46). Merged 2026-12-13.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "shamy-arabic-nlp #476",
+       "url": "https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/476",
+       "type": "Project",
+       "description": "Spell six everyday words with lexicon entries (#353). Merged 2026-12-13.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "shamy-arqam #8",
+       "url": "https://github.com/omarelshamy25x/shamy-arqam/pull/8",
+       "type": "Project",
+       "description": "Add find_digits() and build digit_style() on it (#3). Merged 2026-12-13.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "shamy-arabic-nlp #474",
+       "url": "https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/474",
+       "type": "Project",
+       "description": "Spell six everyday Egyptian words with lexicon entries (#404). Merged 2026-12-13.",
+       "private": false,
+       "badge": null
+      }
+     ],
+     "blank_before": true,
+     "notes": "Pull requests to other people's repositories that were reviewed and merged upstream. Counted as Project.\n\nMirrors the contribution cards on Plate 03, Projects. Pull requests against other people's repositories: one row per contribution, not repositories, so they are not counted in the 108.\n\nA merged pull request is typed Project: he wrote it, it landed, and it stands as work he delivered."
+    },
+    {
+     "title": "Open-source contributions, open",
+     "rows": [
+      {
+       "name": "mishkal #75",
+       "url": "https://github.com/linuxscout/mishkal/pull/75",
+       "type": "Fork",
+       "description": "Document the Flask web interface so the README's run instructions work, and log inside the web directory when the configured path is missing (issue #66). Open.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "Maha #111",
+       "url": "https://github.com/TRoboto/Maha/pull/111",
+       "type": "Fork",
+       "description": "Bump retired action pins so CI can run again. Open.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "camel_tools #179",
+       "url": "https://github.com/CAMeL-Lab/camel_tools/pull/179",
+       "type": "Fork",
+       "description": "Document Analyzer backoff modes (fixes #49). Open.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "camel_tools #189",
+       "url": "https://github.com/CAMeL-Lab/camel_tools/pull/189",
+       "type": "Fork",
+       "description": "Move the deep learning dependencies into a `dl` extra, so installing camel-tools for the character utilities no longer pulls torch and its CUDA wheels (#173). Open. Progress 2026-12-31: added direct tests for `raise_dl_import_error` (both branches) and covered `dill`, the eighth `dl` dependency the tests had left out (commit 4606c50).",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "Maha #110",
+       "url": "https://github.com/TRoboto/Maha/pull/110",
+       "type": "Fork",
+       "description": "Raise typing-extensions constraint to ^4.0.0 (fixes #108). Open.",
+       "private": false,
+       "badge": null
+      }
+     ],
+     "blank_before": true,
+     "notes": "Pull requests to other people's repositories that are still open and waiting on the maintainers. Counted as Fork until they merge.\n\nAn open pull request is typed Fork: it is work offered against someone else's repository and not yet theirs."
+    },
+    {
+     "title": "Open-source contributions, planned",
+     "rows": [
+      {
+       "name": "markitdown #2336",
+       "url": "https://github.com/microsoft/markitdown/issues/2336",
+       "type": "Fork",
+       "description": "Arabic and RTL PDF text is extracted in visual order. See [his scoping comment](https://github.com/microsoft/markitdown/issues/2336#issuecomment-7818534915) on the issue. Work sits on the [fix-pdf-arabic-rtl](https://github.com/elsayedelmandoh/markitdown/tree/fix-pdf-arabic-rtl) branch: the converter fix, a real visual-order PDF fixture, and an end-to-end test that fails on the parent commit and passes on the branch, black clean. No pull request yet: no maintainer has replied, and #2882 already covers the reading order.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "kitab-metadata-automation #3",
+       "url": "https://github.com/OpenITI/kitab-metadata-automation/issues/3",
+       "type": "Fork",
+       "description": "The metadata script needs validation checks.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "kitab-metadata-automation #2",
+       "url": "https://github.com/OpenITI/kitab-metadata-automation/issues/2",
+       "type": "Fork",
+       "description": "Metadata population uses conflicting text versions.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "python-arabic-reshaper #97",
+       "url": "https://github.com/mpcabd/python-arabic-reshaper/issues/97",
+       "type": "Fork",
+       "description": "The README image links are broken.",
+       "private": false,
+       "badge": null
+      }
+     ],
+     "blank_before": true,
+     "notes": "Open-source work that has not reached a pull request yet: issues picked and scoped, no code submitted. Counted as Fork, and a row moves up to open the moment its pull request is opened.\n\nAn issue or a branch with no pull request yet is typed Fork, the same as an open one; an item leaves this table the moment a pull request opens."
+    }
+   ]
+  },
+  {
+   "title": "Services",
+   "rows": [
+    {
+     "name": "small-business-whatsapp-bot",
+     "url": "https://github.com/elsayedelmandoh/small-business-whatsapp-bot",
+     "type": "Project",
+     "description": "Arabic WhatsApp bot for small businesses: an education centre, a beauty centre, a gym and a clinic on one config-driven engine, with a browser demo.",
+     "private": true,
+     "badge": null
+    },
+    {
+     "name": "service-provider-assistant",
+     "url": "https://github.com/elsayedelmandoh/service-provider-assistant",
+     "type": "Project",
+     "description": "Arabic WhatsApp assistant for service providers who visit clients at home: bookings, voice notes and a real calendar. Pilot.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "lord-fit",
+     "url": "https://github.com/elsayedelmandoh/lord-fit",
+     "type": "Project",
+     "description": "lord.fit, a subscription coaching platform for fitness trainers with three levels (platform owner, coach, client): workout plans, nutrition programs, a video library and subscription management, each coach's workspace isolated. No signup and no server.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "storefront-concierge",
+     "url": "https://github.com/elsayedelmandoh/storefront-concierge",
+     "type": "Project",
+     "description": "Arabic product-enquiry assistant for an online beauty store: answers from the shop's own catalog and policies, shows the source under every reply, and abstains instead of guessing. Ships twice: PyTorch with multilingual-e5-small on Gradio, and the same retrieval in the browser through Pyodide.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "viewing-desk",
+     "url": "https://github.com/elsayedelmandoh/viewing-desk",
+     "type": "Project",
+     "description": "Photo-aware Arabic enquiry desk for estate agencies: a buyer sends a question with a photo, the desk says in one line what the photo shows, matches the question to the agency's listings with sources, and books a viewing when one fits. Sample inventory of 25 listings.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "python-crash-course",
+     "url": "https://github.com/elsayedelmandoh/python-crash-course",
+     "type": "Coursework",
+     "description": "Hands-On, Project-Based Introduction to Programming by Eric Matthes.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "bilingual-intent-chatbot",
+     "url": "https://github.com/elsayedelmandoh/bilingual-intent-chatbot",
+     "type": "Project",
+     "description": "Intent chatbot over a small set of service and repair questions, in the browser or the terminal with no API keys: the bundled Keras model was trained on English only, and Arabic messages are matched against the Arabic intent patterns and return the paired reply. Keeps the original review-sentiment notebooks, including a bidirectional LSTM.",
+     "private": false,
+     "badge": null
+    }
+   ],
+   "blank_before": true
+  },
+  {
+   "title": "Education",
+   "rows": [],
+   "blank_before": true,
+   "children": [
+    {
+     "title": "Master's deliverables",
+     "rows": [
+      {
+       "name": "minimal-lm",
+       "url": "https://github.com/MinimalLM/minimal-lm",
+       "type": "Project",
+       "description": "CISC-898 master's project: verbosity-aware decoding for token-efficient language model inference, generating fewer tokens without retraining while the answers stay complete.",
+       "private": false,
+       "badge": "private organisation"
+      },
+      {
+       "name": "cisc856-sarsa-vs-q-learning",
+       "url": "https://github.com/elsayedelmandoh/cisc856-sarsa-vs-q-learning",
+       "type": "Project",
+       "description": "CISC 856 course project: SARSA and Q-learning on a 10x9 gridworld.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "cisc856-atari-rl-benchmarking",
+       "url": "https://github.com/elsayedelmandoh/cisc856-atari-rl-benchmarking",
+       "type": "Project",
+       "description": "CISC 856 course project: reproducible DQN, PPO and DiscreteSAC benchmarks on Atari 2600, with a proposal and a final report.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "cisc856-monte-carlo-control",
+       "url": "https://github.com/elsayedelmandoh/cisc856-monte-carlo-control",
+       "type": "Project",
+       "description": "CISC 856 course project: four Monte Carlo RL algorithms on a 3x4 gridworld, exploring starts, epsilon-greedy and off-policy weighted importance sampling.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "cisc856-gridworld-mdp",
+       "url": "https://github.com/elsayedelmandoh/cisc856-gridworld-mdp",
+       "type": "Project",
+       "description": "CISC 856 course project: gridworld MDP solved with a linear system, value iteration and policy iteration.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "cisc867-lightweight-speech-emotion-recognition",
+       "url": "https://github.com/elsayedelmandoh/cisc867-lightweight-speech-emotion-recognition",
+       "type": "Project",
+       "description": "CISC 867 course project: six-class speech emotion recognition on RAVDESS, a 150k-parameter 1D CNN against an MFCC and SVM baseline.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "cisc839-review-effort-clustering-and-classification",
+       "url": "https://github.com/elsayedelmandoh/cisc839-review-effort-clustering-and-classification",
+       "type": "Project",
+       "description": "CISC 839 course project: PR review-effort analysis with k-means and TF-IDF on the MSR 2026 mining-challenge dataset.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "cisc886-cloud-conversational-chatbot",
+       "url": "https://github.com/elsayedelmandoh/cisc886-cloud-conversational-chatbot",
+       "type": "Project",
+       "description": "CISC 886 course project: cloud-based conversational chatbot on AWS (EC2, EMR, S3), QLoRA fine-tuning with PySpark, served with Ollama and Open WebUI.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "cisc839-merge-time-of-agentic-pull-requests",
+       "url": "https://github.com/elsayedelmandoh/cisc839-merge-time-of-agentic-pull-requests",
+       "type": "Project",
+       "description": "CISC 839 course project: regression and survival analysis of AI- versus human-authored pull requests, where AI PRs merge 79.5% faster.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "cisc886-lab8-cicd",
+       "url": "https://github.com/elsayedelmandoh/cisc886-lab8-cicd",
+       "type": "Project",
+       "description": "CISC 886 course lab: a small tasks API built to practise CI/CD, Node and Express in front of PostgreSQL, containerised with Docker, with a GitHub Actions pipeline.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "cisc839-review-effort-agentic-vs-human-prs",
+       "url": "https://github.com/elsayedelmandoh/cisc839-review-effort-agentic-vs-human-prs",
+       "type": "Project",
+       "description": "CISC 839 course project: whether AI-authored pull requests need more review effort, EDA, hypothesis tests and OLS on 27,640 PRs.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "csai801-bike-availability-ensembles",
+       "url": "https://github.com/elsayedelmandoh/csai801-bike-availability-ensembles",
+       "type": "Project",
+       "description": "CSAI-801 course project: predicting, one hour ahead, whether a Toronto bike-share station will be usable: available, at risk, or empty.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "csai801-sentiment-sleuth",
+       "url": "https://github.com/elsayedelmandoh/csai801-sentiment-sleuth",
+       "type": "Project",
+       "description": "CSAI-801 course project: whether classical ML still holds up for sentiment, an SGD pipeline at 0.89 accuracy, built to run cheap.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "csai810-russ-rag-tutor",
+       "url": "https://github.com/elsayedelmandoh/csai810-russ-rag-tutor",
+       "type": "Project",
+       "description": "CSAI-810 course graduation project: offline RAG tutor that ingests course PDFs and answers with citations, scoped to the student's own material.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "csai810-grounded-web-search",
+       "url": "https://github.com/elsayedelmandoh/csai810-grounded-web-search",
+       "type": "Project",
+       "description": "CSAI-810 course project: a Gradio app that combines Google Search with Gemini for grounded, contextual answers.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "csai810-multimodal-chatbot",
+       "url": "https://github.com/elsayedelmandoh/csai810-multimodal-chatbot",
+       "type": "Project",
+       "description": "CSAI-810 course project: a chatbot that takes text and images together and reasons over the visual content.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "csai810-instructor-for-agentic-ai",
+       "url": "https://github.com/elsayedelmandoh/csai810-instructor-for-agentic-ai",
+       "type": "Project",
+       "description": "CSAI-810 course project: an AI instructor for agentic AI, built with the Groq API and Gradio.",
+       "private": false,
+       "badge": null
+      }
+     ],
+     "blank_before": true
+    },
+    {
+     "title": "Bachelor's deliverables",
+     "rows": [
+      {
+       "name": "academic-linkedup",
+       "url": "https://github.com/elsayedelmandoh/academic-linkedup",
+       "type": "Project",
+       "description": "An academic networking platform for the Egyptian education sector: Django REST API, skill profiles, and cosine-similarity matching with an explained score for every match. Graduation project, 2024.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "hospital-management-system",
+       "url": "https://github.com/elsayedelmandoh/hospital-management-system",
+       "type": "Project",
+       "description": "Hospital database schema with a Tkinter desktop front end.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "offline-mental-health-companion",
+       "url": "https://github.com/elsayedelmandoh/offline-mental-health-companion",
+       "type": "Project",
+       "description": "An offline mental-health companion with sign-language accessibility: a safety screen first, then emotion-aware support, 28 coping exercises, and sign gloss and lessons. No account, no server, nothing leaves the device.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "car-system-java",
+       "url": "https://github.com/elsayedelmandoh/car-system-java",
+       "type": "Project",
+       "description": "Java exercise in classes and inheritance: a car agency that rents and sells.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "library-db-system",
+       "url": "https://github.com/elsayedelmandoh/library-db-system",
+       "type": "Project",
+       "description": "Library database design: logical ERD, physical schema, class diagram and the SQL.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "gemilla",
+       "url": "https://github.com/elsayedelmandoh/gemilla",
+       "type": "Project",
+       "description": "GemiLla is a Streamlit-based project that allows two conversational agents, Gemini and LLaMA, to engage in interactive discussions. It demonstrates the...",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "text-emotion-classifier",
+       "url": "https://github.com/elsayedelmandoh/text-emotion-classifier",
+       "type": "Project",
+       "description": "Three-way classification of short social posts into negative, neutral or positive: TF-IDF and Naive Bayes at 94% validation and 91% test, against an LSTM at 92% and 93%.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "brazilian-e-commerce",
+       "url": "https://github.com/elsayedelmandoh/brazilian-e-commerce",
+       "type": "Project",
+       "description": "Predicts whether a Brazilian marketplace order ends with a satisfied customer, from the order's own numbers, with a Streamlit app on top.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "card-match-game",
+       "url": "https://github.com/elsayedelmandoh/card-match-game",
+       "type": "Project",
+       "description": "Card game in two builds with the same rules: the original Tkinter window and a Gradio version that runs in a browser. 36-card deck, four cards a side, Play swaps a random card from each row, three passes end it.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "personal-assistant-speech-text",
+       "url": "https://github.com/elsayedelmandoh/personal-assistant-speech-text",
+       "type": "Project",
+       "description": "Streamlit assistant that answers with Gemini (gemini-flash-latest, through its OpenAI-compatible endpoint), takes a spoken or typed question, and reads the reply back with pyttsx3.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "traffic-lights",
+       "url": "https://github.com/elsayedelmandoh/traffic-lights",
+       "type": "Project",
+       "description": "Four-way traffic-light controller with pedestrian crossing, written in Assembly.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "pharmacy-management-system",
+       "url": "https://github.com/elsayedelmandoh/pharmacy-management-system",
+       "type": "Project",
+       "description": "Pharmacy management system built from an IS202 system analysis: batch-level stock with FEFO expiry handling, orders, invoices, cash and card payments, supplier orders, payroll and daily reports, over SQLite.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "attendance-management-system",
+       "url": "https://github.com/elsayedelmandoh/attendance-management-system",
+       "type": "Project",
+       "description": "Face-recognition attendance: faces are encoded, matched against a known set and logged to a sheet.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "dandy-walker-image-processing",
+       "url": "https://github.com/elsayedelmandoh/dandy-walker-image-processing",
+       "type": "Project",
+       "description": "Written reports on Dandy-Walker malformation and its image processing.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "course-registration-system",
+       "url": "https://github.com/elsayedelmandoh/course-registration-system",
+       "type": "Project",
+       "description": "Course-enrolment website: HTML and CSS front end with a C# back end.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "personal-assistant-chatbot",
+       "url": "https://github.com/elsayedelmandoh/personal-assistant-chatbot",
+       "type": "Project",
+       "description": "Semester 6 NLP coursework.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "rio-game",
+       "url": "https://github.com/elsayedelmandoh/rio-game",
+       "type": "Project",
+       "description": "Small Python game with a bot opponent.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "arduino-menu",
+       "url": "https://github.com/elsayedelmandoh/arduino-menu",
+       "type": "Project",
+       "description": "Arduino menu on a screen, scrolled and set with a rotary encoder.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "esp8266-wifi-rover",
+       "url": "https://github.com/elsayedelmandoh/esp8266-wifi-rover",
+       "type": "Project",
+       "description": "Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack.",
+       "private": false,
+       "badge": null
+      }
+     ],
+     "blank_before": true
+    }
+   ]
+  },
+  {
+   "title": "Certificates",
+   "rows": [
+    {
+     "name": "python-for-data-science-ai-development",
+     "url": "https://github.com/elsayedelmandoh/python-for-data-science-ai-development",
+     "type": "Coursework",
+     "description": "Python for Data Science, AI & Development on Coursera.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "aws-ml-coding",
+     "url": "https://github.com/elsayedelmandoh/aws-ml-coding",
+     "type": "Coursework",
+     "description": "Course work from an AWS machine-learning program, kept as notebooks: three modules, the module labs, a linear-regression lab, and a Python-for-AI set.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "natural-language-processing",
+     "url": "https://github.com/elsayedelmandoh/natural-language-processing",
+     "type": "Coursework",
+     "description": "NLP notebooks in Python, from the basics to advanced text processing.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "unsupervised-machine-learning",
+     "url": "https://github.com/elsayedelmandoh/unsupervised-machine-learning",
+     "type": "Coursework",
+     "description": "Unsupervised-learning notebooks: k-means, PCA and t-SNE.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "artificial-neural-networks",
+     "url": "https://github.com/elsayedelmandoh/artificial-neural-networks",
+     "type": "Coursework",
+     "description": "Neural networks built three ways: from scratch in NumPy, in TensorFlow and in PyTorch.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "deep-neural-networks",
+     "url": "https://github.com/elsayedelmandoh/deep-neural-networks",
+     "type": "Coursework",
+     "description": "Deep-learning notebooks: data preparation, CNNs, LSTMs, embeddings and inference.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "computer-vision",
+     "url": "https://github.com/elsayedelmandoh/computer-vision",
+     "type": "Coursework",
+     "description": "Computer-vision notebooks in Python, from image basics to advanced processing.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "supervised-machine-learning",
+     "url": "https://github.com/elsayedelmandoh/supervised-machine-learning",
+     "type": "Coursework",
+     "description": "Supervised-learning notebooks, classification and regression, with PyCaret examples.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "explority-data-analysis",
+     "url": "https://github.com/elsayedelmandoh/explority-data-analysis",
+     "type": "Coursework",
+     "description": "Exploratory data analysis notebooks: techniques for finding structure in a dataset.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "python",
+     "url": "https://github.com/elsayedelmandoh/python",
+     "type": "Coursework",
+     "description": "Python scripts and examples, from beginner exercises upward.",
+     "private": false,
+     "badge": null
+    }
+   ]
+  },
+  {
+   "title": "Awards",
+   "rows": [
+    {
+     "name": "rate-limiter",
+     "url": "https://github.com/elsayedelmandoh/rate-limiter",
+     "type": "Project",
+     "description": "Thread-safe API rate limiting in Python: a sliding window per client and endpoint, and a token bucket with time-based refill, behind one interface, with a measured offered-load benchmark.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "kaggle-disaster-tweets-distilbert",
+     "url": "https://github.com/elsayedelmandoh/kaggle-disaster-tweets-distilbert",
+     "type": "Project",
+     "description": "Kaggle Disaster Tweets (nlp-getting-started): TF-IDF baseline and a fine-tuned DistilBERT, public leaderboard 0.83634, rank 203 of about 818 teams.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "laser-targeting-simulation",
+     "url": "https://github.com/elsayedelmandoh/laser-targeting-simulation",
+     "type": "Project",
+     "description": "Record of entry R07, AI-Laser Weapon, for Change Makers 2023 from Egyptian Russian University: what the entry was for and the competition it was submitted to. No design material in the repository.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "medgenius-diagnosis-assistant",
+     "url": "https://github.com/elsayedelmandoh/medgenius-diagnosis-assistant",
+     "type": "Project",
+     "description": "AI healthcare platform for faster diagnosis and remote consultation. 16th UGRF Competition.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "campaign-budget-agent",
+     "url": "https://github.com/elsayedelmandoh/campaign-budget-agent",
+     "type": "Project",
+     "description": "HackerRank Orchestrate December 2026 entry: a campaign budget agent that splits each client's remaining ad budget across 30 campaigns, with its evaluator, reports and the three submission files, plus the five archived practice editions.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "spherex-sky-blinker",
+     "url": "https://github.com/elsayedelmandoh/spherex-sky-blinker",
+     "type": "Project",
+     "description": "Web tool that blinks SPHEREx sky images over time, built for the 2026 NASA Space Apps Challenge.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "spaceeye-geoai",
+     "url": "https://github.com/elsayedelmandoh/spaceeye-geoai",
+     "type": "Project",
+     "description": "Ranks 12 coded R7 compounds for an inspection committee from free satellite data, with a Streamlit dashboard and a hybrid RAG chatbot.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "ammit-agent-sentinel",
+     "url": "https://github.com/elsayedelmandoh/ammit-agent-sentinel",
+     "type": "Project",
+     "description": "The written design of an ITC 2026 entry, plus the sentinel protocol built and measured: 5 of 5 injections caught at the first reasoning step, 3 killed automatically, 0 of the 5 clean documents flagged.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "egyptian-dialect-asr",
+     "url": "https://github.com/elsayedelmandoh/egyptian-dialect-asr",
+     "type": "Project",
+     "description": "Entry abstract for the 8th Military Technical College competition (AIC-2) on Arabic speech recognition for the Egyptian dialect in noisy, overlapping audio. The abstract and the competition's own forms are kept, beside a separate implementation: Whisper tiny adapted on the MGB-3 Egyptian Arabic mirror, scored on clean, noise and overlap conditions.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "smart-farming",
+     "url": "https://github.com/elsayedelmandoh/smart-farming",
+     "type": "Project",
+     "description": "ADC 2023 entry (project 359) built out as software that runs: saliency proposals feed a nine-class insect classifier on a frozen ResNet-18 embedding, 0.678 held-out accuracy and 0.661 macro-F1 with a 0.926 pest-versus-non-target AUC, then camera-to-head geometry for the laser angles, 2.82 mm rms aim error at 0.62 m. The threshold sweep, the Gradio app and the demo video report where it fails at field scale.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "detect-terrorists",
+     "url": "https://github.com/elsayedelmandoh/detect-terrorists",
+     "type": "Project",
+     "description": "YOLOv8x model that separates civilians from armed individuals and detects weapons. Air Defense College competition.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "military-news-sentiment",
+     "url": "https://github.com/elsayedelmandoh/military-news-sentiment",
+     "type": "Project",
+     "description": "The ITC 2023 proposal, plus a pipeline over public news: 126 headlines sorted into politics-only and military, scored with VADER, with a hand-labelled precision and recall check.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "arabic-summarization-mt5",
+     "url": "https://github.com/elsayedelmandoh/arabic-summarization-mt5",
+     "type": "Project",
+     "description": "Fine-tuned mT5-base for Arabic abstractive summarization, run from the command line on a CPU with no GPU and no API key: a paragraph in, a short summary out, scored with ROUGE on the competition validation set (R-1 0.10, R-2 0.02, R-L 0.08).",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "space-food-3d-printing",
+     "url": "https://github.com/elsayedelmandoh/space-food-3d-printing",
+     "type": "Project",
+     "description": "\"Power of 3D\": a Global Sustainability Space Challenge application proposing 3D-printed food for astronauts, with a slicing and material estimate of what one printed portion would cost.",
+     "private": false,
+     "badge": null
+    }
+   ],
+   "blank_before": true
+  },
+  {
+   "title": "Contact",
+   "rows": [
+    {
+     "name": "blueprint",
+     "url": "https://github.com/elsayedelmandoh/blueprint",
+     "type": "Idea",
+     "description": "Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own.",
+     "private": true,
+     "badge": null
+    },
+    {
+     "name": "elevenone",
+     "url": "https://github.com/elsayedelmandoh/elevenone",
+     "type": "Idea",
+     "description": "Working record for the Eleven One brand as it stood on 12 December 2026: the decisions and the checks behind them, the questions still open, and the logo and palette artwork the identity was chosen from. Not a finished brand book.",
+     "private": true,
+     "badge": null
+    },
+    {
+     "name": "elsayedelmandoh.github.io",
+     "url": "https://github.com/elsayedelmandoh/elsayedelmandoh.github.io",
+     "type": "Project",
+     "description": "Portfolio site, served on GitHub Pages.",
+     "private": false,
+     "badge": null
+    },
+    {
+     "name": "elsayedelmandoh",
+     "url": "https://github.com/elsayedelmandoh/elsayedelmandoh",
+     "type": "Profile",
+     "description": "Profile README.",
+     "private": false,
+     "badge": null
+    }
+   ],
+   "blank_before": true
+  }
+ ],
+ "footer": "Portfolio: https://elsayedelmandoh.github.io/ · LinkedIn: https://www.linkedin.com/in/elsayed-elmandoh-b5849a1b8/ · elsayedelmandoh7@gmail.com",
+ "repos": [
+  {
+   "name": "medgenius-diagnosis-assistant",
+   "url": "https://github.com/elsayedelmandoh/medgenius-diagnosis-assistant",
+   "description": "AI healthcare platform for faster diagnosis and remote consultation. 16th UGRF Competition.",
+   "private": false,
+   "site": {
+    "order": 0,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "arabic-hybrid-rag",
+   "url": "https://github.com/elsayedelmandoh/arabic-hybrid-rag",
+   "description": "Hybrid retrieval over Arabic text: BM25 + bge-m3 + reranker feeding ALLaM-7B, with a Langfuse/LangSmith observability guide.",
+   "private": false,
+   "site": {
+    "order": 1,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "cisc867-lightweight-speech-emotion-recognition",
+   "url": "https://github.com/elsayedelmandoh/cisc867-lightweight-speech-emotion-recognition",
+   "description": "CISC 867 course project: six-class speech emotion recognition on RAVDESS, a 150k-parameter 1D CNN against an MFCC and SVM baseline.",
+   "private": false,
+   "site": {
+    "order": 2,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   },
+   "site_description": "CISC 867 project: six-class speech emotion recognition on RAVDESS, a 150k-parameter 1D CNN against an MFCC and SVM baseline."
+  },
+  {
+   "name": "cisc886-cloud-conversational-chatbot",
+   "url": "https://github.com/elsayedelmandoh/cisc886-cloud-conversational-chatbot",
+   "description": "CISC 886 course project: cloud-based conversational chatbot on AWS (EC2, EMR, S3), QLoRA fine-tuning with PySpark, served with Ollama and Open WebUI.",
+   "private": false,
+   "site": {
+    "order": 3,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   },
+   "site_description": "Cloud-based conversational chatbot on AWS (EC2, EMR, S3): QLoRA fine-tuning with PySpark, served with Ollama and Open WebUI."
+  },
+  {
+   "name": "csai801-bike-availability-ensembles",
+   "url": "https://github.com/elsayedelmandoh/csai801-bike-availability-ensembles",
+   "description": "CSAI-801 course project: predicting, one hour ahead, whether a Toronto bike-share station will be usable: available, at risk, or empty.",
+   "private": false,
+   "site": {
+    "order": 4,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   },
+   "site_description": "Predicting, one hour ahead, whether a Toronto bike-share station will be usable: available, at risk, or empty."
+  },
+  {
+   "name": "csai801-sentiment-sleuth",
+   "url": "https://github.com/elsayedelmandoh/csai801-sentiment-sleuth",
+   "description": "CSAI-801 course project: whether classical ML still holds up for sentiment, an SGD pipeline at 0.89 accuracy, built to run cheap.",
+   "private": false,
+   "site": {
+    "order": 5,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   },
+   "site_description": "Tests whether classical ML still holds up for sentiment: an SGD pipeline at 0.89 accuracy, built to run cheap."
+  },
+  {
+   "name": "rag-in-production-from-prototype-to-deployment",
+   "url": "https://github.com/elsayedelmandoh/rag-in-production-from-prototype-to-deployment",
+   "description": "Six research notebooks that build a RAG pipeline piece by piece, then the package they feed.",
+   "private": false,
+   "site": {
+    "order": 6,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "csai810-instructor-for-agentic-ai",
+   "url": "https://github.com/elsayedelmandoh/csai810-instructor-for-agentic-ai",
+   "description": "CSAI-810 course project: an AI instructor for agentic AI, built with the Groq API and Gradio.",
+   "private": false,
+   "site": {
+    "order": 7,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   },
+   "site_description": "AI instructor for agentic AI, built with the Groq API and Gradio."
+  },
+  {
+   "name": "evaluating-language-models-for-harmful-prompt-detection",
+   "url": "https://github.com/elsayedelmandoh/evaluating-language-models-for-harmful-prompt-detection",
+   "description": "Compares Gemini 1.5 Flash and Claude 3 Sonnet on detecting harmful prompts, with LangChain and prompt engineering.",
+   "private": false,
+   "site": {
+    "order": 8,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "skin-cancer-mnist",
+   "url": "https://github.com/elsayedelmandoh/skin-cancer-mnist",
+   "description": "Developed a skin cancer detection model using the VGG16 architecture and the MNIST dataset of skin cancer images. The project involved data preparation,...",
+   "private": false,
+   "site": {
+    "order": 9,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "semantic-search-lsi-labse",
+   "url": "https://github.com/elsayedelmandoh/semantic-search-lsi-labse",
+   "description": "Semantic search over movie plots with LSI and LaBSE, 87% MAP. Built during a Widebot NLP programme.",
+   "private": false,
+   "site": {
+    "order": 10,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "bilingual-intent-chatbot",
+   "url": "https://github.com/elsayedelmandoh/bilingual-intent-chatbot",
+   "description": "Intent chatbot over a small set of service and repair questions, in the browser or the terminal with no API keys: the bundled Keras model was trained on English only, and Arabic messages are matched against the Arabic intent patterns and return the paired reply. Keeps the original review-sentiment notebooks, including a bidirectional LSTM.",
+   "private": false,
+   "site": {
+    "order": 11,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "instagram-media-scraper",
+   "url": "https://github.com/elsayedelmandoh/instagram-media-scraper",
+   "description": "Scripts that pull media off Instagram: a single-reel downloader that takes a session id, and a Selenium flow that searches a handle or keyword and collects each post's images and videos. Needs your own logged-in session.",
+   "private": false,
+   "site": {
+    "order": 12,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "childcare-vision-notebooks",
+   "url": "https://github.com/elsayedelmandoh/childcare-vision-notebooks",
+   "description": "Four computer-vision tasks around watching over a child: activity recognition, facial expression, clothing segmentation with a similarity pass, and child and caregiver detection with YOLOv8. The notebooks are the record; `src/childcare_vision` is the part that runs, one entry point per task.",
+   "private": false,
+   "site": {
+    "order": 13,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "ubuntu-automated-customer-service",
+   "url": "https://github.com/elsayedelmandoh/ubuntu-automated-customer-service",
+   "description": "Developed a Transformer-based model and fine-tuned GPT-2 for building an automated customer service chatbot using the Ubuntu Dialogue Corpus. The...",
+   "private": false,
+   "site": {
+    "order": 14,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "detection-of-denial-of-service",
+   "url": "https://github.com/elsayedelmandoh/detection-of-denial-of-service",
+   "description": "Paper on denial-of-service attacks.",
+   "private": false,
+   "site": {
+    "order": 15,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "devices-price-classification-system-using-python",
+   "url": "https://github.com/elsayedelmandoh/devices-price-classification-system-using-python",
+   "description": "Developed a Devices Price Classification System utilizing a pipeline that incorporates StandardScaler, SelectFromModel, and RandomForestClassifier,...",
+   "private": false,
+   "site": {
+    "order": 16,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "gemilla",
+   "url": "https://github.com/elsayedelmandoh/gemilla",
+   "description": "GemiLla is a Streamlit-based project that allows two conversational agents, Gemini and LLaMA, to engage in interactive discussions. It demonstrates the...",
+   "private": false,
+   "site": {
+    "order": 17,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "sentiment-analysis-amazon-reviews-lstm",
+   "url": "https://github.com/elsayedelmandoh/sentiment-analysis-amazon-reviews-lstm",
+   "description": "Developed sentiment analysis to classify Amazon reviews into positive or negative. Utilized NLTK for text preprocessing, TF-IDF for feature extraction,...",
+   "private": false,
+   "site": {
+    "order": 18,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "medical-image-analysis-with-vgg16-resnet-cnn",
+   "url": "https://github.com/elsayedelmandoh/medical-image-analysis-with-vgg16-resnet-cnn",
+   "description": "Developed multi-models to analyze X-ray images for detecting diseases or abnormalities. Utilized VGG16 with a training accuracy of 74% and a test accuracy...",
+   "private": false,
+   "site": {
+    "order": 19,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "code-evaluator",
+   "url": "https://github.com/elsayedelmandoh/code-evaluator",
+   "description": "Streamlit app that reviews submitted code for task alignment, modularity and efficiency, and flags AI-generated solutions.",
+   "private": false,
+   "site": {
+    "order": 20,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "ai-generated-blog-generator",
+   "url": "https://github.com/elsayedelmandoh/ai-generated-blog-generator",
+   "description": "Streamlit app that writes a blog post from a title using a text model and a matching image model.",
+   "private": false,
+   "site": {
+    "order": 21,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "recognition-id-eru",
+   "url": "https://github.com/elsayedelmandoh/recognition-id-eru",
+   "description": "Streamlit app that reads a university ID card with Tesseract OCR and returns the student's details as a table.",
+   "private": false,
+   "site": {
+    "order": 22,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "dashboard-electropi",
+   "url": "https://github.com/elsayedelmandoh/dashboard-electropi",
+   "description": "Streamlit dashboards over an organisation's platform data: activity, subscriptions, course completion, capstone evaluation and grants.",
+   "private": false,
+   "site": {
+    "order": 23,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "market-segmentation-with-a-dense-neural-network",
+   "url": "https://github.com/elsayedelmandoh/market-segmentation-with-a-dense-neural-network",
+   "description": "Developed a neural network with 4 Dense layers for market segmentation using customer data. The model achieved a mean absolute error of 2.8181 on training...",
+   "private": false,
+   "site": {
+    "order": 24,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "twitter-disaster-classifier",
+   "url": "https://github.com/elsayedelmandoh/twitter-disaster-classifier",
+   "description": "Developed a sentiment analysis pipeline to classify disaster tweets. Utilized NLTK for preprocessing, and fine-tuned the TF-IDF vectorizer and Naive Bayes...",
+   "private": false,
+   "site": {
+    "order": 25,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "customer-segmentation",
+   "url": "https://github.com/elsayedelmandoh/customer-segmentation",
+   "description": "Developed a K-means clustering model for customer segmentation and personalization in an e-commerce context. Utilized PCA for dimensionality reduction and...",
+   "private": false,
+   "site": {
+    "order": 26,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "detect-terrorists",
+   "url": "https://github.com/elsayedelmandoh/detect-terrorists",
+   "description": "YOLOv8x model that separates civilians from armed individuals and detects weapons. Air Defense College competition.",
+   "private": false,
+   "site": {
+    "order": 27,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "airbnb-listing-eda",
+   "url": "https://github.com/elsayedelmandoh/airbnb-listing-eda",
+   "description": "Performed an exploratory data analysis on the Airbnb listings dataset for Amsterdam, revealing that the highest average prices were recorded in 2023, while...",
+   "private": false,
+   "site": {
+    "order": 28,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "tic-tac-toc",
+   "url": "https://github.com/elsayedelmandoh/tic-tac-toc",
+   "description": "Tic-tac-toe on a 3x3 board, three in a row to win.",
+   "private": false,
+   "site": {
+    "order": 29,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "arabic-summarization-mt5",
+   "url": "https://github.com/elsayedelmandoh/arabic-summarization-mt5",
+   "description": "Fine-tuned mT5-base for Arabic abstractive summarization, run from the command line on a CPU with no GPU and no API key: a paragraph in, a short summary out, scored with ROUGE on the competition validation set (R-1 0.10, R-2 0.02, R-L 0.08).",
+   "private": false,
+   "site": {
+    "order": 30,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "brazilian-e-commerce",
+   "url": "https://github.com/elsayedelmandoh/brazilian-e-commerce",
+   "description": "Predicts whether a Brazilian marketplace order ends with a satisfied customer, from the order's own numbers, with a Streamlit app on top.",
+   "private": false,
+   "site": {
+    "order": 31,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "personal-assistant-speech-text",
+   "url": "https://github.com/elsayedelmandoh/personal-assistant-speech-text",
+   "description": "Streamlit assistant that answers with Gemini (gemini-flash-latest, through its OpenAI-compatible endpoint), takes a spoken or typed question, and reads the reply back with pyttsx3.",
+   "private": false,
+   "site": {
+    "order": 32,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   },
+   "site_description": "Developed Personal Assistant using OpenAI GPT-3 integrates AI-driven text and speech interactions. This tool offers intelligent responses through both..."
+  },
+  {
+   "name": "ocr-cnn",
+   "url": "https://github.com/elsayedelmandoh/ocr-cnn",
+   "description": "Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets.",
+   "private": false,
+   "site": {
+    "order": 33,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "face-recognition-attendance-system",
+   "url": "https://github.com/elsayedelmandoh/face-recognition-attendance-system",
+   "description": "Webcam face-recognition attendance, in a single notebook.",
+   "private": false,
+   "site": {
+    "order": 34,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "huawei-ict-academy-ai-instructor",
+   "url": "https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor",
+   "description": "Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023.",
+   "private": false,
+   "site": {
+    "order": 35,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "python-crash-course",
+   "url": "https://github.com/elsayedelmandoh/python-crash-course",
+   "description": "Hands-On, Project-Based Introduction to Programming by Eric Matthes.",
+   "private": false,
+   "site": {
+    "order": 36,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "python-for-data-science-ai-development",
+   "url": "https://github.com/elsayedelmandoh/python-for-data-science-ai-development",
+   "description": "Python for Data Science, AI & Development on Coursera.",
+   "private": false,
+   "site": {
+    "order": 37,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "aws-ml-coding",
+   "url": "https://github.com/elsayedelmandoh/aws-ml-coding",
+   "description": "Course work from an AWS machine-learning program, kept as notebooks: three modules, the module labs, a linear-regression lab, and a Python-for-AI set.",
+   "private": false,
+   "site": {
+    "order": 38,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "deep-ml",
+   "url": "https://github.com/elsayedelmandoh/deep-ml",
+   "description": "Python problem solving: 291 solutions across LeetCode (128), HackerRank (114) and Deep-ML (49), with a full index in INDEX.md.",
+   "private": false,
+   "site": {
+    "order": 39,
+    "group": "Jupyter Notebook",
+    "meta": "Python"
+   },
+   "site_description": "Python problem solving: LeetCode, HackerRank and Deep-ML solutions, with a full index in INDEX.md."
+  },
+  {
+   "name": "natural-language-processing",
+   "url": "https://github.com/elsayedelmandoh/natural-language-processing",
+   "description": "NLP notebooks in Python, from the basics to advanced text processing.",
+   "private": false,
+   "site": {
+    "order": 40,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "unsupervised-machine-learning",
+   "url": "https://github.com/elsayedelmandoh/unsupervised-machine-learning",
+   "description": "Unsupervised-learning notebooks: k-means, PCA and t-SNE.",
+   "private": false,
+   "site": {
+    "order": 41,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "artificial-neural-networks",
+   "url": "https://github.com/elsayedelmandoh/artificial-neural-networks",
+   "description": "Neural networks built three ways: from scratch in NumPy, in TensorFlow and in PyTorch.",
+   "private": false,
+   "site": {
+    "order": 42,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "deep-neural-networks",
+   "url": "https://github.com/elsayedelmandoh/deep-neural-networks",
+   "description": "Deep-learning notebooks: data preparation, CNNs, LSTMs, embeddings and inference.",
+   "private": false,
+   "site": {
+    "order": 43,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "computer-vision",
+   "url": "https://github.com/elsayedelmandoh/computer-vision",
+   "description": "Computer-vision notebooks in Python, from image basics to advanced processing.",
+   "private": false,
+   "site": {
+    "order": 44,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "supervised-machine-learning",
+   "url": "https://github.com/elsayedelmandoh/supervised-machine-learning",
+   "description": "Supervised-learning notebooks, classification and regression, with PyCaret examples.",
+   "private": false,
+   "site": {
+    "order": 45,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "explority-data-analysis",
+   "url": "https://github.com/elsayedelmandoh/explority-data-analysis",
+   "description": "Exploratory data analysis notebooks: techniques for finding structure in a dataset.",
+   "private": false,
+   "site": {
+    "order": 46,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "python",
+   "url": "https://github.com/elsayedelmandoh/python",
+   "description": "Python scripts and examples, from beginner exercises upward.",
+   "private": false,
+   "site": {
+    "order": 47,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "library-db-system",
+   "url": "https://github.com/elsayedelmandoh/library-db-system",
+   "description": "Library database design: logical ERD, physical schema, class diagram and the SQL.",
+   "private": false,
+   "site": {
+    "order": 48,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   }
+  },
+  {
+   "name": "cisc856-sarsa-vs-q-learning",
+   "url": "https://github.com/elsayedelmandoh/cisc856-sarsa-vs-q-learning",
+   "description": "CISC 856 course project: SARSA and Q-learning on a 10x9 gridworld.",
+   "private": false,
+   "site": {
+    "order": 49,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   },
+   "site_description": "SARSA and Q-learning on a 10x9 gridworld."
+  },
+  {
+   "name": "cisc839-review-effort-clustering-and-classification",
+   "url": "https://github.com/elsayedelmandoh/cisc839-review-effort-clustering-and-classification",
+   "description": "CISC 839 course project: PR review-effort analysis with k-means and TF-IDF on the MSR 2026 mining-challenge dataset.",
+   "private": false,
+   "site": {
+    "order": 50,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   },
+   "site_description": "PR review-effort analysis with k-means and TF-IDF on the MSR 2026 mining-challenge dataset."
+  },
+  {
+   "name": "cisc839-merge-time-of-agentic-pull-requests",
+   "url": "https://github.com/elsayedelmandoh/cisc839-merge-time-of-agentic-pull-requests",
+   "description": "CISC 839 course project: regression and survival analysis of AI- versus human-authored pull requests, where AI PRs merge 79.5% faster.",
+   "private": false,
+   "site": {
+    "order": 51,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   },
+   "site_description": "Regression and survival analysis of AI- versus human-authored pull requests; AI PRs merge 79.5% faster."
+  },
+  {
+   "name": "cisc839-review-effort-agentic-vs-human-prs",
+   "url": "https://github.com/elsayedelmandoh/cisc839-review-effort-agentic-vs-human-prs",
+   "description": "CISC 839 course project: whether AI-authored pull requests need more review effort, EDA, hypothesis tests and OLS on 27,640 PRs.",
+   "private": false,
+   "site": {
+    "order": 52,
+    "group": "Jupyter Notebook",
+    "meta": "Jupyter Notebook"
+   },
+   "site_description": "Whether AI-authored pull requests need more review effort: EDA, hypothesis tests and OLS on 27,640 PRs."
+  },
+  {
+   "name": "personal-assistant-chatbot",
+   "url": "https://github.com/elsayedelmandoh/personal-assistant-chatbot",
+   "description": "Semester 6 NLP coursework.",
+   "private": false,
+   "site": {
+    "order": 53,
+    "group": "Python",
+    "meta": "Python"
+   },
+   "site_description": "A Siri-style personal assistant that runs offline: 24 intents, rule-based date parsing, a dialogue manager with slot filling and confirmations, and skills that write reminders, calendar events, drafts and notes. 82.2% held-out intent accuracy, 37/37 slot cases, 24/24 scripted dialogues, 66 tests."
+  },
+  {
+   "name": "dandy-walker-image-processing",
+   "url": "https://github.com/elsayedelmandoh/dandy-walker-image-processing",
+   "description": "Written reports on Dandy-Walker malformation and its image processing.",
+   "private": false,
+   "site": {
+    "order": 54,
+    "group": "Python",
+    "meta": "Python"
+   },
+   "site_description": "Image-processing pipeline for brain MRI: eleven denoising, deblurring, contrast and gray-level slicing steps, Otsu and multi-level Otsu segmentation, and five metrics per run, scored on 60 public slices across three degradations (1,800 runs) and worked through on a public Dandy-Walker case image."
+  },
+  {
+   "name": "qatar-events-scraper",
+   "url": "https://github.com/elsayedelmandoh/qatar-events-scraper",
+   "description": "Scraper for the Visit Qatar events calendar: 20 cards parsed into 10 unique events with venue, coordinates and dates, written to JSON and SQLite, plus a report on the four other sites.",
+   "private": false,
+   "site": {
+    "order": 55,
+    "group": "Python",
+    "meta": "Python"
+   }
+  },
+  {
+   "name": "ammit-agent-sentinel",
+   "url": "https://github.com/elsayedelmandoh/ammit-agent-sentinel",
+   "description": "The written design of an ITC 2026 entry, plus the sentinel protocol built and measured: 5 of 5 injections caught at the first reasoning step, 3 killed automatically, 0 of the 5 clean documents flagged.",
+   "private": false,
+   "site": {
+    "order": 56,
+    "group": "Python",
+    "meta": "Python"
+   }
+  },
+  {
+   "name": "storefront-concierge",
+   "url": "https://github.com/elsayedelmandoh/storefront-concierge",
+   "description": "Arabic product-enquiry assistant for an online beauty store: answers from the shop's own catalog and policies, shows the source under every reply, and abstains instead of guessing. Ships twice: PyTorch with multilingual-e5-small on Gradio, and the same retrieval in the browser through Pyodide.",
+   "private": false,
+   "site": {
+    "order": 57,
+    "group": "Python",
+    "meta": "Python"
+   }
+  },
+  {
+   "name": "viewing-desk",
+   "url": "https://github.com/elsayedelmandoh/viewing-desk",
+   "description": "Photo-aware Arabic enquiry desk for estate agencies: a buyer sends a question with a photo, the desk says in one line what the photo shows, matches the question to the agency's listings with sources, and books a viewing when one fits. Sample inventory of 25 listings.",
+   "private": false,
+   "site": {
+    "order": 58,
+    "group": "Python",
+    "meta": "Python"
+   }
+  },
+  {
+   "name": "rate-limiter",
+   "url": "https://github.com/elsayedelmandoh/rate-limiter",
+   "description": "Thread-safe API rate limiting in Python: a sliding window per client and endpoint, and a token bucket with time-based refill, behind one interface, with a measured offered-load benchmark.",
+   "private": false,
+   "site": {
+    "order": 59,
+    "group": "Python",
+    "meta": "Python"
+   }
+  },
+  {
+   "name": "egyptian-tts-tiny-voca",
+   "url": "https://github.com/elsayedelmandoh/egyptian-tts-tiny-voca",
+   "description": "Egyptian Arabic and MSA text to speech on the CPU through ONNX Runtime, with samples and measured speed.",
+   "private": false,
+   "site": {
+    "order": 60,
+    "group": "Python",
+    "meta": "Python"
+   }
+  },
+  {
+   "name": "egyptian-dialect-agent",
+   "url": "https://github.com/elsayedelmandoh/egyptian-dialect-agent",
+   "description": "Voice agent on a CPU: faster-whisper hears the question, Jais-3-7B or Karnak-6B answers, tiny-voca speaks it back.",
+   "private": false,
+   "site": {
+    "order": 61,
+    "group": "Python",
+    "meta": "Python"
+   }
+  },
+  {
+   "name": "orchestrate-hackerrank",
+   "url": "https://github.com/elsayedelmandoh/orchestrate-hackerrank",
+   "description": "HackerRank Orchestrate December 2026 entry: a campaign budget agent that splits each client's remaining ad budget across 30 campaigns, with its evaluator, reports and the three submission files, plus the five archived practice editions.",
+   "private": false,
+   "site": {
+    "order": 62,
+    "group": "Python",
+    "meta": "Python"
+   }
+  },
+  {
+   "name": "planetx-nasa26",
+   "url": "https://github.com/elsayedelmandoh/planetx-nasa26",
+   "description": "Web tool that blinks SPHEREx sky images over time, built for the 2026 NASA Space Apps Challenge.",
+   "private": false,
+   "site": {
+    "order": 63,
+    "group": "Python",
+    "meta": "Python"
+   }
+  },
+  {
+   "name": "spaceeye-geoai",
+   "url": "https://github.com/elsayedelmandoh/spaceeye-geoai",
+   "description": "Ranks 12 coded R7 compounds for an inspection committee from free satellite data, with a Streamlit dashboard and a hybrid RAG chatbot.",
+   "private": false,
+   "site": {
+    "order": 64,
+    "group": "Python",
+    "meta": "Python"
+   }
+  },
+  {
+   "name": "cisc856-atari-rl-benchmarking",
+   "url": "https://github.com/elsayedelmandoh/cisc856-atari-rl-benchmarking",
+   "description": "CISC 856 course project: reproducible DQN, PPO and DiscreteSAC benchmarks on Atari 2600, with a proposal and a final report.",
+   "private": false,
+   "site": {
+    "order": 65,
+    "group": "Python",
+    "meta": "Python"
+   },
+   "site_description": "Reproducible DQN, PPO and DiscreteSAC benchmarks on Atari 2600, with playback, diagnostics and TensorBoard logs."
+  },
+  {
+   "name": "csai810-russ-rag-tutor",
+   "url": "https://github.com/elsayedelmandoh/csai810-russ-rag-tutor",
+   "description": "CSAI-810 course graduation project: offline RAG tutor that ingests course PDFs and answers with citations, scoped to the student's own material.",
+   "private": false,
+   "site": {
+    "order": 66,
+    "group": "Python",
+    "meta": "Python"
+   },
+   "site_description": "Offline RAG tutor that ingests course PDFs and answers with citations, scoped to the student's own material."
+  },
+  {
+   "name": "csai810-grounded-web-search",
+   "url": "https://github.com/elsayedelmandoh/csai810-grounded-web-search",
+   "description": "CSAI-810 course project: a Gradio app that combines Google Search with Gemini for grounded, contextual answers.",
+   "private": false,
+   "site": {
+    "order": 67,
+    "group": "Python",
+    "meta": "Python"
+   },
+   "site_description": "Gradio app that combines Google Search with Gemini for grounded, contextual answers."
+  },
+  {
+   "name": "csai810-multimodal-chatbot",
+   "url": "https://github.com/elsayedelmandoh/csai810-multimodal-chatbot",
+   "description": "CSAI-810 course project: a chatbot that takes text and images together and reasons over the visual content.",
+   "private": false,
+   "site": {
+    "order": 68,
+    "group": "Python",
+    "meta": "Python"
+   },
+   "site_description": "Chatbot that takes text and images together and reasons over the visual content."
+  },
+  {
+   "name": "red-blue-campaign-sim",
+   "url": "https://github.com/elsayedelmandoh/red-blue-campaign-sim",
+   "description": "Horus implementation: a red team that runs a watermarked campaign in four phases from a few controlled accounts, and a blue team that scores coordination from text similarity, posting timing and the interaction graph, with account profiling and DFIR forensics, on Arabic and English text. `loop` runs both sides round after round, each adapting to the other.",
+   "private": true,
+   "site": {
+    "order": 69,
+    "group": "Python",
+    "meta": "Python"
+   }
+  },
+  {
+   "name": "friend-recommender",
+   "url": "https://github.com/elsayedelmandoh/friend-recommender",
+   "description": "Seven recommender models on the public Last.fm Asia graph, evaluated against each other, with the figures and the sources in the repository.",
+   "private": false,
+   "site": {
+    "order": 70,
+    "group": "Python",
+    "meta": "Python"
+   }
+  },
+  {
+   "name": "egyptian-dialect-asr-paper",
+   "url": "https://github.com/elsayedelmandoh/egyptian-dialect-asr-paper",
+   "description": "Entry abstract for the 8th Military Technical College competition (AIC-2) on Arabic speech recognition for the Egyptian dialect in noisy, overlapping audio. The abstract and the competition's own forms are kept, beside a separate implementation: Whisper tiny adapted on the MGB-3 Egyptian Arabic mirror, scored on clean, noise and overlap conditions.",
+   "private": false,
+   "site": {
+    "order": 71,
+    "group": "Python",
+    "meta": "Python"
+   }
+  },
+  {
+   "name": "automated-ml",
+   "url": "https://github.com/elsayedelmandoh/automated-ml",
+   "description": "AutoML platform covering the whole model lifecycle for classification and regression, no code required.",
+   "private": false,
+   "site": {
+    "order": 72,
+    "group": "Python",
+    "meta": "Python"
+   }
+  },
+  {
+   "name": "automated-eda",
+   "url": "https://github.com/elsayedelmandoh/automated-eda",
+   "description": "AutoEDA platform that runs the full exploratory analysis lifecycle, from data acquisition to visualisation.",
+   "private": false,
+   "site": {
+    "order": 73,
+    "group": "Python",
+    "meta": "Python"
+   }
+  },
+  {
+   "name": "medical-intent-chatbot",
+   "url": "https://github.com/elsayedelmandoh/medical-intent-chatbot",
+   "description": "Medical Q&A bot over 19 intents: a bag-of-words sentence, a three-layer PyTorch classifier, a reply from the matched intent's list, and a 0.75 confidence gate that says it does not understand instead of guessing.",
+   "private": false,
+   "site": {
+    "order": 74,
+    "group": "Python",
+    "meta": "Python"
+   }
+  },
+  {
+   "name": "card-match-game",
+   "url": "https://github.com/elsayedelmandoh/card-match-game",
+   "description": "Card game in two builds with the same rules: the original Tkinter window and a Gradio version that runs in a browser. 36-card deck, four cards a side, Play swaps a random card from each row, three passes end it.",
+   "private": false,
+   "site": {
+    "order": 75,
+    "group": "Python",
+    "meta": "Python"
+   },
+   "site_description": "Card-matching game in Tkinter, hand against the deck."
+  },
+  {
+   "name": "attendance-management-system",
+   "url": "https://github.com/elsayedelmandoh/attendance-management-system",
+   "description": "Face-recognition attendance: faces are encoded, matched against a known set and logged to a sheet.",
+   "private": false,
+   "site": {
+    "order": 76,
+    "group": "Python",
+    "meta": "Python"
+   }
+  },
+  {
+   "name": "imssg-head-of-artificial-intelligence",
+   "url": "https://github.com/elsayedelmandoh/imssg-head-of-artificial-intelligence",
+   "description": "Classroom material from the AI programme I ran as Head of AI at International Modern School Sayed Galal, 2024-2025.",
+   "private": false,
+   "site": {
+    "order": 77,
+    "group": "Python",
+    "meta": "Python"
+   }
+  },
+  {
+   "name": "hospital-management-system",
+   "url": "https://github.com/elsayedelmandoh/hospital-management-system",
+   "description": "Hospital database schema with a Tkinter desktop front end.",
+   "private": false,
+   "site": {
+    "order": 78,
+    "group": "Python",
+    "meta": "Python"
+   }
+  },
+  {
+   "name": "rio-game",
+   "url": "https://github.com/elsayedelmandoh/rio-game",
+   "description": "Small Python game with a bot opponent.",
+   "private": false,
+   "site": {
+    "order": 79,
+    "group": "Python",
+    "meta": "Python"
+   }
+  },
+  {
+   "name": "cisc856-monte-carlo-control",
+   "url": "https://github.com/elsayedelmandoh/cisc856-monte-carlo-control",
+   "description": "CISC 856 course project: four Monte Carlo RL algorithms on a 3x4 gridworld, exploring starts, epsilon-greedy and off-policy weighted importance sampling.",
+   "private": false,
+   "site": {
+    "order": 80,
+    "group": "Python",
+    "meta": "Python"
+   },
+   "site_description": "Four Monte Carlo RL algorithms on a 3x4 gridworld: exploring starts, epsilon-greedy and off-policy weighted importance sampling."
+  },
+  {
+   "name": "cisc856-gridworld-mdp",
+   "url": "https://github.com/elsayedelmandoh/cisc856-gridworld-mdp",
+   "description": "CISC 856 course project: gridworld MDP solved with a linear system, value iteration and policy iteration.",
+   "private": false,
+   "site": {
+    "order": 81,
+    "group": "Python",
+    "meta": "Python"
+   },
+   "site_description": "Gridworld MDP solved with a linear system, value iteration and policy iteration."
+  },
+  {
+   "name": "blueprint",
+   "url": "https://github.com/elsayedelmandoh/blueprint",
+   "description": "Scaffold he reuses to start projects: README template, src layout and test structure. Not a project of its own.",
+   "private": true,
+   "site": {
+    "order": 82,
+    "group": "Python",
+    "meta": "Python"
+   }
+  },
+  {
+   "name": "elsayedelmandoh",
+   "url": "https://github.com/elsayedelmandoh/elsayedelmandoh",
+   "description": "Profile README.",
+   "private": false,
+   "site": {
+    "order": 83,
+    "group": "Python",
+    "meta": "Python"
+   }
+  },
+  {
+   "name": "military-news-sentiment",
+   "url": "https://github.com/elsayedelmandoh/military-news-sentiment",
+   "description": "The ITC 2023 proposal, plus a pipeline over public news: 126 headlines sorted into politics-only and military, scored with VADER, with a hand-labelled precision and recall check.",
+   "private": false,
+   "site": {
+    "order": 84,
+    "group": "Python",
+    "meta": "Python"
+   }
+  },
+  {
+   "name": "passive-recon-orchestrator",
+   "url": "https://github.com/elsayedelmandoh/passive-recon-orchestrator",
+   "description": "The orchestration slice of a multi-agent reconnaissance system, built and run: scope validator, DNS, certificate transparency and RDAP agents, and the cross-check between sources. Two public targets in 2.39 s.",
+   "private": false,
+   "site": {
+    "order": 85,
+    "group": "Python",
+    "meta": "Python"
+   }
+  },
+  {
+   "name": "smart-farming",
+   "url": "https://github.com/elsayedelmandoh/smart-farming",
+   "description": "ADC 2023 entry (project 359) built out as software that runs: saliency proposals feed a nine-class insect classifier on a frozen ResNet-18 embedding, 0.678 held-out accuracy and 0.661 macro-F1 with a 0.926 pest-versus-non-target AUC, then camera-to-head geometry for the laser angles, 2.82 mm rms aim error at 0.62 m. The threshold sweep, the Gradio app and the demo video report where it fails at field scale.",
+   "private": false,
+   "site": {
+    "order": 86,
+    "group": "Python",
+    "meta": "Python"
+   },
+   "site_description": "ADC 2023 entry (project 359): zero-pesticide farming with free electricity."
+  },
+  {
+   "name": "space-food-3d-printing",
+   "url": "https://github.com/elsayedelmandoh/space-food-3d-printing",
+   "description": "\"Power of 3D\": a Global Sustainability Space Challenge application proposing 3D-printed food for astronauts, with a slicing and material estimate of what one printed portion would cost.",
+   "private": false,
+   "site": {
+    "order": 87,
+    "group": "Python",
+    "meta": "Python"
+   }
+  },
+  {
+   "name": "laser-targeting-robot",
+   "url": "https://github.com/elsayedelmandoh/laser-targeting-robot",
+   "description": "Record of entry R07, AI-Laser Weapon, for Change Makers 2023 from Egyptian Russian University: what the entry was for and the competition it was submitted to. No design material in the repository.",
+   "private": false,
+   "site": {
+    "order": 88,
+    "group": "No language",
+    "meta": "No language"
+   }
+  },
+  {
+   "name": "eleven-one",
+   "url": null,
+   "description": "Working record for the Eleven One brand as it stood on 12 December 2026: the decisions and the checks behind them, the questions still open, and the logo and palette artwork the identity was chosen from. Not a finished brand book.",
+   "private": true,
+   "site": {
+    "order": 89,
+    "group": "No language",
+    "meta": "No language"
+   }
+  },
+  {
+   "name": "offline-mental-health-companion",
+   "url": "https://github.com/elsayedelmandoh/offline-mental-health-companion",
+   "description": "An offline mental-health companion with sign-language accessibility: a safety screen first, then emotion-aware support, 28 coping exercises, and sign gloss and lessons. No account, no server, nothing leaves the device.",
+   "private": false,
+   "site": {
+    "order": 90,
+    "group": "No language",
+    "meta": "No language"
+   }
+  },
+  {
+   "name": "pharmacy-management-system",
+   "url": "https://github.com/elsayedelmandoh/pharmacy-management-system",
+   "description": "Pharmacy management system built from an IS202 system analysis: batch-level stock with FEFO expiry handling, orders, invoices, cash and card payments, supplier orders, payroll and daily reports, over SQLite.",
+   "private": false,
+   "site": {
+    "order": 91,
+    "group": "No language",
+    "meta": "No language"
+   }
+  },
+  {
+   "name": "arduino-menu",
+   "url": "https://github.com/elsayedelmandoh/arduino-menu",
+   "description": "Arduino menu on a screen, scrolled and set with a rotary encoder.",
+   "private": false,
+   "site": {
+    "order": 92,
+    "group": "No language",
+    "meta": "No language"
+   }
+  },
+  {
+   "name": "openhalal",
+   "url": "https://github.com/elsayedelmandoh/openhalal",
+   "description": "Fork of sTUNTOW/openhalal: explainable halal screening of food ingredient lists in 9 languages, open rules in Python and JavaScript, which never says halal without a stated rule. His pull request on Arabic false alarms, \"contains no pork\" and \"alcohol-free\", is open (#64).",
+   "private": false,
+   "site": {
+    "order": 93,
+    "group": "No language",
+    "meta": "No language"
+   }
+  },
+  {
+   "name": "shamy-arqam",
+   "url": "https://github.com/elsayedelmandoh/shamy-arqam",
+   "description": "Fork of omarelshamy25x/shamy-arqam: Arabic digits and separators, number parsing, and numbers written out in Egyptian Arabic, in pure Python. His pull request adding `find_digits()` and building `digit_style()` on it is merged (#8).",
+   "private": false,
+   "site": {
+    "order": 94,
+    "group": "No language",
+    "meta": "No language"
+   }
+  },
+  {
+   "name": "shamy-arabic-nlp",
+   "url": "https://github.com/elsayedelmandoh/shamy-arabic-nlp",
+   "description": "Fork of omarelshamy25x/shamy-arabic-nlp: Arabic text normalization, Arabizi (Latin chat Arabic) to Arabic script, and a dialect-classifier baseline, in pure Python. Two of his lexicon pull requests are merged: six everyday Egyptian words (#474) and six everyday words (#476).",
+   "private": false,
+   "site": {
+    "order": 95,
+    "group": "No language",
+    "meta": "No language"
+   }
+  },
+  {
+   "name": "camel_tools",
+   "url": "https://github.com/elsayedelmandoh/camel_tools",
+   "description": "Fork of CAMeL-Lab/camel_tools, the CAMeL Lab's suite of Arabic NLP tools. His pull request documenting the Analyzer backoff modes is open (#179).",
+   "private": false,
+   "site": {
+    "order": 96,
+    "group": "No language",
+    "meta": "No language"
+   }
+  },
+  {
+   "name": "Maha",
+   "url": "https://github.com/elsayedelmandoh/Maha",
+   "description": "Fork of TRoboto/Maha, an Arabic text-processing library. Two pull requests of his are open: raising the typing-extensions constraint (#110) and bumping retired action pins so CI runs again (#111).",
+   "private": false,
+   "site": {
+    "order": 97,
+    "group": "No language",
+    "meta": "No language"
+   }
+  },
+  {
+   "name": "horus",
+   "url": "https://github.com/elsayedelmandoh/horus",
+   "description": "Project page and documentation for Horus, pointing at red-blue-campaign-sim for the implementation.",
+   "private": true,
+   "site": {
+    "order": 98,
+    "group": "No language",
+    "meta": "No language"
+   }
+  },
+  {
+   "name": "ofinTech-Desk",
+   "url": "https://github.com/elsayedelmandoh/ofinTech-Desk",
+   "description": "A fork of OfinTech's desk project. My pull request folds Arabic once before the search runs, so a word is found however it was written; merged as #140.",
+   "private": false,
+   "site": {
+    "order": 99,
+    "group": "No language",
+    "meta": "No language"
+   }
+  },
+  {
+   "name": "arabic-meeting-interpreter",
+   "url": "https://github.com/elsayedelmandoh/arabic-meeting-interpreter",
+   "description": "Live interpreter in both directions: Arabic speech to English voice in the meeting, and the meeting's English audio back to Arabic text and speech.",
+   "private": false,
+   "site": {
+    "order": 100,
+    "group": "HTML",
+    "meta": "HTML"
+   }
+  },
+  {
+   "name": "text-emotion-classifier",
+   "url": "https://github.com/elsayedelmandoh/text-emotion-classifier",
+   "description": "Three-way classification of short social posts into negative, neutral or positive: TF-IDF and Naive Bayes at 94% validation and 91% test, against an LSTM at 92% and 93%.",
+   "private": false,
+   "site": {
+    "order": 101,
+    "group": "HTML",
+    "meta": "HTML"
+   }
+  },
+  {
+   "name": "elsayedelmandoh.github.io",
+   "url": "https://github.com/elsayedelmandoh/elsayedelmandoh.github.io",
+   "description": "Portfolio site, served on GitHub Pages.",
+   "private": false,
+   "site": {
+    "order": 102,
+    "group": "HTML",
+    "meta": "HTML"
+   }
+  },
+  {
+   "name": "self-driving-car",
+   "url": "https://github.com/elsayedelmandoh/self-driving-car",
+   "description": "Wi-Fi controlled car on a NodeMCU ESP8266 with a motor driver, gear motors and a battery pack.",
+   "private": false,
+   "site": {
+    "order": 103,
+    "group": "HTML",
+    "meta": "HTML"
+   }
+  },
+  {
+   "name": "lord-fit",
+   "url": "https://github.com/elsayedelmandoh/lord-fit",
+   "description": "lord.fit, a subscription coaching platform for fitness trainers with three levels (platform owner, coach, client): workout plans, nutrition programs, a video library and subscription management, each coach's workspace isolated. No signup and no server.",
+   "private": false,
+   "site": {
+    "order": 104,
+    "group": "TypeScript",
+    "meta": "TypeScript"
+   }
+  },
+  {
+   "name": "service-provider-assistant",
+   "url": "https://github.com/elsayedelmandoh/service-provider-assistant",
+   "description": "Arabic WhatsApp assistant for service providers who visit clients at home: bookings, voice notes and a real calendar. Pilot.",
+   "private": false,
+   "site": {
+    "order": 105,
+    "group": "TypeScript",
+    "meta": "TypeScript"
+   },
+   "site_description": "Arabic WhatsApp Service Provider Assistant for a home-visit care provider - pilot."
+  },
+  {
+   "name": "course-registration-system",
+   "url": "https://github.com/elsayedelmandoh/course-registration-system",
+   "description": "Course-enrolment website: HTML and CSS front end with a C# back end.",
+   "private": false,
+   "site": {
+    "order": 106,
+    "group": "JavaScript",
+    "meta": "JavaScript"
+   }
+  },
+  {
+   "name": "cisc886-lab8-cicd",
+   "url": "https://github.com/elsayedelmandoh/cisc886-lab8-cicd",
+   "description": "CISC 886 course lab: a small tasks API built to practise CI/CD, Node and Express in front of PostgreSQL, containerised with Docker, with a GitHub Actions pipeline.",
+   "private": false,
+   "site": {
+    "order": 107,
+    "group": "JavaScript",
+    "meta": "JavaScript"
+   },
+   "site_description": "A small tasks API built to practise CI/CD: Node and Express in front of PostgreSQL, containerised with Docker, with a GitHub Actions pipeline."
+  },
+  {
+   "name": "car-system-java",
+   "url": "https://github.com/elsayedelmandoh/car-system-java",
+   "description": "Java exercise in classes and inheritance: a car agency that rents and sells.",
+   "private": false,
+   "site": {
+    "order": 108,
+    "group": "Other languages",
+    "meta": "Java"
+   }
+  },
+  {
+   "name": "traffic-lights",
+   "url": "https://github.com/elsayedelmandoh/traffic-lights",
+   "description": "Four-way traffic-light controller with pedestrian crossing, written in Assembly.",
+   "private": false,
+   "site": {
+    "order": 109,
+    "group": "Other languages",
+    "meta": "Assembly"
+   }
+  }
+ ],
+ "site_groups": [
+  "Jupyter Notebook",
+  "Python",
+  "No language",
+  "HTML",
+  "TypeScript",
+  "JavaScript",
+  "Other languages"
+ ],
+ "site_template": "<!doctype html>\n<html lang=\"en\" dir=\"ltr\" data-theme=\"dark\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<title>Repositories — Elsayed Elmandoh</title>\n<meta name=\"description\" content=\"Every repository on Elsayed Elmandoh's GitHub: 110 in total, 106 public and 4 private.\">\n<meta name=\"author\" content=\"Elsayed Elmandoh\">\n<meta name=\"theme-color\" content=\"#0E0D0A\">\n<link rel=\"canonical\" href=\"https://elsayedelmandoh.github.io/repos/\">\n<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"../img/favicon-32.png\">\n<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n<link href=\"https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap\" rel=\"stylesheet\">\n<link rel=\"stylesheet\" href=\"../css/identity.css?v=b100057a0b\">\n<style>\n  body{background:var(--bg,#0E0D0A);color:var(--ink,#EDE7DA);}\n  .page{max-width:1180px;margin:0 auto;padding:clamp(28px,4vw,64px) clamp(20px,4vw,48px) clamp(60px,8vw,110px);}\n  .top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:14px;padding-bottom:clamp(20px,3vw,34px);border-bottom:1px solid var(--rule,rgba(237,231,218,.14));}\n  .top__eyebrow{font-family:var(--font-mono,monospace);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold,#C9A227);}\n  .top__back{font-family:var(--font-mono,monospace);font-size:11px;letter-spacing:.08em;color:var(--ink-3,#9A9284);text-decoration:none;border-bottom:1px solid transparent;}\n  .top__back:hover{color:var(--gold,#C9A227);border-bottom-color:currentColor;}\n  h1{font-family:var(--font-display,\"Fraunces\",serif);font-weight:400;font-size:clamp(2rem,5vw,3.4rem);line-height:1.05;letter-spacing:-.01em;margin:clamp(18px,2.6vw,30px) 0 0;}\n  .lede{font-size:clamp(.95rem,1.4vw,1.1rem);line-height:1.6;color:var(--ink-2,#CFC7B6);max-width:62ch;margin:14px 0 0;}\n  .lede b{color:var(--ink,#EDE7DA);font-weight:500;}\n  .rgroup{margin-top:clamp(30px,4vw,52px);}\n  .rgroup__name{font-family:var(--font-mono,monospace);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3,#9A9284);font-weight:400;margin:0 0 10px;display:flex;gap:10px;align-items:baseline;}\n  .rgroup__n{color:var(--gold,#C9A227);}\n  .rlist{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule,rgba(237,231,218,.14));}\n  .rrow{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:clamp(16px,3vw,40px);row-gap:4px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--rule,rgba(237,231,218,.14));}\n  .rrow__main{grid-column:1;grid-row:1;min-width:0;}\n  .rrow__head{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;}\n  .rrow__name{font-family:var(--font-mono,monospace);font-size:13px;letter-spacing:.02em;color:var(--ink,#EDE7DA);text-decoration:none;word-break:break-word;}\n  a.rrow__name:hover{color:var(--gold,#C9A227);}\n  .badge{display:inline-block;flex:0 0 auto;font-family:var(--font-mono,monospace);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold,#C9A227);border:1px solid rgba(201,162,39,.45);border-radius:2px;padding:2px 7px;white-space:nowrap;line-height:1.4;}\n  .rrow__desc{margin:4px 0 0;font-size:var(--fs-xs,.82rem);line-height:1.55;color:var(--ink-3,#9A9284);margin:0;max-width:78ch;}\n  .rrow__meta{grid-column:2;grid-row:1;justify-self:end;font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3,#9A9284);white-space:nowrap;}\n  @media (max-width:700px){\n    .rrow{grid-template-columns:minmax(0,1fr);}\n    .rrow__main{grid-column:1;grid-row:auto;}\n    .rrow__meta{grid-column:1;grid-row:auto;justify-self:start;margin-top:4px;}\n  }\n</style>\n</head>\n<body>\n<main class=\"page\">\n  <div class=\"top\">\n    <span class=\"top__eyebrow\">Repositories</span>\n    <a class=\"top__back\" href=\"../\">← elsayedelmandoh.github.io</a>\n  </div>\n  <h1>Everything on GitHub.</h1>\n  {lede}\n{groups}\n\n</main>\n<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"07060b7ccb024824a01cd06591976ae3\"}'></script><!-- End Cloudflare Web Analytics -->\n<script src=\"js/track.js\" defer></script>\n</body>\n</html>\n",
+ "site_pads": {
+  "No language": [
+   4
+  ]
+ },
+ "facts": {
+  "certificates": 52,
+  "students": 230,
+  "years": "2+",
+  "site_total": 110,
+  "site_public": 106,
+  "site_private": 4,
+  "site_forks": 6,
+  "problems": 291,
+  "leetcode": 128,
+  "hackerrank": 114,
+  "deepml": 49
+ }
+}
