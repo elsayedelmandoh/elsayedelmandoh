@@ -21,7 +21,7 @@ DATA = ROOT / "data" / "repos.json"
 LEDGER = ROOT / "data" / "ledger.json"
 SITE = Path(os.environ.get("SITE_PATH") or ROOT / "site")
 MD = ROOT / "docs" / "repos.md"
-SITE_PAGE = SITE / "repos" / "index.html"
+SITE_PAGE = SITE / "docs" / "repos" / "index.html"
 
 TYPE_ORDER = ["Project", "Coursework", "Fork", "Idea", "Profile"]
 
