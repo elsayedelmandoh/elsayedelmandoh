@@ -117,10 +117,15 @@ def compute_counts(data):
         "students": facts.get("students", 0),
         "years": facts.get("years", "2+"),
     }
-    c["site_total"] = facts.get("site_total", len([r for r in data["repos"] if r.get("site")]))
-    c["site_public"] = facts.get("site_public", sum(1 for r in data["repos"] if r.get("site") and not r.get("private")))
-    c["site_private"] = facts.get("site_private", sum(1 for r in data["repos"] if r.get("site") and r.get("private")))
-    c["site_forks"] = facts.get("site_forks", 0)
+    # The site's figures are counted from its own rows, never typed: a typed
+    # figure drifts the moment a repository is added, renamed or made private.
+    site_rows = [r for r in data["repos"] if r.get("site")]
+    public_rows = [r for r in site_rows if not r.get("private")]
+    fork_rows = [r for r in public_rows if r.get("fork")]
+    c["site_total"] = len(public_rows)
+    c["site_public"] = len(public_rows) - len(fork_rows)
+    c["site_forks"] = len(fork_rows)
+    c["site_private"] = len(site_rows) - len(public_rows)
     return c
 
 
@@ -185,8 +190,8 @@ def render_site(data, c):
     for r in rows:
         groups.setdefault(r["site"]["group"], []).append(r)
 
-    lede = (f'<p class="lede"><b>{c["site_total"]}</b> repositories: <b>{c["site_public"]}</b> public, '
-            f'<b>{c["site_private"]}</b> private, and <b>{c["site_forks"]}</b> forks across them. '
+    lede = (f'<p class="lede"><b>{c["site_total"]}</b> repositories: <b>{c["site_public"]}</b> public '
+            f'and <b>{c["site_forks"]}</b> forks across them. '
             'The private ones are client work, so the name is here and the code is not.</p>')
 
     body = []
@@ -195,7 +200,6 @@ def render_site(data, c):
         body.append('        <section class="rgroup">')
         body.append(f'          <h2 class="rgroup__name">{group} <span class="rgroup__n">{len(items)}</span></h2>')
         body.append('          <ul class="rlist">')
-        pads = data.get("site_pads", {}).get(group, [])
         for n, r in enumerate(items):
             if r.get("private"):
                 head = f'<span class="rrow__name">{r["name"]}</span> <span class="badge">private</span>'
@@ -206,8 +210,6 @@ def render_site(data, c):
             body.append(f'            <li class="rrow"><div class="rrow__main"><p class="rrow__head">{head}</p>'
                         f'<p class="rrow__desc">{desc}</p></div>'
                         f'<span class="rrow__meta">{r["site"]["meta"]}</span></li>')
-            if n + 1 in pads:
-                body.append(" " * 24)
         body.append('          </ul>')
         body.append('        </section>')
     return data["site_template"].replace("{lede}", lede).replace("{groups}", "\n".join(body))
