@@ -6,7 +6,7 @@ repo; the profile job runs that script, then runs this one against the file it
 just wrote (--ledger site/data/ledger.json). Every number here comes from that
 one file:
 
-  docs/repos/README.md     the type counts, the project figure, the problems figure
+  docs/repos.md            the type counts, the project figure, the problems figure
   assets/readme-hero-*.svg the problems chip in the profile hero
   README.md                the hero image's alt text, which repeats the figure
 
@@ -27,7 +27,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-README = ROOT / "docs" / "repos" / "README.md"
+README = ROOT / "docs" / "repos.md"
 PROFILE_README = ROOT / "README.md"
 HEROES = [ROOT / "assets" / "readme-hero-light.svg", ROOT / "assets" / "readme-hero-dark.svg"]
 LEDGER_URL = ("https://raw.githubusercontent.com/elsayedelmandoh/"
