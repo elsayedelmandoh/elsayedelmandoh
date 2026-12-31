@@ -171,7 +171,7 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 | --- | --- | --- |
 | **[academic-linkedup](https://github.com/elsayedelmandoh/academic-linkedup)** | Project | An academic networking platform for the Egyptian education sector: Django REST API, skill profiles, and cosine-similarity matching with an explained score for every match. Graduation project, 2024. |
 | **[hospital-management-system](https://github.com/elsayedelmandoh/hospital-management-system)** | Project | Hospital database schema with a Tkinter desktop front end. |
-| **[mindmate](https://github.com/elsayedelmandoh/mindmate)** | Project | App that gives people somewhere private to talk a problem through with an AI chatbot. |
+| **[offline-mental-health-companion](https://github.com/elsayedelmandoh/offline-mental-health-companion)** | Project | An offline mental-health companion with sign-language accessibility: a safety screen first, then emotion-aware support, 28 coping exercises, and sign gloss and lessons. No account, no server, nothing leaves the device. |
 | **[car-system-java](https://github.com/elsayedelmandoh/car-system-java)** | Project | Java exercise in classes and inheritance: a car agency that rents and sells. |
 | **[library-db-system](https://github.com/elsayedelmandoh/library-db-system)** | Project | Library database design: logical ERD, physical schema, class diagram and the SQL. |
 | **[gemilla](https://github.com/elsayedelmandoh/gemilla)** | Project | GemiLla is a Streamlit-based project that allows two conversational agents, Gemini and LLaMA, to engage in interactive discussions. It demonstrates the... |
@@ -180,7 +180,7 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 | **[card-match-game](https://github.com/elsayedelmandoh/card-match-game)** | Project | Card game in two builds with the same rules: the original Tkinter window and a Gradio version that runs in a browser. 36-card deck, four cards a side, Play swaps a random card from each row, three passes end it. |
 | **[personal-assistant-speech-text](https://github.com/elsayedelmandoh/personal-assistant-speech-text)** | Project | Streamlit assistant that answers with Gemini (gemini-flash-latest, through its OpenAI-compatible endpoint), takes a spoken or typed question, and reads the reply back with pyttsx3. |
 | **[traffic-lights](https://github.com/elsayedelmandoh/traffic-lights)** | Project | Four-way traffic-light controller with pedestrian crossing, written in Assembly. |
-| **[pharmacy-management-system](https://github.com/elsayedelmandoh/pharmacy-management-system)** | Project | Semester 3 coursework. |
+| **[pharmacy-management-system](https://github.com/elsayedelmandoh/pharmacy-management-system)** | Project | Pharmacy management system built from an IS202 system analysis: batch-level stock with FEFO expiry handling, orders, invoices, cash and card payments, supplier orders, payroll and daily reports, over SQLite. |
 | **[attendance-management-system](https://github.com/elsayedelmandoh/attendance-management-system)** | Project | Face-recognition attendance: faces are encoded, matched against a known set and logged to a sheet. |
 | **[dandy-walker-image-processing](https://github.com/elsayedelmandoh/dandy-walker-image-processing)** | Project | Written reports on Dandy-Walker malformation and its image processing. |
 | **[course-registration-system](https://github.com/elsayedelmandoh/course-registration-system)** | Project | Course-enrolment website: HTML and CSS front end with a C# back end. |
