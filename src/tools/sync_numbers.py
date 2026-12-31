@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Follow the ledger: the numbers in this repo are never typed by hand.
 
-One script reads the three platforms and publishes data/ledger.json in the site
-repo; the profile job runs that script, then runs this one against the file it
-just wrote (--ledger site/data/ledger.json). Every number here comes from that
+One script reads the three platforms and publishes data/ledger.json in this
+repository; the job runs that script, then runs this one against the file it
+just wrote (--ledger data/ledger.json). Every number here comes from that
 one file:
 
   docs/repos.md            the type counts, the project figure, the problems figure
@@ -15,8 +15,8 @@ count would move the pill it sits in needs a rebuild of the designed block, not
 a swap, so that case stops the run instead of quietly leaving the old number in
 place: a stale number is the bug this whole chain exists to kill.
 
-  python3 tools/sync_numbers.py            # dry run, prints what would change
-  python3 tools/sync_numbers.py --write    # writes the files
+  python3 src/tools/sync_numbers.py            # dry run, prints what would change
+  python3 src/tools/sync_numbers.py --write    # writes the files
 """
 
 import argparse
@@ -97,7 +97,7 @@ def rewrite(text, problems, projects, counts, repositories, merged, warn):
     for pattern, fn in subs:
         out, n = re.subn(pattern, fn, out, count=1)
         if n != 1:
-            warn(f"repos/README.md: pattern not found, left alone: {pattern[:60]}...")
+            warn(f"docs/repos.md: pattern not found, left alone: {pattern[:60]}...")
     return out
 
 
@@ -136,7 +136,7 @@ def main():
     new_text = rewrite(text, problems, projects, counts, repositories, merged, warn)
 
     print(f"ledger: problems {problems} projects {projects} ({repositories} + {merged})")
-    print(f"repos/README.md: {'changed' if new_text != text else 'unchanged'}")
+    print(f"docs/repos.md: {'changed' if new_text != text else 'unchanged'}")
 
     alt_before = PROFILE_README.read_text(encoding="utf-8")
     alt_after, alt_n = re.subn(r"\d+ problems solved", f"{problems['total']} problems solved", alt_before)
