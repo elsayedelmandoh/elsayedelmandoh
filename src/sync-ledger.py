@@ -3,7 +3,7 @@
 
 This repository holds the ledger: the numbers the profile card, the site hero and
 the bot answers quote are read here, once, from the platforms that own them, and
-written to data/ledger.json next to this script. Everything else is rewritten
+written to data/ledger.json in this repository. Everything else is rewritten
 from that file in the same run:
 
   data/ledger.json                        the published ledger (source of truth, this repo)
@@ -167,7 +167,7 @@ def hackerrank():
 
 
 def profile_index():
-    """Project rows and merged pull requests, from repos/README.md, the hand-kept index."""
+    """Project rows and merged pull requests, from docs/repos.md, the hand-kept index."""
     owner, repo = PROFILE_REPO
     raw = http(f"https://raw.githubusercontent.com/{owner}/{repo}/main/docs/repos.md")
     repositories = merged = 0
