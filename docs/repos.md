@@ -2,9 +2,9 @@
 
 Newest first, in every section: every table and list in this file runs from the newest item at the top to the oldest at the bottom.
 
-Every repository on this account that is not a fork: 109 in total, 102 public and 7 private, grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. The 8 forks on the account are not rows here and are not counted. One row, minimal-lm, links a private repository in the MinimalLM organisation; it carries the badge `private organisation` and is outside the repository count, so the tables hold 125 rows: 109 repositories, 11 pull requests, 4 open-source todos and that one organisation repository.
+Every repository on this account that is not a fork: 109 in total, 102 public and 7 private, grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. The 8 forks on the account are listed at the end, each labelled Fork, and are outside the repository count. One row, minimal-lm, links a private repository in the MinimalLM organisation; it carries the badge `private organisation` and is outside the repository count, so the tables hold 133 rows: 109 repositories, 11 pull requests, 4 open-source todos and that one organisation repository.
 
-Every row carries a Type with five values: Project, Coursework, Fork, Profile or Idea. Notes and learning rows are Coursework, client deliveries are Project, forks and open pull requests are Fork, and merged pull requests are Project. By Type: 98 Project, 15 Coursework, 9 Fork, 2 Idea and 1 Profile. The hero figure of 98 projects is the 92 repository rows typed Project plus the 6 merged pull requests.
+Every row carries a Type with five values: Project, Coursework, Fork, Profile or Idea. Notes and learning rows are Coursework, client deliveries are Project, forks and open pull requests are Fork, and merged pull requests are Project. By Type: 98 Project, 15 Coursework, 17 Fork, 2 Idea and 1 Profile. The hero figure of 98 projects is the 92 repository rows typed Project plus the 6 merged pull requests.
 
 ## Contents
 
@@ -22,6 +22,7 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
 - [Certificates · 10](#certificates-10-coursework)
 - [Awards · 14](#awards-14-projects)
 - [Contact · 4](#contact-1-project--2-ideas--1-profile)
+- [Forks · 8](#forks-8-forks)
 
 ## The Engineer (1 coursework)
 
@@ -231,6 +232,21 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 | **eleven-one** `private` | Idea | Working record for the Eleven One brand as it stood on 12 December 2026: the decisions and the checks behind them, the questions still open, and the logo and palette artwork the identity was chosen from. Not a finished brand book. |
 | **[elsayedelmandoh.github.io](https://github.com/elsayedelmandoh/elsayedelmandoh.github.io)** | Project | Portfolio site, served on GitHub Pages. |
 | **[elsayedelmandoh](https://github.com/elsayedelmandoh/elsayedelmandoh)** | Profile | Profile README. |
+
+## Forks (8 forks)
+
+Forks of other people's repositories, kept for the contributions made in them. Each is labelled Fork, its description is the upstream project's own, and none of them is counted in the repository figure above.
+
+| Repo | Type | Description |
+| --- | --- | --- |
+| **[openhalal](https://github.com/elsayedelmandoh/openhalal)** | Fork | Fork of sTUNTOW/openhalal: explainable halal screening of food ingredient lists in 9 languages, open rules in Python and JavaScript, which never says halal without a stated rule. His pull request on Arabic false alarms, "contains no pork" and "alcohol-free", is open (#64). |
+| **[shamy-arqam](https://github.com/elsayedelmandoh/shamy-arqam)** | Fork | Fork of omarelshamy25x/shamy-arqam: Arabic digits and separators, number parsing, and numbers written out in Egyptian Arabic, in pure Python. His pull request adding `find_digits()` and building `digit_style()` on it is merged (#8). |
+| **[shamy-arabic-nlp](https://github.com/elsayedelmandoh/shamy-arabic-nlp)** | Fork | Fork of omarelshamy25x/shamy-arabic-nlp: Arabic text normalization, Arabizi (Latin chat Arabic) to Arabic script, and a dialect-classifier baseline, in pure Python. Two of his lexicon pull requests are merged: six everyday Egyptian words (#474) and six everyday words (#476). |
+| **[camel_tools](https://github.com/elsayedelmandoh/camel_tools)** | Fork | Fork of CAMeL-Lab/camel_tools, the CAMeL Lab's suite of Arabic NLP tools. His pull request documenting the Analyzer backoff modes is open (#179). |
+| **[Maha](https://github.com/elsayedelmandoh/Maha)** | Fork | Fork of TRoboto/Maha, an Arabic text-processing library. Two pull requests of his are open: raising the typing-extensions constraint (#110) and bumping retired action pins so CI runs again (#111). |
+| **[ofinTech-Desk](https://github.com/elsayedelmandoh/ofinTech-Desk)** | Fork | A fork of OfinTech's desk project. My pull request folds Arabic once before the search runs, so a word is found however it was written; merged as #140. |
+| **[mishkal](https://github.com/elsayedelmandoh/mishkal)** | Fork | Mishkal is an arabic text vocalization software |
+| **[markitdown](https://github.com/elsayedelmandoh/markitdown)** | Fork | Python tool for converting files and office documents to Markdown. |
 
 ---
 
