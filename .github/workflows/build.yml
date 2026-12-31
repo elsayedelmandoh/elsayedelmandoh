@@ -1,5 +1,19 @@
 name: update profile card
 
+# One job, one read of the platforms, both surfaces.
+#
+# The site repo holds the fetcher (scripts/sync-ledger.py): it reads LeetCode,
+# HackerRank and Deep-ML once, publishes data/ledger.json and rewrites the site
+# hero, then this job reads that same ledger file from the checkout and rewrites
+# the profile. Running both here, in order, is what stops the two surfaces from
+# drifting apart: the profile used to run first and trail the site by a day.
+#
+# If a platform cannot be read the fetch step fails, this job stops, and nothing
+# is published: both surfaces keep their last number rather than one moving.
+#
+# The site's own workflow no longer runs on a schedule; this is the only
+# scheduled writer. It can still be dispatched by hand from either repo.
+
 on:
   schedule:
     - cron: "0 3 * * *"
@@ -8,25 +22,46 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-card
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
     env:
       HAS_TOKEN: ${{ secrets.ACCESS_TOKEN != '' }}
     steps:
-      - uses: actions/checkout@v4
+      - name: Check out the profile
+        uses: actions/checkout@v4
+
+      - name: Check out the site, where the platforms are read
+        if: env.HAS_TOKEN == 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: elsayedelmandoh/elsayedelmandoh.github.io
+          path: site
+          token: ${{ secrets.ACCESS_TOKEN }}
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Generate cards
+
+      - name: Read the platforms and publish the ledger (site)
+        if: env.HAS_TOKEN == 'true'
+        run: python3 site/scripts/sync-ledger.py --push
+
+      - name: Generate cards from the same ledger
         if: env.HAS_TOKEN == 'true'
         env:
           ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
+          LEDGER_PATH: site/data/ledger.json
         run: pip install -r requirements.txt && python today.py
+
       - name: Follow the ledger
         if: env.HAS_TOKEN == 'true'
-        run: python3 tools/sync_numbers.py --write
-      # NOTE: this snake step could not be tested offline; verify on the first workflow run.
+        run: python3 tools/sync_numbers.py --write --ledger site/data/ledger.json
+
       - name: Generate snake
         uses: Platane/snk/svg-only@v3
         with:
@@ -36,10 +71,12 @@ jobs:
             assets/generated/snake-dark.svg?color_snake=%2300FF00&color_dots=%23131A10,%23004200,%23006C00,%23009B00,%2300FF00
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Commit changes
         if: env.HAS_TOKEN == 'true'
         run: |
-          git add dark_mode.svg light_mode.svg assets/generated repos/README.md assets/readme-hero-light.svg assets/readme-hero-dark.svg
+          git add README.md dark_mode.svg light_mode.svg assets/generated repos/README.md \
+                  assets/readme-hero-light.svg assets/readme-hero-dark.svg
           if git diff --cached --quiet; then
             echo "no changes"; exit 0
           fi
