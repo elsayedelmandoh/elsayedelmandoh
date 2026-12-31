@@ -41,6 +41,46 @@ def slug(text):
     return s.replace(" ", "-")
 
 
+def md_rows(data):
+    """Every row of the doc, in reading order, with the kind of thing it is."""
+    rows = []
+    for s in data["sections"]:
+        rows += s["rows"]
+        for ch in s.get("children", []):
+            rows += ch["rows"]
+    return rows
+
+
+def row_kind(r):
+    url = r.get("url") or ""
+    if re.search(r"/pull/\d+", url):
+        return "pr"
+    if re.search(r"/issues/\d+", url):
+        return "todo"
+    if r.get("badge") == "private organisation":
+        return "org"
+    return "repo"
+
+
+def cross_check(data):
+    """The two surfaces carry the same repositories, or the run stops.
+
+    The doc and the page show the same repositories in different shapes: the doc
+    groups them by plate and leaves the forks out, the page groups them by
+    language. Anything else disagreeing means one surface was edited alone.
+    """
+    site = {r["name"]: r for r in data["repos"] if r.get("site") and not r.get("fork")}
+    doc = {r["name"]: r for r in md_rows(data) if row_kind(r) == "repo"}
+    if set(site) != set(doc):
+        only_site = sorted(set(site) - set(doc))
+        only_doc = sorted(set(doc) - set(site))
+        raise SystemExit(f"the doc and the page disagree on the repositories: "
+                         f"on the page only {only_site}, in the doc only {only_doc}")
+    for name, r in doc.items():
+        if bool(r.get("private")) != bool(site[name].get("private")):
+            raise SystemExit(f"{name}: private on one surface only")
+    return len(site)
+
 def count_phrase(rows):
     counts = {}
     for r in rows:
@@ -73,16 +113,17 @@ def all_rows(data):
 
 def compute_counts(data):
     rows = [r for _s, r in all_rows(data)]
-    pr = [r for r in rows if "/pull/" in r["url"]]
-    todos = [r for r in rows if "/issues/" in r["url"]]
+    # A private repository has no link, so a row is classified by what it is,
+    # never by whether it carries a url.
+    pr = [r for r in rows if row_kind(r) == "pr"]
+    todos = [r for r in rows if row_kind(r) == "todo"]
     org = [r for r in rows if r.get("badge") == "private organisation"]
-    repos = [r for r in rows if r["url"].startswith("https://github.com/elsayedelmandoh/")
-             and "/pull/" not in r["url"] and "/issues/" not in r["url"] and r not in org]
+    repos = [r for r in rows if row_kind(r) == "repo"]
     by_type = {}
     for r in rows:
         by_type[r["type"]] = by_type.get(r["type"], 0) + 1
-    merged_section = next((s for s in data["sections"]
-                           if s["title"].lower().startswith("open-source contributions, merged")), None)
+    merged_section = next((b for s in data["sections"] for b in [s] + s.get("children", [])
+                           if b["title"].lower().startswith("open-source contributions, merged")), None)
     merged = len(merged_section["rows"]) if merged_section else 0
     # the hero figure counts every Project row that is not a merged pull request,
     # the one organisation row included, exactly as the index states it
@@ -122,6 +163,16 @@ def compute_counts(data):
     site_rows = [r for r in data["repos"] if r.get("site")]
     public_rows = [r for r in site_rows if not r.get("private")]
     fork_rows = [r for r in public_rows if r.get("fork")]
+    doc = md_rows(data)
+    kinds = [row_kind(r) for r in doc]
+    repo_rows = [r for r, k in zip(doc, kinds) if k == "repo"]
+    c["repo_total"] = len(repo_rows)
+    c["repo_public"] = sum(1 for r in repo_rows if not r.get("private"))
+    c["repo_private"] = sum(1 for r in repo_rows if r.get("private"))
+    c["rows_total"] = len(doc)
+    c["pr_total"] = kinds.count("pr")
+    c["todos_total"] = kinds.count("todo")
+    c["fork_total"] = len(fork_rows)
     c["site_total"] = len(public_rows)
     c["site_public"] = len(public_rows) - len(fork_rows)
     c["site_forks"] = len(fork_rows)
@@ -145,7 +196,8 @@ def render_md(data, c):
         out.append("| Repo | Type | Description |")
         out.append("| --- | --- | --- |")
         for r in rows:
-            name = f"**[{r['name']}]({r['url']})**"
+            # a private repository has no public page to link to
+            name = f"**[{r['name']}]({r['url']})**" if r.get("url") else f"**{r['name']}**"
             if r.get("private"):
                 name += " `private`"
             if r.get("badge"):
@@ -222,13 +274,15 @@ def main():
     args = ap.parse_args()
 
     data = json.loads(DATA.read_text(encoding="utf-8"))
+    cross_check(data)
     c = compute_counts(data)
     md = render_md(data, c)
     site = render_site(data, c)
     print(json.dumps({k: c[k] for k in ("repositories", "public", "private", "rows", "pr", "todos",
                                         "project", "coursework", "fork", "idea", "profile",
-                                        "projects_hero", "problems", "site_total", "site_public",
-                                        "site_private", "site_forks")}, ensure_ascii=False))
+                                        "projects_hero", "problems", "repo_total", "repo_public",
+                                        "repo_private", "fork_total", "rows_total", "site_total",
+                                        "site_public", "site_private", "site_forks")}, ensure_ascii=False))
     if args.check:
         cur_md = MD.read_text(encoding="utf-8") if MD.exists() else ""
         cur_site = SITE_PAGE.read_text(encoding="utf-8") if SITE_PAGE.exists() else ""
