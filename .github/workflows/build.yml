@@ -49,6 +49,8 @@ jobs:
 
       - name: Read the platforms and publish the ledger (site)
         if: env.HAS_TOKEN == 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.ACCESS_TOKEN }}
         run: python3 site/scripts/sync-ledger.py --push
 
       - name: Generate cards from the same ledger
