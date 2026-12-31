@@ -82,7 +82,7 @@ jobs:
         if: env.HAS_TOKEN == 'true'
         run: |
           git add data/ledger.json README.md assets/dark_mode.svg assets/light_mode.svg assets/generated \
-                  docs/repos/README.md assets/readme-hero-light.svg assets/readme-hero-dark.svg
+                  docs/repos.md assets/readme-hero-light.svg assets/readme-hero-dark.svg
           if git diff --cached --quiet; then
             echo "no changes"; exit 0
           fi
