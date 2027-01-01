@@ -454,6 +454,38 @@
      "title": "Open-source contributions, planned",
      "rows": [
       {
+       "name": "security-audit-skill #324",
+       "url": "https://github.com/cloudflare/security-audit-skill/issues/324",
+       "type": "Fork",
+       "private": false,
+       "badge": null,
+       "description": "The dependency scan lists a private npm workspace package as a public package; the issue carries the reproduction, and the fix is in the scan script with no model involved. No pull request yet."
+      },
+      {
+       "name": "opendataloader-pdf #1007",
+       "url": "https://github.com/opendataloader-project/opendataloader-pdf/issues/1007",
+       "type": "Fork",
+       "private": false,
+       "badge": null,
+       "description": "In hybrid mode the OCR text is dropped when a native text bullet overlaps the block, so a screen reader gets the bullets and none of the sentences; the issue carries a script that builds both PDFs. No pull request yet."
+      },
+      {
+       "name": "alphacode #230",
+       "url": "https://github.com/dragonked2/alphacode/issues/230",
+       "type": "Fork",
+       "private": false,
+       "badge": null,
+       "description": "The Termux (Android arm64) source build fails because the clipboard crate has no Android backend. No pull request yet."
+      },
+      {
+       "name": "lean-ctx #2379",
+       "url": "https://github.com/yvgude/lean-ctx/issues/2379",
+       "type": "Fork",
+       "private": false,
+       "badge": null,
+       "description": "The cockpit animation keeps about 20% of one CPU core busy while the agent only waits, and parts that are switched off still render; the issue carries the measurements. No pull request yet."
+      },
+      {
        "name": "delegate-skills #207",
        "url": "https://github.com/amElnagdy/delegate-skills/issues/207",
        "type": "Fork",
