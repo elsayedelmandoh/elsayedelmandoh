@@ -399,14 +399,6 @@
      "title": "Open-source contributions, open",
      "rows": [
       {
-       "name": "Awesome_Arabic_NLP #32",
-       "url": "https://github.com/h9-tec/Awesome_Arabic_NLP/pull/32",
-       "type": "Fork",
-       "description": "Add Chatterbox Multilingual, NAMAA-Egyptian-TTS and egyptian-tts-tiny-voca to the Text-to-Speech table, with the third disclosed as his own repository. Open.",
-       "private": false,
-       "badge": null
-      },
-      {
        "name": "mishkal #75",
        "url": "https://github.com/linuxscout/mishkal/pull/75",
        "type": "Fork",
@@ -454,12 +446,36 @@
      "title": "Open-source contributions, planned",
      "rows": [
       {
-       "name": "ai-roadmap-2026",
-       "url": "https://github.com/elsayedelmandoh/ai-roadmap-2026",
+       "name": "delegate-skills #207",
+       "url": "https://github.com/amElnagdy/delegate-skills/issues/207",
        "type": "Fork",
-       "description": "Planned contribution to the evaluation or agents layer: one or two free, primary-source resources verified live, with the roadmap validator and link checker run before any pull request. No pull request yet.",
        "private": false,
-       "badge": null
+       "badge": null,
+       "description": "Default run directory: 18 of the 21 relays write their run files to a shared, guessable directory with default permissions, so another local user can read them."
+      },
+      {
+       "name": "delegate-skills #147",
+       "url": "https://github.com/amElnagdy/delegate-skills/issues/147",
+       "type": "Fork",
+       "private": false,
+       "badge": null,
+       "description": "On opencode 2.x the final `step_finish` event never arrives, so the relay's reported cost leaves out the last step."
+      },
+      {
+       "name": "review-skills #20",
+       "url": "https://github.com/amElnagdy/review-skills/issues/20",
+       "type": "Fork",
+       "private": false,
+       "badge": null,
+       "description": "debate-review aborts the whole review when a line number is missing, zero or reversed. A proposal for discussion, waiting on the owner's word before any pull request."
+      },
+      {
+       "name": "review-skills #15",
+       "url": "https://github.com/amElnagdy/review-skills/issues/15",
+       "type": "Fork",
+       "private": false,
+       "badge": null,
+       "description": "Single-reviewer mode for debate-review (`--debate none`): only the main reviewer runs, with no debate reviewer and no final call. A feature request waiting on the owner's word."
       },
       {
        "name": "markitdown #2336",
@@ -500,14 +516,6 @@
     {
      "title": "Forks",
      "rows": [
-      {
-       "name": "Awesome_Arabic_NLP",
-       "url": "https://github.com/elsayedelmandoh/Awesome_Arabic_NLP",
-       "type": "Fork",
-       "private": false,
-       "badge": null,
-       "description": "Fork of h9-tec/Awesome_Arabic_NLP, a curated collection of Arabic NLP models, datasets, tools, research and companies. His pull request adding three Text-to-Speech entries is open (#32)."
-      },
       {
        "name": "openhalal",
        "url": "https://github.com/elsayedelmandoh/openhalal",
@@ -2597,30 +2605,6 @@
     "group": "Python",
     "meta": "Python"
    }
-  },
-  {
-   "name": "Awesome_Arabic_NLP",
-   "url": "https://github.com/elsayedelmandoh/Awesome_Arabic_NLP",
-   "description": "Fork of h9-tec/Awesome_Arabic_NLP, a curated collection of Arabic NLP models, datasets, tools, research and companies. His pull request adding three Text-to-Speech entries is open (#32).",
-   "private": false,
-   "site": {
-    "order": 117,
-    "group": "No language",
-    "meta": "No language"
-   },
-   "fork": true
-  },
-  {
-   "name": "ai-roadmap-2026",
-   "url": "https://github.com/elsayedelmandoh/ai-roadmap-2026",
-   "description": "Planned contribution to h9-tec/ai-roadmap-2026, a project-first roadmap for applied LLM engineering: one or two free, primary-source resources in the evaluation or agents layer, verified live before any pull request.",
-   "private": false,
-   "site": {
-    "order": 118,
-    "group": "No language",
-    "meta": "No language"
-   },
-   "fork": true
   }
  ],
  "site_groups": [
