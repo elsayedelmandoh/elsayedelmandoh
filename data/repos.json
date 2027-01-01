@@ -457,33 +457,33 @@
        "name": "delegate-skills #207",
        "url": "https://github.com/amElnagdy/delegate-skills/issues/207",
        "type": "Fork",
-       "description": "Default run directory is guessable and readable by other users in 18 relays.",
        "private": false,
-       "badge": null
+       "badge": null,
+       "description": "Default run directory: 18 of the 21 relays write their run files to a shared, guessable directory with default permissions, so another local user can read them."
       },
       {
        "name": "delegate-skills #147",
        "url": "https://github.com/amElnagdy/delegate-skills/issues/147",
        "type": "Fork",
-       "description": "opencode 2.x omits the final step_finish, so the relay cost misses the last step.",
        "private": false,
-       "badge": null
+       "badge": null,
+       "description": "On opencode 2.x the final `step_finish` event never arrives, so the relay's reported cost leaves out the last step."
       },
       {
        "name": "review-skills #20",
        "url": "https://github.com/amElnagdy/review-skills/issues/20",
        "type": "Fork",
-       "description": "One bad line number aborts the whole debate review; keep the finding, clear its lines, and never anchor it inline. Proposal waiting on the maintainer before any pull request.",
        "private": false,
-       "badge": null
+       "badge": null,
+       "description": "debate-review aborts the whole review when a line number is missing, zero or reversed. A proposal for discussion, waiting on the owner's word before any pull request."
       },
       {
        "name": "review-skills #15",
        "url": "https://github.com/amElnagdy/review-skills/issues/15",
        "type": "Fork",
-       "description": "Single-reviewer mode for debate-review (--debate none). Proposal waiting on the maintainer before any pull request.",
        "private": false,
-       "badge": null
+       "badge": null,
+       "description": "Single-reviewer mode for debate-review (`--debate none`): only the main reviewer runs, with no debate reviewer and no final call. A feature request waiting on the owner's word."
       },
       {
        "name": "ai-roadmap-2026",
