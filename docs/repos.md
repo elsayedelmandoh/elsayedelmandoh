@@ -2,19 +2,19 @@
 
 Newest first, in every section: every table and list in this file runs from the newest item at the top to the oldest at the bottom.
 
-This index covers the account's 118 repositories: 112 public (102 of them not forks, 10 forks) and 6 private. They are grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. The 10 forks are listed under Projects, each labelled Fork, and their descriptions are the upstream project's own. One row, minimal-lm, links a private repository in the MinimalLM organisation; it carries the badge `private organisation` and is outside the count, so the tables hold 139 rows: 118 repositories, 12 pull requests, 8 open-source todos and that one organisation repository.
+This index covers the account's 118 repositories: 112 public (102 of them not forks, 10 forks) and 6 private. They are grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. The 10 forks are listed under Projects, each labelled Fork, and their descriptions are the upstream project's own. One row, minimal-lm, links a private repository in the MinimalLM organisation; it carries the badge `private organisation` and is outside the count, so the tables hold 143 rows: 118 repositories, 12 pull requests, 12 open-source todos and that one organisation repository.
 
-Every row carries a Type with five values: Project, Coursework, Fork, Profile or Idea. Notes and learning rows are Coursework, client deliveries are Project, forks and open pull requests are Fork, and merged pull requests are Project. By Type: 98 Project, 14 Coursework, 24 Fork, 2 Idea and 1 Profile. The hero figure of 98 projects is the 92 repository rows typed Project plus the 6 merged pull requests.
+Every row carries a Type with five values: Project, Coursework, Fork, Profile or Idea. Notes and learning rows are Coursework, client deliveries are Project, forks and open pull requests are Fork, and merged pull requests are Project. By Type: 98 Project, 14 Coursework, 28 Fork, 2 Idea and 1 Profile. The hero figure of 98 projects is the 92 repository rows typed Project plus the 6 merged pull requests.
 
 ## Contents
 
 - [The Engineer · 1](#the-engineer-1-coursework)
 - [Work · 21](#work-19-projects--2-coursework)
-- [Projects · 47](#projects-23-projects--24-forks)
+- [Projects · 51](#projects-23-projects--28-forks)
   - [Things I built · 17](#things-i-built-17-projects)
   - [Open-source contributions, merged · 6](#open-source-contributions-merged-6-projects)
   - [Open-source contributions, open · 6](#open-source-contributions-open-6-forks)
-  - [Open-source contributions, planned · 9](#open-source-contributions-planned-9-forks)
+  - [Open-source contributions, planned · 13](#open-source-contributions-planned-13-forks)
   - [Forks · 9](#forks-9-forks)
 - [Services · 7](#services-6-projects--1-coursework)
 - [Education · 36](#education-36-projects)
@@ -63,7 +63,7 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
 | **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** | Coursework | Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023. |
 | **[ocr-cnn](https://github.com/elsayedelmandoh/ocr-cnn)** | Project | Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets. |
 
-## Projects (23 projects & 24 forks)
+## Projects (23 projects & 28 forks)
 
 ### Things I built (17 projects)
 
@@ -119,7 +119,7 @@ An open pull request is typed Fork: it is work offered against someone else's re
 | **[camel_tools #189](https://github.com/CAMeL-Lab/camel_tools/pull/189)** | Fork | Move the deep learning dependencies into a `dl` extra, so installing camel-tools for the character utilities no longer pulls torch and its CUDA wheels (#173). Open. Progress 2026-12-31: added direct tests for `raise_dl_import_error` (both branches) and covered `dill`, the eighth `dl` dependency the tests had left out (commit 4606c50). |
 | **[Maha #110](https://github.com/TRoboto/Maha/pull/110)** | Fork | Raise typing-extensions constraint to ^4.0.0 (fixes #108). Open. |
 
-### Open-source contributions, planned (9 forks)
+### Open-source contributions, planned (13 forks)
 
 Open-source work that has not reached a pull request yet: issues picked and scoped, no code submitted. Counted as Fork, and a row moves up to open the moment its pull request is opened.
 
@@ -127,6 +127,10 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 
 | Repo | Type | Description |
 | --- | --- | --- |
+| **[security-audit-skill #324](https://github.com/cloudflare/security-audit-skill/issues/324)** | Fork | The dependency scan lists a private npm workspace package as a public package; the issue carries the reproduction, and the fix is in the scan script with no model involved. No pull request yet. |
+| **[opendataloader-pdf #1007](https://github.com/opendataloader-project/opendataloader-pdf/issues/1007)** | Fork | In hybrid mode the OCR text is dropped when a native text bullet overlaps the block, so a screen reader gets the bullets and none of the sentences; the issue carries a script that builds both PDFs. No pull request yet. |
+| **[alphacode #230](https://github.com/dragonked2/alphacode/issues/230)** | Fork | The Termux (Android arm64) source build fails because the clipboard crate has no Android backend. No pull request yet. |
+| **[lean-ctx #2379](https://github.com/yvgude/lean-ctx/issues/2379)** | Fork | The cockpit animation keeps about 20% of one CPU core busy while the agent only waits, and parts that are switched off still render; the issue carries the measurements. No pull request yet. |
 | **[delegate-skills #207](https://github.com/amElnagdy/delegate-skills/issues/207)** | Fork | Default run directory: 18 of the 21 relays write their run files to a shared, guessable directory with default permissions, so another local user can read them. |
 | **[delegate-skills #147](https://github.com/amElnagdy/delegate-skills/issues/147)** | Fork | On opencode 2.x the final `step_finish` event never arrives, so the relay's reported cost leaves out the last step. |
 | **[review-skills #20](https://github.com/amElnagdy/review-skills/issues/20)** | Fork | debate-review aborts the whole review when a line number is missing, zero or reversed. A proposal for discussion, waiting on the owner's word before any pull request. |
