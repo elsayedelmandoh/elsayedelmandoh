@@ -459,15 +459,7 @@
        "type": "Fork",
        "private": false,
        "badge": null,
-       "description": "The delivery cache manifest keeps expired entries forever and is rewritten in full for each new entry; the issue carries the reproduction and points at the coordinator that opens the disk cache without validating it. No pull request yet."
-      },
-      {
-       "name": "security-audit-skill #324",
-       "url": "https://github.com/cloudflare/security-audit-skill/issues/324",
-       "type": "Fork",
-       "private": false,
-       "badge": null,
-       "description": "The dependency scan lists a private npm workspace package as a public package; the issue carries the reproduction, and the fix is in the scan script with no model involved. No pull request yet."
+       "description": "The delivery cache manifest keeps expired entries forever and is rewritten in full for each new entry; the issue carries the reproduction and points at the coordinator that opens the disk cache without validating it. Progress 2027-01-01: fix prepared on the fork branch fix/2380-delivery-cache-expiry (commit 2677fc8): startup validation with the delivery TTL, expired entries dropped in persist_manifest, one regression test; not run locally, and no pull request yet (needs his permission and the CLA signature)."
       },
       {
        "name": "opendataloader-pdf #1007",
@@ -556,14 +548,6 @@
        "description": "Metadata population uses conflicting text versions.",
        "private": false,
        "badge": null
-      },
-      {
-       "name": "python-arabic-reshaper #97",
-       "url": "https://github.com/mpcabd/python-arabic-reshaper/issues/97",
-       "type": "Fork",
-       "description": "The README image links are broken.",
-       "private": false,
-       "badge": null
       }
      ],
      "blank_before": true,
@@ -572,6 +556,14 @@
     {
      "title": "Forks",
      "rows": [
+      {
+       "name": "lean-ctx",
+       "url": "https://github.com/elsayedelmandoh/lean-ctx",
+       "type": "Fork",
+       "private": false,
+       "badge": null,
+       "description": "Fork of yvgude/lean-ctx, a context gateway for AI systems. His fix for the delivery cache manifest keeping expired entries (#2380) is prepared on the fix/2380-delivery-cache-expiry branch; no pull request yet."
+      },
       {
        "name": "Awesome_Arabic_NLP",
        "url": "https://github.com/elsayedelmandoh/Awesome_Arabic_NLP",
@@ -2691,6 +2683,18 @@
     "order": 118,
     "group": "No language",
     "meta": "No language"
+   },
+   "fork": true
+  },
+  {
+   "name": "lean-ctx",
+   "url": "https://github.com/elsayedelmandoh/lean-ctx",
+   "description": "Fork of yvgude/lean-ctx, a context gateway for AI systems. His fix for the delivery cache manifest keeping expired entries (#2380) is prepared on the fix/2380-delivery-cache-expiry branch; no pull request yet.",
+   "private": false,
+   "site": {
+    "order": 119,
+    "group": "Other languages",
+    "meta": "Rust"
    },
    "fork": true
   }

@@ -2,20 +2,20 @@
 
 Newest first, in every section: every table and list in this file runs from the newest item at the top to the oldest at the bottom.
 
-This index covers the account's 118 repositories: 112 public (102 of them not forks, 10 forks) and 6 private. They are grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. The 10 forks are listed under Projects, each labelled Fork, and their descriptions are the upstream project's own. One row, minimal-lm, links a private repository in the MinimalLM organisation; it carries the badge `private organisation` and is outside the count, so the tables hold 144 rows: 118 repositories, 12 pull requests, 13 open-source todos and that one organisation repository.
+This index covers the account's 119 repositories: 113 public (102 of them not forks, 11 forks) and 6 private. They are grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. The 11 forks are listed under Projects, each labelled Fork, and their descriptions are the upstream project's own. One row, minimal-lm, links a private repository in the MinimalLM organisation; it carries the badge `private organisation` and is outside the count, so the tables hold 143 rows: 119 repositories, 12 pull requests, 11 open-source todos and that one organisation repository.
 
-Every row carries a Type with five values: Project, Coursework, Fork, Profile or Idea. Notes and learning rows are Coursework, client deliveries are Project, forks and open pull requests are Fork, and merged pull requests are Project. By Type: 98 Project, 14 Coursework, 29 Fork, 2 Idea and 1 Profile. The hero figure of 98 projects is the 92 repository rows typed Project plus the 6 merged pull requests.
+Every row carries a Type with five values: Project, Coursework, Fork, Profile or Idea. Notes and learning rows are Coursework, client deliveries are Project, forks and open pull requests are Fork, and merged pull requests are Project. By Type: 98 Project, 14 Coursework, 28 Fork, 2 Idea and 1 Profile. The hero figure of 98 projects is the 92 repository rows typed Project plus the 6 merged pull requests.
 
 ## Contents
 
 - [The Engineer · 1](#the-engineer-1-coursework)
 - [Work · 21](#work-19-projects--2-coursework)
-- [Projects · 52](#projects-23-projects--29-forks)
+- [Projects · 51](#projects-23-projects--28-forks)
   - [Things I built · 17](#things-i-built-17-projects)
   - [Open-source contributions, merged · 6](#open-source-contributions-merged-6-projects)
   - [Open-source contributions, open · 6](#open-source-contributions-open-6-forks)
-  - [Open-source contributions, planned · 14](#open-source-contributions-planned-14-forks)
-  - [Forks · 9](#forks-9-forks)
+  - [Open-source contributions, planned · 12](#open-source-contributions-planned-12-forks)
+  - [Forks · 10](#forks-10-forks)
 - [Services · 7](#services-6-projects--1-coursework)
 - [Education · 36](#education-36-projects)
   - [Master's deliverables · 17](#masters-deliverables-17-projects)
@@ -28,7 +28,7 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
 
 **Numbers on the site.** Every figure in the hero strip, with the line it is counted from:
 
-- **98 projects** = the 92 repository rows typed Project in this file plus the 6 rows under [Open-source contributions, merged](#open-source-contributions-merged-6-projects). That is every Project row here, and it is not the 118 repositories.
+- **98 projects** = the 92 repository rows typed Project in this file plus the 6 rows under [Open-source contributions, merged](#open-source-contributions-merged-6-projects). That is every Project row here, and it is not the 119 repositories.
 - **230 students taught AI** = 200 at IMSSG as Head of AI, 2024-2025, plus 30 at Huawei ICT Academy, Dec 2022 - Feb 2023; both numbers sit on that line of the strip.
 - **300 problems solved** = 131 on [LeetCode](https://leetcode.com/u/elsayedelmandoh7/) plus 117 on [HackerRank](https://www.hackerrank.com/profile/elsayedelmandoh7) plus 52 on [Deep-ML](https://github.com/elsayedelmandoh/deep-ml).
 - **52 certificates** = the 52 certificate rows in Plate 06 of docs/index.html: 52 entries and 56 image files, because a few certificates run to more than one page.
@@ -63,7 +63,7 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
 | **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** | Coursework | Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023. |
 | **[ocr-cnn](https://github.com/elsayedelmandoh/ocr-cnn)** | Project | Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets. |
 
-## Projects (23 projects & 29 forks)
+## Projects (23 projects & 28 forks)
 
 ### Things I built (17 projects)
 
@@ -119,7 +119,7 @@ An open pull request is typed Fork: it is work offered against someone else's re
 | **[camel_tools #189](https://github.com/CAMeL-Lab/camel_tools/pull/189)** | Fork | Move the deep learning dependencies into a `dl` extra, so installing camel-tools for the character utilities no longer pulls torch and its CUDA wheels (#173). Open. Progress 2026-12-31: added direct tests for `raise_dl_import_error` (both branches) and covered `dill`, the eighth `dl` dependency the tests had left out (commit 4606c50). |
 | **[Maha #110](https://github.com/TRoboto/Maha/pull/110)** | Fork | Raise typing-extensions constraint to ^4.0.0 (fixes #108). Open. |
 
-### Open-source contributions, planned (14 forks)
+### Open-source contributions, planned (12 forks)
 
 Open-source work that has not reached a pull request yet: issues picked and scoped, no code submitted. Counted as Fork, and a row moves up to open the moment its pull request is opened.
 
@@ -127,8 +127,7 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 
 | Repo | Type | Description |
 | --- | --- | --- |
-| **[lean-ctx #2380](https://github.com/yvgude/lean-ctx/issues/2380)** | Fork | The delivery cache manifest keeps expired entries forever and is rewritten in full for each new entry; the issue carries the reproduction and points at the coordinator that opens the disk cache without validating it. No pull request yet. |
-| **[security-audit-skill #324](https://github.com/cloudflare/security-audit-skill/issues/324)** | Fork | The dependency scan lists a private npm workspace package as a public package; the issue carries the reproduction, and the fix is in the scan script with no model involved. No pull request yet. |
+| **[lean-ctx #2380](https://github.com/yvgude/lean-ctx/issues/2380)** | Fork | The delivery cache manifest keeps expired entries forever and is rewritten in full for each new entry; the issue carries the reproduction and points at the coordinator that opens the disk cache without validating it. Progress 2027-01-01: fix prepared on the fork branch fix/2380-delivery-cache-expiry (commit 2677fc8): startup validation with the delivery TTL, expired entries dropped in persist_manifest, one regression test; not run locally, and no pull request yet (needs his permission and the CLA signature). |
 | **[opendataloader-pdf #1007](https://github.com/opendataloader-project/opendataloader-pdf/issues/1007)** | Fork | In hybrid mode the OCR text is dropped when a native text bullet overlaps the block, so a screen reader gets the bullets and none of the sentences; the issue carries a script that builds both PDFs. No pull request yet. |
 | **[alphacode #230](https://github.com/dragonked2/alphacode/issues/230)** | Fork | The Termux (Android arm64) source build fails because the clipboard crate has no Android backend. No pull request yet. |
 | **[lean-ctx #2379](https://github.com/yvgude/lean-ctx/issues/2379)** | Fork | The cockpit animation keeps about 20% of one CPU core busy while the agent only waits, and parts that are switched off still render; the issue carries the measurements. No pull request yet. |
@@ -140,14 +139,14 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 | **[markitdown #2336](https://github.com/microsoft/markitdown/issues/2336)** | Fork | Arabic and RTL PDF text is extracted in visual order. See [his scoping comment](https://github.com/microsoft/markitdown/issues/2336#issuecomment-7818534915) on the issue. Work sits on the [fix-pdf-arabic-rtl](https://github.com/elsayedelmandoh/markitdown/tree/fix-pdf-arabic-rtl) branch: the converter fix, a real visual-order PDF fixture, and an end-to-end test that fails on the parent commit and passes on the branch, black clean. No pull request yet: no maintainer has replied, and #2882 already covers the reading order. |
 | **[kitab-metadata-automation #3](https://github.com/OpenITI/kitab-metadata-automation/issues/3)** | Fork | The metadata script needs validation checks. |
 | **[kitab-metadata-automation #2](https://github.com/OpenITI/kitab-metadata-automation/issues/2)** | Fork | Metadata population uses conflicting text versions. |
-| **[python-arabic-reshaper #97](https://github.com/mpcabd/python-arabic-reshaper/issues/97)** | Fork | The README image links are broken. |
 
-### Forks (9 forks)
+### Forks (10 forks)
 
 Forks of other people's repositories, kept for the contributions made in them. Each is labelled Fork, its description is the upstream project's own, and none of them is counted in the repository figure above.
 
 | Repo | Type | Description |
 | --- | --- | --- |
+| **[lean-ctx](https://github.com/elsayedelmandoh/lean-ctx)** | Fork | Fork of yvgude/lean-ctx, a context gateway for AI systems. His fix for the delivery cache manifest keeping expired entries (#2380) is prepared on the fix/2380-delivery-cache-expiry branch; no pull request yet. |
 | **[Awesome_Arabic_NLP](https://github.com/elsayedelmandoh/Awesome_Arabic_NLP)** | Fork | Fork of h9-tec/Awesome_Arabic_NLP, a curated collection of Arabic NLP models, datasets, tools, research and companies. His pull request adding three Text-to-Speech entries is open (#32). |
 | **[openhalal](https://github.com/elsayedelmandoh/openhalal)** | Fork | Fork of sTUNTOW/openhalal: explainable halal screening of food ingredient lists in 9 languages, open rules in Python and JavaScript, which never says halal without a stated rule. His pull request on Arabic false alarms, "contains no pork" and "alcohol-free", is open (#64). |
 | **[shamy-arqam](https://github.com/elsayedelmandoh/shamy-arqam)** | Fork | Fork of omarelshamy25x/shamy-arqam: Arabic digits and separators, number parsing, and numbers written out in Egyptian Arabic, in pure Python. His pull request adding `find_digits()` and building `digit_style()` on it is merged (#8). |
