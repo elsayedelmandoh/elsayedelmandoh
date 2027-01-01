@@ -454,6 +454,38 @@
      "title": "Open-source contributions, planned",
      "rows": [
       {
+       "name": "delegate-skills #207",
+       "url": "https://github.com/amElnagdy/delegate-skills/issues/207",
+       "type": "Fork",
+       "description": "Default run directory is guessable and readable by other users in 18 relays.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "delegate-skills #147",
+       "url": "https://github.com/amElnagdy/delegate-skills/issues/147",
+       "type": "Fork",
+       "description": "opencode 2.x omits the final step_finish, so the relay cost misses the last step.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "review-skills #20",
+       "url": "https://github.com/amElnagdy/review-skills/issues/20",
+       "type": "Fork",
+       "description": "One bad line number aborts the whole debate review; keep the finding, clear its lines, and never anchor it inline. Proposal waiting on the maintainer before any pull request.",
+       "private": false,
+       "badge": null
+      },
+      {
+       "name": "review-skills #15",
+       "url": "https://github.com/amElnagdy/review-skills/issues/15",
+       "type": "Fork",
+       "description": "Single-reviewer mode for debate-review (--debate none). Proposal waiting on the maintainer before any pull request.",
+       "private": false,
+       "badge": null
+      },
+      {
        "name": "ai-roadmap-2026",
        "url": "https://github.com/elsayedelmandoh/ai-roadmap-2026",
        "type": "Fork",
