@@ -454,6 +454,14 @@
      "title": "Open-source contributions, planned",
      "rows": [
       {
+       "name": "lean-ctx #2380",
+       "url": "https://github.com/yvgude/lean-ctx/issues/2380",
+       "type": "Fork",
+       "private": false,
+       "badge": null,
+       "description": "The delivery cache manifest keeps expired entries forever and is rewritten in full for each new entry; the issue carries the reproduction and points at the coordinator that opens the disk cache without validating it. No pull request yet."
+      },
+      {
        "name": "security-audit-skill #324",
        "url": "https://github.com/cloudflare/security-audit-skill/issues/324",
        "type": "Fork",
