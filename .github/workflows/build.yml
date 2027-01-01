@@ -111,6 +111,10 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Concurrent-push guard
+        if: env.HAS_TOKEN == 'true'
+        run: bash tests/test_concurrent_push.sh
+
       - name: Commit changes
         if: env.HAS_TOKEN == 'true'
         run: |
@@ -128,7 +132,20 @@ jobs:
           # on top of whatever arrived.
           for attempt in 1 2 3; do
             if git push; then exit 0; fi
-            echo "push rejected (attempt $attempt); merging the remote and retrying"
-            git pull --no-rebase --no-edit -X ours origin main
+            # A writer landed a commit while this run was building. Take the
+            # remote's catalogue (it is the hand-edited source, not ours to
+            # overwrite), render the doc from it again, and commit on top, so
+            # nothing that landed is dropped.
+            echo "push rejected (attempt $attempt); taking the remote catalogue and regenerating"
+            git fetch origin main
+            git reset --mixed origin/main
+            git checkout origin/main -- data/repos.json
+            python3 src/tools/catalogue.py --write
+            git add data/ledger.json data/repos.json README.md assets/dark_mode.svg assets/light_mode.svg \
+                    assets/generated docs/repos.md assets/readme-hero-light.svg assets/readme-hero-dark.svg
+            if git diff --cached --quiet; then
+              echo "nothing left to commit after taking the remote"; exit 0
+            fi
+            git commit -m "chore: update profile card"
           done
           echo "could not push the card after three attempts"; exit 1
