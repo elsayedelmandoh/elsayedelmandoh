@@ -2,19 +2,19 @@
 
 Newest first, in every section: every table and list in this file runs from the newest item at the top to the oldest at the bottom.
 
-This index covers the account's 118 repositories: 112 public (102 of them not forks, 10 forks) and 6 private. They are grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. The 10 forks are listed under Projects, each labelled Fork, and their descriptions are the upstream project's own. One row, minimal-lm, links a private repository in the MinimalLM organisation; it carries the badge `private organisation` and is outside the count, so the tables hold 135 rows: 118 repositories, 12 pull requests, 4 open-source todos and that one organisation repository.
+This index covers the account's 118 repositories: 112 public (102 of them not forks, 10 forks) and 6 private. They are grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. The 10 forks are listed under Projects, each labelled Fork, and their descriptions are the upstream project's own. One row, minimal-lm, links a private repository in the MinimalLM organisation; it carries the badge `private organisation` and is outside the count, so the tables hold 139 rows: 118 repositories, 12 pull requests, 8 open-source todos and that one organisation repository.
 
-Every row carries a Type with five values: Project, Coursework, Fork, Profile or Idea. Notes and learning rows are Coursework, client deliveries are Project, forks and open pull requests are Fork, and merged pull requests are Project. By Type: 98 Project, 14 Coursework, 20 Fork, 2 Idea and 1 Profile. The hero figure of 98 projects is the 92 repository rows typed Project plus the 6 merged pull requests.
+Every row carries a Type with five values: Project, Coursework, Fork, Profile or Idea. Notes and learning rows are Coursework, client deliveries are Project, forks and open pull requests are Fork, and merged pull requests are Project. By Type: 98 Project, 14 Coursework, 24 Fork, 2 Idea and 1 Profile. The hero figure of 98 projects is the 92 repository rows typed Project plus the 6 merged pull requests.
 
 ## Contents
 
 - [The Engineer · 1](#the-engineer-1-coursework)
 - [Work · 21](#work-19-projects--2-coursework)
-- [Projects · 43](#projects-23-projects--20-forks)
+- [Projects · 47](#projects-23-projects--24-forks)
   - [Things I built · 17](#things-i-built-17-projects)
   - [Open-source contributions, merged · 6](#open-source-contributions-merged-6-projects)
   - [Open-source contributions, open · 6](#open-source-contributions-open-6-forks)
-  - [Open-source contributions, planned · 5](#open-source-contributions-planned-5-forks)
+  - [Open-source contributions, planned · 9](#open-source-contributions-planned-9-forks)
   - [Forks · 9](#forks-9-forks)
 - [Services · 7](#services-6-projects--1-coursework)
 - [Education · 36](#education-36-projects)
@@ -63,7 +63,7 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
 | **[huawei-ict-academy-ai-instructor](https://github.com/elsayedelmandoh/huawei-ict-academy-ai-instructor)** | Coursework | Session notebooks from the Python and machine-learning course I taught at Huawei ICT Academy Egypt, Dec 2022 - Feb 2023. |
 | **[ocr-cnn](https://github.com/elsayedelmandoh/ocr-cnn)** | Project | Developed a CNN model using TensorFlow to recognize alphanumeric characters with 98% accuracy on both training and testing datasets. |
 
-## Projects (23 projects & 20 forks)
+## Projects (23 projects & 24 forks)
 
 ### Things I built (17 projects)
 
@@ -119,7 +119,7 @@ An open pull request is typed Fork: it is work offered against someone else's re
 | **[camel_tools #189](https://github.com/CAMeL-Lab/camel_tools/pull/189)** | Fork | Move the deep learning dependencies into a `dl` extra, so installing camel-tools for the character utilities no longer pulls torch and its CUDA wheels (#173). Open. Progress 2026-12-31: added direct tests for `raise_dl_import_error` (both branches) and covered `dill`, the eighth `dl` dependency the tests had left out (commit 4606c50). |
 | **[Maha #110](https://github.com/TRoboto/Maha/pull/110)** | Fork | Raise typing-extensions constraint to ^4.0.0 (fixes #108). Open. |
 
-### Open-source contributions, planned (5 forks)
+### Open-source contributions, planned (9 forks)
 
 Open-source work that has not reached a pull request yet: issues picked and scoped, no code submitted. Counted as Fork, and a row moves up to open the moment its pull request is opened.
 
@@ -127,6 +127,10 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 
 | Repo | Type | Description |
 | --- | --- | --- |
+| **[delegate-skills #207](https://github.com/amElnagdy/delegate-skills/issues/207)** | Fork | Default run directory is guessable and readable by other users in 18 relays. |
+| **[delegate-skills #147](https://github.com/amElnagdy/delegate-skills/issues/147)** | Fork | opencode 2.x omits the final step_finish, so the relay cost misses the last step. |
+| **[review-skills #20](https://github.com/amElnagdy/review-skills/issues/20)** | Fork | One bad line number aborts the whole debate review; keep the finding, clear its lines, and never anchor it inline. Proposal waiting on the maintainer before any pull request. |
+| **[review-skills #15](https://github.com/amElnagdy/review-skills/issues/15)** | Fork | Single-reviewer mode for debate-review (--debate none). Proposal waiting on the maintainer before any pull request. |
 | **[ai-roadmap-2026](https://github.com/elsayedelmandoh/ai-roadmap-2026)** | Fork | Planned contribution to the evaluation or agents layer: one or two free, primary-source resources verified live, with the roadmap validator and link checker run before any pull request. No pull request yet. |
 | **[markitdown #2336](https://github.com/microsoft/markitdown/issues/2336)** | Fork | Arabic and RTL PDF text is extracted in visual order. See [his scoping comment](https://github.com/microsoft/markitdown/issues/2336#issuecomment-7818534915) on the issue. Work sits on the [fix-pdf-arabic-rtl](https://github.com/elsayedelmandoh/markitdown/tree/fix-pdf-arabic-rtl) branch: the converter fix, a real visual-order PDF fixture, and an end-to-end test that fails on the parent commit and passes on the branch, black clean. No pull request yet: no maintainer has replied, and #2882 already covers the reading order. |
 | **[kitab-metadata-automation #3](https://github.com/OpenITI/kitab-metadata-automation/issues/3)** | Fork | The metadata script needs validation checks. |
