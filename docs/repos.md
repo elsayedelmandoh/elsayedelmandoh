@@ -30,13 +30,13 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
 
 - **98 projects** = the 92 repository rows typed Project in this file plus the 6 rows under [Open-source contributions, merged](#open-source-contributions-merged-6-projects). That is every Project row here, and it is not the 118 repositories.
 - **230 students taught AI** = 200 at IMSSG as Head of AI, 2024-2025, plus 30 at Huawei ICT Academy, Dec 2022 - Feb 2023; both numbers sit on that line of the strip.
-- **291 problems solved** = 128 on [LeetCode](https://leetcode.com/u/elsayedelmandoh7/) plus 114 on [HackerRank](https://www.hackerrank.com/profile/elsayedelmandoh7) plus 49 on [Deep-ML](https://github.com/elsayedelmandoh/deep-ml).
+- **300 problems solved** = 131 on [LeetCode](https://leetcode.com/u/elsayedelmandoh7/) plus 117 on [HackerRank](https://www.hackerrank.com/profile/elsayedelmandoh7) plus 52 on [Deep-ML](https://github.com/elsayedelmandoh/deep-ml).
 - **52 certificates** = the 52 certificate rows in Plate 06 of docs/index.html: 52 entries and 56 image files, because a few certificates run to more than one page.
 - **2+ years** = his own figure for time in production, not counted from this file.
 
 | Repo | Type | Description |
 | --- | --- | --- |
-| **[deep-ml](https://github.com/elsayedelmandoh/deep-ml)** | Coursework | Python problem solving: 291 solutions across LeetCode (128), HackerRank (114) and Deep-ML (49), with a full index in INDEX.md. |
+| **[deep-ml](https://github.com/elsayedelmandoh/deep-ml)** | Coursework | Python problem solving: 300 solutions across LeetCode (131), HackerRank (117) and Deep-ML (52), with a full index in INDEX.md. |
 ## Work (19 projects & 2 coursework)
 
 | Repo | Type | Description |
