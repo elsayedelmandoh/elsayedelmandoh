@@ -399,6 +399,14 @@
      "title": "Open-source contributions, open",
      "rows": [
       {
+       "name": "lean-ctx #2384",
+       "url": "https://github.com/yvgude/lean-ctx/pull/2384",
+       "type": "Fork",
+       "private": false,
+       "badge": null,
+       "description": "Expire delivery cache manifest entries instead of keeping them forever and rewriting the whole file for each new entry (issue #2380). Opened 2027-01-01; CLA signature pending."
+      },
+      {
        "name": "Awesome_Arabic_NLP #32",
        "url": "https://github.com/h9-tec/Awesome_Arabic_NLP/pull/32",
        "type": "Fork",
@@ -453,14 +461,6 @@
     {
      "title": "Open-source contributions, planned",
      "rows": [
-      {
-       "name": "lean-ctx #2380",
-       "url": "https://github.com/yvgude/lean-ctx/issues/2380",
-       "type": "Fork",
-       "private": false,
-       "badge": null,
-       "description": "The delivery cache manifest keeps expired entries forever and is rewritten in full for each new entry; the issue carries the reproduction and points at the coordinator that opens the disk cache without validating it. Progress 2027-01-01: fix prepared on the fork branch fix/2380-delivery-cache-expiry (commit 2677fc8): startup validation with the delivery TTL, expired entries dropped in persist_manifest, one regression test; not run locally, and no pull request yet (needs his permission and the CLA signature)."
-      },
       {
        "name": "opendataloader-pdf #1007",
        "url": "https://github.com/opendataloader-project/opendataloader-pdf/issues/1007",

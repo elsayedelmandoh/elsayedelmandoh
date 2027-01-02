@@ -2,7 +2,7 @@
 
 Newest first, in every section: every table and list in this file runs from the newest item at the top to the oldest at the bottom.
 
-This index covers the account's 119 repositories: 113 public (102 of them not forks, 11 forks) and 6 private. They are grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. The 11 forks are listed under Projects, each labelled Fork, and their descriptions are the upstream project's own. One row, minimal-lm, links a private repository in the MinimalLM organisation; it carries the badge `private organisation` and is outside the count, so the tables hold 143 rows: 119 repositories, 12 pull requests, 11 open-source todos and that one organisation repository.
+This index covers the account's 119 repositories: 113 public (102 of them not forks, 11 forks) and 6 private. They are grouped into the sections below, which follow the plates of the portfolio site at elsayedelmandoh.github.io. The 11 forks are listed under Projects, each labelled Fork, and their descriptions are the upstream project's own. One row, minimal-lm, links a private repository in the MinimalLM organisation; it carries the badge `private organisation` and is outside the count, so the tables hold 143 rows: 119 repositories, 13 pull requests, 10 open-source todos and that one organisation repository.
 
 Every row carries a Type with five values: Project, Coursework, Fork, Profile or Idea. Notes and learning rows are Coursework, client deliveries are Project, forks and open pull requests are Fork, and merged pull requests are Project. By Type: 98 Project, 14 Coursework, 28 Fork, 2 Idea and 1 Profile. The hero figure of 98 projects is the 92 repository rows typed Project plus the 6 merged pull requests.
 
@@ -13,8 +13,8 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
 - [Projects · 51](#projects-23-projects--28-forks)
   - [Things I built · 17](#things-i-built-17-projects)
   - [Open-source contributions, merged · 6](#open-source-contributions-merged-6-projects)
-  - [Open-source contributions, open · 6](#open-source-contributions-open-6-forks)
-  - [Open-source contributions, planned · 12](#open-source-contributions-planned-12-forks)
+  - [Open-source contributions, open · 7](#open-source-contributions-open-7-forks)
+  - [Open-source contributions, planned · 11](#open-source-contributions-planned-11-forks)
   - [Forks · 10](#forks-10-forks)
 - [Services · 7](#services-6-projects--1-coursework)
 - [Education · 36](#education-36-projects)
@@ -30,13 +30,13 @@ Every row carries a Type with five values: Project, Coursework, Fork, Profile or
 
 - **98 projects** = the 92 repository rows typed Project in this file plus the 6 rows under [Open-source contributions, merged](#open-source-contributions-merged-6-projects). That is every Project row here, and it is not the 119 repositories.
 - **230 students taught AI** = 200 at IMSSG as Head of AI, 2024-2025, plus 30 at Huawei ICT Academy, Dec 2022 - Feb 2023; both numbers sit on that line of the strip.
-- **300 problems solved** = 131 on [LeetCode](https://leetcode.com/u/elsayedelmandoh7/) plus 117 on [HackerRank](https://www.hackerrank.com/profile/elsayedelmandoh7) plus 52 on [Deep-ML](https://github.com/elsayedelmandoh/deep-ml).
+- **291 problems solved** = 128 on [LeetCode](https://leetcode.com/u/elsayedelmandoh7/) plus 114 on [HackerRank](https://www.hackerrank.com/profile/elsayedelmandoh7) plus 49 on [Deep-ML](https://github.com/elsayedelmandoh/deep-ml).
 - **52 certificates** = the 52 certificate rows in Plate 06 of docs/index.html: 52 entries and 56 image files, because a few certificates run to more than one page.
 - **2+ years** = his own figure for time in production, not counted from this file.
 
 | Repo | Type | Description |
 | --- | --- | --- |
-| **[deep-ml](https://github.com/elsayedelmandoh/deep-ml)** | Coursework | Python problem solving: 300 solutions across LeetCode (131), HackerRank (117) and Deep-ML (52), with a full index in INDEX.md. |
+| **[deep-ml](https://github.com/elsayedelmandoh/deep-ml)** | Coursework | Python problem solving: 291 solutions across LeetCode (128), HackerRank (114) and Deep-ML (49), with a full index in INDEX.md. |
 ## Work (19 projects & 2 coursework)
 
 | Repo | Type | Description |
@@ -104,7 +104,7 @@ A merged pull request is typed Project: he wrote it, it landed, and it stands as
 | **[shamy-arqam #8](https://github.com/omarelshamy25x/shamy-arqam/pull/8)** | Project | Add find_digits() and build digit_style() on it (#3). Merged 2026-12-13. |
 | **[shamy-arabic-nlp #474](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/474)** | Project | Spell six everyday Egyptian words with lexicon entries (#404). Merged 2026-12-13. |
 
-### Open-source contributions, open (6 forks)
+### Open-source contributions, open (7 forks)
 
 Pull requests to other people's repositories that are still open and waiting on the maintainers. Counted as Fork until they merge.
 
@@ -112,6 +112,7 @@ An open pull request is typed Fork: it is work offered against someone else's re
 
 | Repo | Type | Description |
 | --- | --- | --- |
+| **[lean-ctx #2384](https://github.com/yvgude/lean-ctx/pull/2384)** | Fork | Expire delivery cache manifest entries instead of keeping them forever and rewriting the whole file for each new entry (issue #2380). Opened 2027-01-01; CLA signature pending. |
 | **[Awesome_Arabic_NLP #32](https://github.com/h9-tec/Awesome_Arabic_NLP/pull/32)** | Fork | Add Chatterbox Multilingual, NAMAA-Egyptian-TTS and egyptian-tts-tiny-voca to the Text-to-Speech table, with the third disclosed as his own repository. Open. |
 | **[mishkal #75](https://github.com/linuxscout/mishkal/pull/75)** | Fork | Document the Flask web interface so the README's run instructions work, and log inside the web directory when the configured path is missing (issue #66). Open. |
 | **[Maha #111](https://github.com/TRoboto/Maha/pull/111)** | Fork | Bump retired action pins so CI can run again. Open. |
@@ -119,7 +120,7 @@ An open pull request is typed Fork: it is work offered against someone else's re
 | **[camel_tools #189](https://github.com/CAMeL-Lab/camel_tools/pull/189)** | Fork | Move the deep learning dependencies into a `dl` extra, so installing camel-tools for the character utilities no longer pulls torch and its CUDA wheels (#173). Open. Progress 2026-12-31: added direct tests for `raise_dl_import_error` (both branches) and covered `dill`, the eighth `dl` dependency the tests had left out (commit 4606c50). |
 | **[Maha #110](https://github.com/TRoboto/Maha/pull/110)** | Fork | Raise typing-extensions constraint to ^4.0.0 (fixes #108). Open. |
 
-### Open-source contributions, planned (12 forks)
+### Open-source contributions, planned (11 forks)
 
 Open-source work that has not reached a pull request yet: issues picked and scoped, no code submitted. Counted as Fork, and a row moves up to open the moment its pull request is opened.
 
@@ -127,7 +128,6 @@ An issue or a branch with no pull request yet is typed Fork, the same as an open
 
 | Repo | Type | Description |
 | --- | --- | --- |
-| **[lean-ctx #2380](https://github.com/yvgude/lean-ctx/issues/2380)** | Fork | The delivery cache manifest keeps expired entries forever and is rewritten in full for each new entry; the issue carries the reproduction and points at the coordinator that opens the disk cache without validating it. Progress 2027-01-01: fix prepared on the fork branch fix/2380-delivery-cache-expiry (commit 2677fc8): startup validation with the delivery TTL, expired entries dropped in persist_manifest, one regression test; not run locally, and no pull request yet (needs his permission and the CLA signature). |
 | **[opendataloader-pdf #1007](https://github.com/opendataloader-project/opendataloader-pdf/issues/1007)** | Fork | In hybrid mode the OCR text is dropped when a native text bullet overlaps the block, so a screen reader gets the bullets and none of the sentences; the issue carries a script that builds both PDFs. No pull request yet. |
 | **[alphacode #230](https://github.com/dragonked2/alphacode/issues/230)** | Fork | The Termux (Android arm64) source build fails because the clipboard crate has no Android backend. No pull request yet. |
 | **[lean-ctx #2379](https://github.com/yvgude/lean-ctx/issues/2379)** | Fork | The cockpit animation keeps about 20% of one CPU core busy while the agent only waits, and parts that are switched off still render; the issue carries the measurements. No pull request yet. |
