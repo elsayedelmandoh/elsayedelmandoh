@@ -1,43 +1,43 @@
 {
-  "generated_at": "2027-01-01T10:28:17+00:00",
+  "generated_at": "2027-01-02T09:44:43+00:00",
   "problems": {
-    "leetcode": 131,
-    "hackerrank": 117,
-    "deepml": 52,
-    "total": 300
+    "leetcode": 134,
+    "hackerrank": 120,
+    "deepml": 55,
+    "total": 309
   },
   "problems_detail": {
     "leetcode": {
-      "all": 131,
-      "easy": 56,
+      "all": 134,
+      "easy": 59,
       "medium": 61,
       "hard": 14
     },
     "deepml": {
-      "problems": 41,
+      "problems": 44,
       "labs": 3,
       "math": 4,
       "intuition": 4,
-      "total": 52,
+      "total": 55,
       "source": "api.deep-ml.com, read every run"
     },
     "hackerrank": {
-      "published": 117,
+      "published": 120,
       "read": true,
       "source": "deep-ml/INDEX.md distinct challenge slugs, read every run; hackerrank.com's solved list is the cross-check",
       "why": "a problem solved in two languages is one problem, so the count is distinct challenge slugs, never the file count",
-      "index_slugs": 117,
-      "files": 118,
-      "live_list": 116,
+      "index_slugs": 120,
+      "files": 121,
+      "live_list": 119,
       "twice": [
         "simple-array-sum"
       ],
-      "badge_total": 95,
+      "badge_total": 97,
       "badges": {
-        "problem-solving": 29,
+        "problem-solving": 30,
         "cpp": 0,
         "java": 0,
-        "python": 63,
+        "python": 64,
         "30-days-of-code": 0,
         "10-days-of-javascript": 0,
         "10-days-of-statistics": 3,
@@ -54,7 +54,7 @@
     "total": 98
   },
   "repositories": {
-    "public": 113
+    "public": 114
   },
   "students": {
     "total": 230,
